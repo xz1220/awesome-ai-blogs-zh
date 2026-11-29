@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 901 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 904 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -508,6 +508,10 @@
 
 - [Tinker 一年：把领域经验转成定制模型](<https://thinkingmachines.ai/news/one-year-of-tinker/>) · 2026-10-15 · 仅原文
 
+#### 苏剑林
+
+- [Bytepiece 0.8.0：更高效的Unigram Tokenizer](<https://kexue.fm/archives/12024>) · 2026-11-28 · 中文原文
+
 ### 基础设施
 
 #### Anthropic
@@ -912,6 +916,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · 2026-11-28 · 仅原文
 - [Qwen Code v0.28.6 支持托管会话暂停与恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6>) · 2026-11-26 · 仅原文
 - [Qwen Code v0.28.7 的 CLI 支持 Harness 内核](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7>) · 2026-11-26 · 仅原文
 - [Qwen Code 周报：Qwen4-Max、多会话 Worktree 与群聊推送](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-19/>) · 2026-11-19 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-19/>)
@@ -1038,6 +1043,7 @@
 
 #### Simon Willison
 
+- [为什么用代码生成的 AI 插图更容易修改](<https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>) · 2026-11-28 · 仅原文
 - [过去一年里大语言模型能力的三个转折点](<https://simonwillison.net/2026/Nov/24/llm-inflection-points/>) · 2026-11-24 · 仅原文
 - [我们几乎需要在所有东西上默认设置硬性预算上限](<https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/>) · 2026-10-03 · 已有中文全文（本库未公开）
 

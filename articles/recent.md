@@ -1,12 +1,18 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-11-28 -->
+<!-- recent-as-of: 2026-11-29 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-22 至 2026-11-28（北京时间）** · **新增 102 篇**
+**2026-11-23 至 2026-11-29（北京时间）** · **新增 95 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-11-29
+
+- [为什么用代码生成的 AI 插图更容易修改](<https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>) · Simon Willison · 独立观点 · 首发 2026-11-28 · 仅原文
+- [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · Qwen · 产品与应用 · 首发 2026-11-28 · 仅原文
+- [Bytepiece 0.8.0：更高效的Unigram Tokenizer](<https://kexue.fm/archives/12024>) · 苏剑林 · 工程实践 · 首发 2026-11-28 · 中文原文
 
 ## 2026-11-28
 
@@ -117,16 +123,3 @@
 - [Microsoft Copilot Harness 进入 Foundry Agent Service](<https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/>) · Microsoft · 工程实践 · 首发 2026-10-28 · 仅原文
 - [推出 Claude Duet](<https://claude.com/resources/articles/claude-duet>) · Anthropic · 产品与应用 · 首发 2026-10-21 · 仅原文
 - [用模拟学生学习改进 AI 辅导](<https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/>) · Microsoft Research · 模型与研究 · 首发 2026-10-12 · 仅原文
-
-## 2026-11-22
-
-- [如何为 Agent 建立知识工厂](<https://www.langchain.com/blog/knowledge-factory>) · LangChain · 工程实践 · 首发 2026-11-21 · 仅原文
-- [Foundry 托管 Agent 接入私有网络时的五项检查](<https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup/>) · Microsoft · 工程实践 · 首发 2026-11-21 · 仅原文
-- [用 Superfluid 在本地设备间分配 AI 推理](<https://huggingface.co/blog/basecompute/superfluid-fleet>) · Base Compute · 基础设施 · 首发 2026-11-20 · 仅原文
-- [AWS Quick 更新工作流和 Agent 协作](<https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/>) · AWS · 产品与应用 · 首发 2026-11-20 · 仅原文
-- [Atto：重新思考小型向量嵌入模型](<https://huggingface.co/blog/NeuML/introducing-atto>) · NeuML · 模型与研究 · 首发 2026-11-19 · 仅原文
-- [开发者怎样用前沿 AI Agent 把想法变成仿真](<https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/>) · NVIDIA · 工程实践 · 首发 2026-11-19 · 仅原文
-- [为什么微调耗时比 FLOPs 估算更长](<https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time>) · Dharma AI · 基础设施 · 首发 2026-11-18 · 仅原文
-- [Gemini 4 Carbon 开放使用](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/>) · Google DeepMind · 产品与应用 · 首发 2026-11-10 · 仅原文
-- [JPMorganChase 扩大 Claude Code 的使用范围](<https://claude.com/resources/articles/jpmorganchase-expands-claude-code>) · Anthropic · 产品与应用 · 首发 2026-11-09 · 仅原文
-- [用 Language Explorer 探索世界语言](<https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/>) · Google · 模型与研究 · 首发 2026-11-09 · 仅原文

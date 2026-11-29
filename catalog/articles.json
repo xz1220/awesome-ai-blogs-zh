@@ -3668,6 +3668,19 @@
     "added_on": "2026-11-23"
   },
   {
+    "article_id": "5def06b3ba248d20",
+    "company": "独立作者",
+    "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
+    "url": "https://kexue.fm/archives/12024",
+    "date": "2026-11-28",
+    "topic": "engineering",
+    "title_zh": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
+    "author": "苏剑林",
+    "original_language": "zh",
+    "description": "苏剑林用 C++ 重写训练与分词实现，并在同一份公开语料上比较耗时、内存、压缩率和分词吞吐。",
+    "added_on": "2026-11-29"
+  },
+  {
     "article_id": "5e326cdcf9545c9e",
     "company": "DeepSeek",
     "title": "DeepSeek 弹性计算：面向大规模 Agent 训练的沙盒基础设施",
@@ -9302,6 +9315,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "dbe1dcd65021a0cd",
+    "company": "Qwen",
+    "title": "Release v0.29.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+    "date": "2026-11-28",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.0 改进托管会话故障恢复",
+    "original_language": "en",
+    "description": "托管会话可在 Broker 故障切换后继续运行，项目记忆支持跨工作树保留，Web Shell 可查看与会话关联的定时任务。",
+    "added_on": "2026-11-29"
+  },
+  {
     "article_id": "dbe42569b9cac6f1",
     "company": "Anthropic",
     "title": "Claude’s values across models and languages",
@@ -9347,6 +9372,19 @@
     },
     "qa": "passed",
     "translation_model": "kimi-code/k3-256k"
+  },
+  {
+    "article_id": "dd05f6b63cb65485",
+    "company": "独立作者",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "date": "2026-11-28",
+    "topic": "perspectives",
+    "title_zh": "为什么用代码生成的 AI 插图更容易修改",
+    "author": "Simon Willison",
+    "original_language": "en",
+    "description": "以 Gemini 生成 SVG 海报为例，比较代码定义的插图和位图在文字、布局与图形细节修改上的取舍。",
+    "added_on": "2026-11-29"
   },
   {
     "article_id": "df360eb5303ac31f",

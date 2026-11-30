@@ -4790,6 +4790,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "743dcd3273cba29e",
+    "company": "Qwen",
+    "title": "Release v0.29.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+    "date": "2026-11-29",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.1 更新 PR 验证与托管会话调度",
+    "original_language": "en",
+    "description": "介绍 PR 自动检查的改进、可选的托管会话领取机制，以及会话如何并发复用只读工作区。",
+    "added_on": "2026-11-30"
+  },
+  {
     "article_id": "74bca82addbb696c",
     "company": "OpenAI",
     "title": "Learning with not Enough Data Part 1: Semi-Supervised Learning",
@@ -7502,6 +7514,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "b11cb5d74cc4c058",
+    "company": "Cursor",
+    "title": "Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace",
+    "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+    "date": "2026-10-29",
+    "topic": "evaluation",
+    "title_zh": "安全公告：Cursor VS Code 扩展市场中发现恶意版本的 Anthropic.claude-code（2.1.312 和 2.1.313）",
+    "original_language": "en",
+    "chinese_url": "https://cursor.com/cn/blog/claude-code-extension-security-notice",
+    "description": "Cursor 公布受影响的扩展版本和时间范围，并说明用户如何排查与处置可能受影响的设备。",
+    "added_on": "2026-11-30"
+  },
+  {
     "article_id": "b140b110e619a8ce",
     "company": "NVIDIA",
     "title": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
@@ -9785,6 +9810,19 @@
     "title_zh": "面向 Sim2Real 迁移的域随机化",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "e7e8cb3d14ff0aaf",
+    "company": "独立作者",
+    "title": "Lenny’s Podcast: Coding is solved—now what do we do?—Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "date": "2026-11-29",
+    "topic": "perspectives",
+    "title_zh": "Simon Willison 谈编码智能体普及后的工程职责",
+    "author": "Simon Willison",
+    "original_language": "en",
+    "description": "Simon Willison 在访谈笔记中讨论编码智能体普及后，工程师在设计取舍、验证、性能与安全方面的职责。",
+    "added_on": "2026-11-30"
   },
   {
     "article_id": "e7fd162399637e4b",

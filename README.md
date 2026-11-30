@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 904 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 907 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -683,6 +683,7 @@
 #### Cursor
 
 - [Cursor 更新近期安全事件调查](<https://cursor.com/cn/blog/security-incident-update>) · 2026-11-13 · 官方中文版 · [原文](<https://cursor.com/blog/security-incident-update>)
+- [安全公告：Cursor VS Code 扩展市场中发现恶意版本的 Anthropic.claude-code（2.1.312 和 2.1.313）](<https://cursor.com/cn/blog/claude-code-extension-security-notice>) · 2026-10-29 · 官方中文版 · [原文](<https://cursor.com/blog/claude-code-extension-security-notice>)
 
 #### Figma
 
@@ -916,6 +917,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · 2026-11-29 · 仅原文
 - [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · 2026-11-28 · 仅原文
 - [Qwen Code v0.28.6 支持托管会话暂停与恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6>) · 2026-11-26 · 仅原文
 - [Qwen Code v0.28.7 的 CLI 支持 Harness 内核](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7>) · 2026-11-26 · 仅原文
@@ -1043,6 +1045,7 @@
 
 #### Simon Willison
 
+- [Simon Willison 谈编码智能体普及后的工程职责](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>) · 2026-11-29 · 仅原文
 - [为什么用代码生成的 AI 插图更容易修改](<https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>) · 2026-11-28 · 仅原文
 - [过去一年里大语言模型能力的三个转折点](<https://simonwillison.net/2026/Nov/24/llm-inflection-points/>) · 2026-11-24 · 仅原文
 - [我们几乎需要在所有东西上默认设置硬性预算上限](<https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/>) · 2026-10-03 · 已有中文全文（本库未公开）

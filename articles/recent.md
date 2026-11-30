@@ -1,12 +1,18 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-11-29 -->
+<!-- recent-as-of: 2026-11-30 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-23 至 2026-11-29（北京时间）** · **新增 95 篇**
+**2026-11-24 至 2026-11-30（北京时间）** · **新增 91 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-11-30
+
+- [Simon Willison 谈编码智能体普及后的工程职责](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>) · Simon Willison · 独立观点 · 首发 2026-11-29 · 仅原文
+- [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · Qwen · 产品与应用 · 首发 2026-11-29 · 仅原文
+- [安全公告：Cursor VS Code 扩展市场中发现恶意版本的 Anthropic.claude-code（2.1.312 和 2.1.313）](<https://cursor.com/cn/blog/claude-code-extension-security-notice>) · Cursor · 评测与安全 · 首发 2026-10-29 · 官方中文版 · [原文](<https://cursor.com/blog/claude-code-extension-security-notice>)
 
 ## 2026-11-29
 
@@ -113,13 +119,3 @@
 - [企业编码 Agent 安全指南](<https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents>) · Anthropic · 评测与安全 · 首发 2026-11-23 · 仅原文
 - [怎样构建并维护 Agent 评测](<https://huggingface.co/blog/agentic-evals>) · Hugging Face · 评测与安全 · 首发 2026-11-23 · 仅原文
 - [让 Bedrock AgentCore Runtime 更快启动会话的架构模式](<https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/>) · AWS · 基础设施 · 首发 2026-11-13 · 仅原文
-
-## 2026-11-23
-
-- [困惑度与智能](<https://openai.com/index/perplexity-and-intelligence/>) · OpenAI · 评测与安全 · 首发 2026-11-22 · 仅原文
-- [AWS Quick 接入 Meta 广告](<https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/>) · AWS · 产品与应用 · 首发 2026-11-21 · 仅原文
-- [把 AI 纳入日常开发](<https://grahamdumpleton.me/posts/2026/11/ai-as-a-lifestyle-choice/>) · Graham Dumpleton · 独立观点 · 首发 2026-11-11 · 仅原文
-- [Workday 如何用 LangGraph 和 LangSmith 搭建企业 Agent 平台](<https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith>) · LangChain · 工程实践 · 首发 2026-11-10 · 仅原文
-- [Microsoft Copilot Harness 进入 Foundry Agent Service](<https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/>) · Microsoft · 工程实践 · 首发 2026-10-28 · 仅原文
-- [推出 Claude Duet](<https://claude.com/resources/articles/claude-duet>) · Anthropic · 产品与应用 · 首发 2026-10-21 · 仅原文
-- [用模拟学生学习改进 AI 辅导](<https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/>) · Microsoft Research · 模型与研究 · 首发 2026-10-12 · 仅原文

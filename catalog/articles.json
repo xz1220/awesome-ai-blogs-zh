@@ -248,6 +248,19 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "061e4dd9a34fccc0",
+    "company": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026/",
+    "date": "2026-11-30",
+    "topic": "products",
+    "title_zh": "Netomi 为企业开启智能体网络新可能",
+    "original_language": "en",
+    "description": "通过 Netomi 的企业案例了解怎样把品牌知识与客户信号用于实时页面、语音和交互体验。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/netomi-2026/",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "061ebbbb1492d565",
     "company": "Anthropic",
     "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
@@ -308,6 +321,32 @@
     "chinese_archived": true
   },
   {
+    "article_id": "08fba4038b5b168c",
+    "company": "NVIDIA",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30",
+    "topic": "evaluation",
+    "title_zh": "AutoFA 如何从评测结果中归纳模型失败模式",
+    "original_language": "en",
+    "description": "用实际模型错误说明如何划分失败原因，并据此定位需要调整的数据、奖励或评测题目。",
+    "author": [
+      "Andrea Santilli",
+      "Meriem Boubdir",
+      "Alexey Gronskiy",
+      "Martina G. Vilas",
+      "Ferenc Galko",
+      "Jakub Słowikowski",
+      "Alice Gatti",
+      "Michal Zawalski",
+      "Dongyang Fan",
+      "Seph Mard",
+      "Pablo Ribalta",
+      "Besmira Nushi"
+    ],
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "091b61caa9d6ad3b",
     "company": "Anthropic",
     "title": "Claude is a space to think",
@@ -327,6 +366,18 @@
     "title_zh": "推进面向医疗团队的计算机操作 Agent",
     "original_language": "en",
     "description": "以医疗授权流程说明跨系统 Agent 的用途，并讨论评估、成本与人工控制。"
+  },
+  {
+    "article_id": "09bd3b0c4b550536",
+    "company": "Mistral AI",
+    "title": "Introducing Mistral Multimodal Embed",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Mistral 发布多模态嵌入模型 Clipstral",
+    "original_language": "en",
+    "description": "介绍如何将图像、视频和多语言文本映射到同一向量空间，并对比相关检索与分类结果。",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "09c40cbdb75966e0",
@@ -682,6 +733,25 @@
     "description": "解释 CLI、IDE 和桌面端共享运行框架、状态和事件流的设计。",
     "chinese_archived": true,
     "chinese_url": "https://openai.com/zh-Hans-CN/index/unlocking-the-codex-harness/"
+  },
+  {
+    "article_id": "10d2162787d225eb",
+    "company": "Hugging Face",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Hugging Face 2026 年秋季开源生态报告",
+    "original_language": "en",
+    "description": "用 Hub 数据追踪模型、数据集、许可证和智能体贡献的变化。",
+    "author": [
+      "Ian Reynolds",
+      "Avijit Ghosh",
+      "Brigitte Tousignant",
+      "Adina Yakefu",
+      "Irene Solaiman"
+    ],
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "10dcfe0bfbc53363",
@@ -1135,6 +1205,22 @@
     "topic": "archive",
     "title_zh": "关于美国行政命令、G7 行为准则与布莱切利园峰会的思考",
     "chinese_archived": true
+  },
+  {
+    "article_id": "1d9c27bcf31d58dc",
+    "company": "Google",
+    "title": "Bringing climate risk into focus with GenFocal",
+    "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "用 GenFocal 细化气候风险预测",
+    "original_language": "en",
+    "description": "介绍如何把粗尺度气候模拟转换成细尺度的概率预测，并检验模型对飓风和热浪的刻画。",
+    "author": [
+      "Leonardo Zepeda-Núñez",
+      "Ignacio Lopez-Gomez"
+    ],
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "1dca5df4b44d8aa7",
@@ -2113,6 +2199,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "38e7f0747aa5534c",
+    "company": "GitHub",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "GitHub Copilot 如何让多个智能体并行审查代码",
+    "original_language": "en",
+    "description": "介绍独立审查、结果合并和不同模型组合的设计，并比较缺陷覆盖率与误报。",
+    "author": "Alejandro Carderera de Diego",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "39071a9443e5c8dd",
     "company": "Anthropic",
     "title": "Claude 2",
@@ -3062,6 +3161,19 @@
     "topic": "products",
     "title_zh": "介绍 Claude 4",
     "chinese_archived": true
+  },
+  {
+    "article_id": "4fa80021a48c6614",
+    "company": "Google",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "Google Antigravity 如何协调智能体完成编码任务",
+    "original_language": "en",
+    "description": "通过 Varun Mohan 的访谈了解团队怎样拆分规划、实现和测试，以及怎样让代码库便于智能体验证。",
+    "author": "Lindsay Schneider",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "4ff5ab7d45bc6dc5",
@@ -4178,6 +4290,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "6852b0c2f6764cdd",
+    "company": "Arm",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "Arm 在端侧设备上演示实时翻译与语音合成",
+    "original_language": "en",
+    "description": "用手机运行语言与语音模型的例子说明端侧应用如何在网络受限时工作。",
+    "author": "Gian Marco Iodice",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "688b06fb84f51f17",
     "company": "Anthropic",
     "title": "Our position on open-weights models",
@@ -4910,6 +5035,29 @@
     "original_language": "en",
     "description": "用保留集、评分器校准和逐次实验改进 Agent，避免评测过拟合。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "757d295df471dd78",
+    "company": "Google",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "date": "2026-11-30",
+    "topic": "infrastructure",
+    "title_zh": "在 8192 个 Ironwood 芯片上评测 MoE 训练",
+    "original_language": "en",
+    "description": "用 DeepSeek-V3 说明如何评估 TPU 训练的扩展性及吞吐，并分析并行策略与 FP8 优化。",
+    "author": [
+      "Ran Ran",
+      "Vaibhav Singh",
+      "Matt Davidow",
+      "Nuojin Cheng",
+      "Shuning Jin",
+      "Suraj Kolla",
+      "Zhengxian He",
+      "Daniel Mandragona",
+      "Shuwen Fang"
+    ],
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "762061e9584cb869",
@@ -5675,6 +5823,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "88026d3ebe922f01",
+    "company": "Anthropic",
+    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "date": "2026-11-30",
+    "topic": "products",
+    "title_zh": "Claude 项目向 Team 和 Enterprise 计划开放测试",
+    "original_language": "en",
+    "description": "介绍团队成员可在一个项目中推进研究、文档和代码工作的方式，以及管理员可以控制的选项。",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "8804f3f0e1a2da8b",
     "company": "OpenAI",
     "title": "From Autoencoder to Beta-VAE",
@@ -6009,6 +6169,19 @@
     "topic": "archive",
     "title_zh": "Claude 的“宪法”",
     "chinese_archived": true
+  },
+  {
+    "article_id": "8f8e5493b6b64a5c",
+    "company": "vLLM",
+    "title": "Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2",
+    "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
+    "date": "2026-11-30",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 在 GPU 上实现后缀推测解码",
+    "original_language": "en",
+    "description": "介绍如何从先前响应生成候选词元并在 GPU 上校验，以及吞吐、延迟与内存的实验结果。",
+    "author": "Nishant Revur",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "9023d5a56ff8771f",
@@ -6400,6 +6573,25 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "991b933cfb0cee8c",
+    "company": "Apple",
+    "title": "Do Multimodal Models Imagine Electric Sheep?",
+    "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+    "date": "2026-11",
+    "topic": "research",
+    "title_zh": "多模态模型解空间谜题时会形成怎样的视觉表征",
+    "original_language": "en",
+    "description": "通过空间谜题和模型内部表征分析，检验模型处理不同对象与空间关系时保留了哪些视觉信息。",
+    "author": [
+      "Santhosh Kumar Ramakrishnan",
+      "Carl Vondrick",
+      "Raja Giryes",
+      "Philipp Krähenbühl",
+      "Vladlen Koltun"
+    ],
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "99d3d029848cb1e2",
     "company": "Anthropic",
     "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
@@ -6718,6 +6910,19 @@
     "topic": "archive",
     "title_zh": "Anthropic 再向 Public First Action 捐赠 2000 万美元",
     "chinese_archived": true
+  },
+  {
+    "article_id": "9de6a042f0750e42",
+    "company": "OpenAI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots/",
+    "date": "2026-11-30",
+    "topic": "products",
+    "title_zh": "Smart Biz iT 借助 dot 为小企业打造网络安全教练",
+    "original_language": "en",
+    "description": "通过一家小团队的案例了解如何用智能体协作整理日常任务，并把安全经验转成企业能执行的计划。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/smart-biz-it-dots/",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "9e4ef9c155b6d9f3",
@@ -7052,6 +7257,18 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "a5b261eb143af56b",
+    "company": "Google",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "date": "2026-11-30",
+    "topic": "products",
+    "title_zh": "Google 为搜索服务历史记录增设 AI 训练选项",
+    "original_language": "en",
+    "description": "介绍如何保留搜索、地图与购物服务的历史记录，同时选择未来活动是否用于生成式 AI 训练。",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "a66075dc0af41a68",
     "company": "Anthropic",
     "title": "Ask Claude about the Anthropic Economic Index",
@@ -7060,6 +7277,20 @@
     "topic": "archive",
     "title_zh": "向 Claude 提问 Anthropic 经济指数",
     "chinese_archived": true
+  },
+  {
+    "article_id": "a6a9c6448b198e8c",
+    "company": "Qwen",
+    "title": "Qwen Code Weekly: Hand Tasks to Another Session, Push Scheduled-Task Results to an Address You Choose, Browse Generated Files on One Page",
+    "url": "https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-26/",
+    "date": "2026-11-26",
+    "topic": "products",
+    "title_zh": "Qwen Code 周报：给另一个会话派活，定时任务结果可推送到指定地址，生成的文件集中看",
+    "original_language": "en",
+    "description": "介绍在会话之间交接任务、向指定渠道推送定时任务结果，以及集中浏览 Web Shell 生成的文件。",
+    "author": "Qwen Team",
+    "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-26/",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "a6aa0996df7b73a9",
@@ -7494,6 +7725,22 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "b02cbc72f38524d4",
+    "company": "AWS",
+    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+    "date": "2026-11-30",
+    "topic": "evaluation",
+    "title_zh": "在 SageMaker AI 微调语言模型时记录 FLOPs",
+    "original_language": "en",
+    "description": "介绍如何用开源计量工具记录微调计算量，并整理可供审计的运行证据。",
+    "author": [
+      "Shukhrat Khodjaev",
+      "Alexander Tselikov"
+    ],
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "b05d2a6ff4893e4d",
     "company": "Anthropic",
     "title": "How AI is transforming work at Anthropic",
@@ -7502,6 +7749,19 @@
     "topic": "research",
     "title_zh": "AI 如何改变 Anthropic 的工作方式",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b0781d4fb6cfd139",
+    "company": "Allen Institute for AI",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Ai2 发布 Olmicro 小型混合架构模型系列",
+    "original_language": "en",
+    "description": "介绍五种参数规模共用的开放训练方案，以及混合架构对内存与模型能力的影响。",
+    "author": "Kyle Wiggers",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "b085c7f1762bfee8",
@@ -8616,6 +8876,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c874fa3a7bd8a0d0",
+    "company": "NVIDIA",
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "后训练 Nemotron 3.5 Super VL 以适应浏览器任务",
+    "original_language": "en",
+    "description": "介绍用 NeMo Gym 和 NeMo RL 定义受控任务的成功条件，并衡量训练前后的行为变化。",
+    "author": "Chris Alexiuk",
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "c9007427c31b4a2e",
     "company": "LangChain",
     "title": "Why agent governance starts with observability",
@@ -9261,6 +9534,23 @@
     "chinese_archived": true
   },
   {
+    "article_id": "d8ce1ccdf4ac4fcb",
+    "company": "IBM",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Granite Docling V2 面向端到端文档转换",
+    "original_language": "en",
+    "description": "介绍两种小型视觉语言模型怎样把文档页转为结构化内容，并比较处理速度与准确率。",
+    "author": [
+      "Ahmed Nassar",
+      "Peter Staar",
+      "Madison Lee"
+    ],
+    "added_on": "2026-12-01"
+  },
+  {
     "article_id": "d8f5ba2b5c6d45ce",
     "company": "Anthropic",
     "title": "How scientists are using Claude to accelerate research and discovery",
@@ -9410,6 +9700,19 @@
     "original_language": "en",
     "description": "以 Gemini 生成 SVG 海报为例，比较代码定义的插图和位图在文字、布局与图形细节修改上的取舍。",
     "added_on": "2026-11-29"
+  },
+  {
+    "article_id": "dd4f35e3c7e9d2fd",
+    "company": "GitHub",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "date": "2026-11-30",
+    "topic": "evaluation",
+    "title_zh": "GitHub 上的私密漏洞报告如何改变开源安全协作",
+    "original_language": "en",
+    "description": "基于平台数据观察私密报告的采用、维护者的处理速度和公告信息完整性。",
+    "author": "Jonathan Evans",
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "df360eb5303ac31f",
@@ -10194,6 +10497,23 @@
     "description": "Drew Breunig 通过演讲讨论生成结果为什么容易趋同，以及如何让人的判断和意外发现参与创作。",
     "author": "Drew Breunig",
     "added_on": "2026-11-25"
+  },
+  {
+    "article_id": "f0ce5b4c1fa8f945",
+    "company": "OpenAI",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "date": "2026-11-30",
+    "topic": "evaluation",
+    "title_zh": "OpenAI 提出让人类保持控制的 AI 安全原则",
+    "original_language": "en",
+    "description": "介绍 OpenAI 对共同安全标准、模型能力边界和人类监督的主张。",
+    "author": [
+      "Sam Altman",
+      "Greg Brockman",
+      "OpenAI"
+    ],
+    "added_on": "2026-12-01"
   },
   {
     "article_id": "f140eb9aaf81ef6b",

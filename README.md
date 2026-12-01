@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 907 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 928 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -18,6 +18,7 @@
 
 #### Allen Institute for AI
 
+- [Ai2 发布 Olmicro 小型混合架构模型系列](<https://huggingface.co/blog/allenai/olmicro>) · 2026-11-30 · 仅原文
 - [RoboTrack：面向真实机器人操作的点追踪](<https://huggingface.co/blog/allenai/robotrack>) · 2026-11-23 · 仅原文
 
 #### Anthropic
@@ -201,6 +202,7 @@
 - [拆分与缩放：三维潜在表示](<https://machinelearning.apple.com/research/split-scale-latent-3d>) · 2026-11-16 · 仅原文
 - [用状态加权融合改善长上下文检索](<https://machinelearning.apple.com/research/weighted-state-souping>) · 2026-11 · 仅原文
 - [状态空间模型的门控怎样影响记忆和上下文学习](<https://machinelearning.apple.com/research/gating-memorization-in-context>) · 2026-11 · 仅原文
+- [多模态模型解空间谜题时会形成怎样的视觉表征](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) · 2026-11 · 仅原文
 
 #### Cursor
 
@@ -222,6 +224,7 @@
 
 #### Google
 
+- [用 GenFocal 细化气候风险预测](<https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/>) · 2026-11-30 · 仅原文
 - [改进 Transformer 的残差连接](<https://research.google/blog/supercharging-transformer-residual-connections/>) · 2026-11-23 · 仅原文
 - [在 Google TPU 上用 Tunix 与 Gemma 4 做多轮 Agent 强化学习](<https://developers.googleblog.com/en/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/>) · 2026-11-19 · 仅原文
 - [Gemini Decisions API：快速且经过校准的多模态判断](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/>) · 2026-11-11 · 仅原文
@@ -237,8 +240,13 @@
 
 #### Hugging Face
 
+- [Hugging Face 2026 年秋季开源生态报告](<https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>) · 2026-11-30 · 仅原文
 - [如何构建、训练与评估多智能体系统](<https://huggingface.co/blog/training-swarms>) · 2026-11-26 · 仅原文
 - [Rumble-2-Flash：支持 40 多种语言的轻量开放语音模型](<https://huggingface.co/blog/rumble-2-flash>) · 2026-11-18 · 仅原文
+
+#### IBM
+
+- [Granite Docling V2 面向端到端文档转换](<https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models>) · 2026-11-30 · 仅原文
 
 #### IBM Research
 
@@ -264,6 +272,10 @@
 
 - [TokenEconomizer：用历史经验降低编码 Agent 的开销](<https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/>) · 2026-11-16 · 仅原文
 - [用模拟学生学习改进 AI 辅导](<https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/>) · 2026-10-12 · 仅原文
+
+#### Mistral AI
+
+- [Mistral 发布多模态嵌入模型 Clipstral](<https://mistral.ai/news/mistral-multimodal-embed/>) · 2026-11-30 · 仅原文
 
 #### NeuML
 
@@ -380,6 +392,10 @@
 
 - [Architect Labs 用 AI 探索并验证 Frostbite CPU 架构](<https://architectlabs.com/blog/frostbite>) · 2026-11-18 · 仅原文
 
+#### Arm
+
+- [Arm 在端侧设备上演示实时翻译与语音合成](<https://huggingface.co/blog/Arm/edge-ai-in-wonderland>) · 2026-11-30 · 仅原文
+
 #### AWS
 
 - [Bedrock AgentCore 新增 Strands 默认配置、内置工具与生命周期钩子](<https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/>) · 2026-11-19 · 仅原文
@@ -409,12 +425,14 @@
 
 #### GitHub
 
+- [GitHub Copilot 如何让多个智能体并行审查代码](<https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/>) · 2026-11-30 · 仅原文
 - [如何为遗留应用选择下一步改造](<https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/>) · 2026-11-25 · 仅原文
 - [构建 Agent Host Protocol：让会话跨设备接续](<https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/>) · 2026-11-17 · 仅原文
 - [一次编写，跨 Agent 运行：Skills 实践指南](content/GitHub/%E5%AE%98%E6%96%B9/2026-11-12_%E4%B8%80%E6%AC%A1%E7%BC%96%E5%86%99%EF%BC%8C%E8%B7%A8%20Agent%20%E8%BF%90%E8%A1%8C%EF%BC%9ASkills%20%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97.%E4%B8%AD%E6%96%87.md) · 2026-11-12 · 中文译文 · [原文](<https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/>)
 
 #### Google
 
+- [Google Antigravity 如何协调智能体完成编码任务](<https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/>) · 2026-11-30 · 仅原文
 - [用 Agent Retrieval 检索文件和视频并返回来源](<https://developers.googleblog.com/en/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/>) · 2026-11-24 · 仅原文
 - [将内部 Cloud Run MCP 服务安全接入 Gemini Enterprise](<https://developers.googleblog.com/en/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/>) · 2026-11-20 · 仅原文
 - [从 Google Duplex 到 Gemini 代打商家电话](<https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/>) · 2026-11-20 · 仅原文
@@ -470,6 +488,7 @@
 
 #### NVIDIA
 
+- [后训练 Nemotron 3.5 Super VL 以适应浏览器任务](<https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/>) · 2026-11-30 · 仅原文
 - [用公开数据微调 Nemotron 3.5 Parse 并加速推理](<https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin>) · 2026-11-26 · 仅原文
 - [用 Megatron Core 准备市场预测模型的训练数据](<https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/>) · 2026-11-24 · 仅原文
 - [在仿真中训练 Microduck 避障并迁移到实机](<https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance>) · 2026-11-24 · 仅原文
@@ -556,6 +575,7 @@
 
 #### Google
 
+- [在 8192 个 Ironwood 芯片上评测 MoE 训练](<https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/>) · 2026-11-30 · 仅原文
 - [用 MaxText 的 Streaming DiLoCo 跨地区训练大模型](<https://developers.googleblog.com/en/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/>) · 2026-11-19 · 仅原文
 - [加速大型 Git 仓库上的开发](<https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/>) · 2026-11-17 · 仅原文
 - [如何为长会话 Agent 规划 GKE 节点池](<https://developers.googleblog.com/en/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/>) · 2026-11-16 · 仅原文
@@ -591,6 +611,7 @@
 
 #### vLLM
 
+- [vLLM 在 GPU 上实现后缀推测解码](<https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2>) · 2026-11-30 · 仅原文
 - [vLLM-GR 面向生成式推荐的推理优化](<https://vllm.ai/blog/2026-11-24-vllm-gr-announcement>) · 2026-11-24 · 仅原文
 - [vLLM 首日支持文心 ERNIE 5.5 Flash Preview](<https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview>) · 2026-11-24 · 仅原文
 - [MoRI UMBP：把 Agent 推理的 KV 缓存放在 NVMe 上](<https://vllm.ai/blog/2026-11-23-skip-the-dram-tier>) · 2026-11-23 · 仅原文
@@ -673,6 +694,7 @@
 
 #### AWS
 
+- [在 SageMaker AI 微调语言模型时记录 FLOPs](<https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/>) · 2026-11-30 · 仅原文
 - [渣打银行集团自动化生成式 AI 风险评估的实践](<https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/>) · 2026-11-20 · 仅原文
 - [用 AgentCore Gateway 保护 Agent 工具调用中的敏感数据](<https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway/>) · 2026-11-19 · 仅原文
 
@@ -695,6 +717,7 @@
 
 #### GitHub
 
+- [GitHub 上的私密漏洞报告如何改变开源安全协作](<https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/>) · 2026-11-30 · 仅原文
 - [ReviewBench：AI 代码审查的开放基准](<https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/>) · 2026-10-05 · 仅原文
 
 #### Google
@@ -727,10 +750,12 @@
 
 #### NVIDIA
 
+- [AutoFA 如何从评测结果中归纳模型失败模式](<https://huggingface.co/blog/nvidia/autofa>) · 2026-11-30 · 仅原文
 - [NVIDIA Vera Rubin NVL72 的 MLPerf Agent 推理测试](<https://developer.nvidia.cn/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/>) · 2026-11-16 · 官方中文版 · [原文](<https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/>)
 
 #### OpenAI
 
+- [OpenAI 提出让人类保持控制的 AI 安全原则](<https://openai.com/index/people-must-remain-in-control-of-the-future/>) · 2026-11-30 · 仅原文
 - [用 Codex Security 把安全审查纳入开发流程](<https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security>) · 2026-11-23 · 仅原文
 - [OpenAI 与 Cisco 推出 Shirudo](<https://openai.com/index/introducing-shirudo/>) · 2026-11-23 · 仅原文
 - [困惑度与智能](<https://openai.com/index/perplexity-and-intelligence/>) · 2026-11-22 · 仅原文
@@ -753,6 +778,7 @@
 
 #### Anthropic
 
+- [Claude 项目向 Team 和 Enterprise 计划开放测试](<https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise>) · 2026-11-30 · 仅原文
 - [将 Claude Artifacts 安装为 Mac 和 Windows 应用](<https://claude.com/resources/articles/install-as-app>) · 2026-11-24 · 仅原文
 - [推出 Claude Ship](<https://claude.com/resources/articles/introducing-claude-ship>) · 2026-11-23 · 仅原文
 - [KPMG 如何在使用 AI 时保护客户数据](<https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data>) · 2026-11-23 · 仅原文
@@ -848,6 +874,7 @@
 
 #### Google
 
+- [Google 为搜索服务历史记录增设 AI 训练选项](<https://blog.google/products-and-platforms/products/search/search-services-history-controls/>) · 2026-11-30 · 仅原文
 - [Google 搜索加入更多个性化能力](<https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/>) · 2026-11-23 · 仅原文
 - [让 Gemini 在 Mac 上操作应用和处理重复任务](<https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/>) · 2026-11-19 · 仅原文
 - [Gemini 应用支持内存较小的 Android 设备](<https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/>) · 2026-11-18 · 仅原文
@@ -898,6 +925,8 @@
 
 #### OpenAI
 
+- [Smart Biz iT 借助 dot 为小企业打造网络安全教练](<https://openai.com/zh-Hans-CN/business/customer-stories/smart-biz-it-dots/>) · 2026-11-30 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/smart-biz-it-dots/>)
+- [Netomi 为企业开启智能体网络新可能](<https://openai.com/zh-Hans-CN/business/customer-stories/netomi-2026/>) · 2026-11-30 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/netomi-2026/>)
 - [Hebbia 如何用 GPT-6 Astra 改进金融研究](<https://openai.com/business/customer-stories/hebbia/>) · 2026-11-20 · 仅原文
 - [OpenAI 发布 ChatGPT for Sales](<https://openai.com/index/introducing-chatgpt-for-sales/>) · 2026-11-17 · 仅原文
 - [Astra for Law：法律工作中的专业 AI](<https://openai.com/zh-Hans-CN/index/astra-law-6-2/>) · 2026-11-17 · 官方中文版 · [原文](<https://openai.com/index/astra-law-6-2/>)
@@ -920,6 +949,7 @@
 - [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · 2026-11-29 · 仅原文
 - [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · 2026-11-28 · 仅原文
 - [Qwen Code v0.28.6 支持托管会话暂停与恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6>) · 2026-11-26 · 仅原文
+- [Qwen Code 周报：给另一个会话派活，定时任务结果可推送到指定地址，生成的文件集中看](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-26/>) · 2026-11-26 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-26/>)
 - [Qwen Code v0.28.7 的 CLI 支持 Harness 内核](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7>) · 2026-11-26 · 仅原文
 - [Qwen Code 周报：Qwen4-Max、多会话 Worktree 与群聊推送](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-19/>) · 2026-11-19 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-19/>)
 - [Qwen4-Max：新同事，已就位](<https://qwen.ai/blog?id=qwen4-max>) · 2026-11-16 · 中文原文

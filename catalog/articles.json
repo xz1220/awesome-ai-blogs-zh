@@ -984,6 +984,46 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "167cc122864d48b1",
+    "company": "IBM Research",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01",
+    "topic": "engineering",
+    "title_zh": "IBM Research 如何用配置改进 CUGA 智能体的运行框架",
+    "original_language": "en",
+    "description": "通过 VAKRA 的实践讨论哪些行为适合交给运行框架控制，以及团队如何比较配置变化的效果。",
+    "author": [
+      "Segev Shlomov",
+      "Ankita Naik",
+      "Harold Ship",
+      "Anupama Murthi",
+      "Hamid Adebayo",
+      "Erez Bilgory",
+      "Asaf Adi",
+      "Merve Unuvar"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
+    "article_id": "16a02f697ee2dd2d",
+    "company": "NVIDIA",
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+    "date": "2026-12-01",
+    "topic": "infrastructure",
+    "title_zh": "NVIDIA 为智能体工作负载提供数据处理参考架构",
+    "original_language": "en",
+    "description": "从企业数据准备与带宽瓶颈入手，说明参考架构如何组织数据处理和加速资源。",
+    "author": [
+      "Hiral Jasani",
+      "Nick Becker",
+      "Jason Hardy",
+      "Todd Mostak"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "17af56100ac622bb",
     "company": "Anthropic",
     "title": "Circuits Updates – April 2024",
@@ -1351,6 +1391,24 @@
     },
     "qa": "passed",
     "translation_model": "kimi-code/k3-256k"
+  },
+  {
+    "article_id": "2095bf3e0f1c4325",
+    "company": "Cloudflare",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "date": "2026-12-01",
+    "topic": "evaluation",
+    "title_zh": "Cloudflare 评估格密码新研究的实际影响",
+    "original_language": "en",
+    "description": "梳理有关格问题的理论结果、所需计算条件与现行抗量子密码的部署判断。",
+    "author": [
+      "JP Aumasson",
+      "Mari Galicer",
+      "Christopher Patton",
+      "Bas Westerbaan"
+    ],
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "20a930aebfd2490c",
@@ -1834,13 +1892,16 @@
     "article_id": "2f1c65ad4b7ec380",
     "company": "GitHub",
     "title": "Building the Agent Host Protocol for sessions that continue across devices",
-    "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
     "date": "2026-11-17",
     "topic": "engineering",
     "title_zh": "构建 Agent Host Protocol：让会话跨设备接续",
     "original_language": "en",
     "description": "介绍 GitHub 如何让不同客户端连接同一 Agent 会话及其运行状态。",
-    "added_on": "2026-11-19"
+    "added_on": "2026-11-19",
+    "aliases": [
+      "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+    ]
   },
   {
     "article_id": "2f22c4fbcfb394f6",
@@ -1860,6 +1921,19 @@
     "date": "2026-09-22",
     "topic": "products",
     "chinese_archived": true
+  },
+  {
+    "article_id": "2fb1ea62e4cbb39e",
+    "company": "vLLM",
+    "title": "Day 0 support for Amazon Ergo on vLLM",
+    "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+    "date": "2026-12-01",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 在 Amazon Ergo 发布当天提供推理支持",
+    "original_language": "en",
+    "description": "介绍支持的硬件、混合专家模型的并行部署方案，以及 KV 缓存和推测解码优化。",
+    "author": "Inferact and Amazon Frontier Model Research",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "2fce942bef9f44eb",
@@ -1937,6 +2011,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3048bf3e024d45ff",
+    "company": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "date": "2026-12-01",
+    "topic": "products",
+    "title_zh": "OpenAI 在 re:Invent 宣布扩大与 AWS 的合作",
+    "original_language": "en",
+    "description": "梳理 Amazon Bedrock 上的模型供应、企业部署支持和网络防护方向的合作更新。",
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "3092873dd67884e1",
     "company": "OpenAI",
     "title": "Adversarial Attacks on LLMs",
@@ -1992,6 +2078,22 @@
       "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/"
     ],
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "32f27fad36cd0173",
+    "company": "T-Tech",
+    "title": "T-Decision-1: Open models for decisions in Russian and English",
+    "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+    "date": "2026-12-01",
+    "topic": "research",
+    "title_zh": "T-Tech 发布面向俄语和英语决策任务的 T-Decision-1",
+    "original_language": "en",
+    "description": "介绍开放决策模型的设计、俄语评测集的构建，以及两种语言的实验结果。",
+    "author": [
+      "Anatoly Potapov",
+      "Ramil Latypov"
+    ],
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "337e3f19ed608da6",
@@ -2202,14 +2304,17 @@
     "article_id": "38e7f0747aa5534c",
     "company": "GitHub",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "date": "2026-11-30",
     "topic": "engineering",
     "title_zh": "GitHub Copilot 如何让多个智能体并行审查代码",
     "original_language": "en",
     "description": "介绍独立审查、结果合并和不同模型组合的设计，并比较缺陷覆盖率与误报。",
     "author": "Alejandro Carderera de Diego",
-    "added_on": "2026-12-01"
+    "added_on": "2026-12-01",
+    "aliases": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    ]
   },
   {
     "article_id": "39071a9443e5c8dd",
@@ -2229,6 +2334,19 @@
     "topic": "products",
     "title_zh": "Anthropic 发布负责任扩展政策",
     "chinese_archived": true
+  },
+  {
+    "article_id": "395ab4f3b85d0570",
+    "company": "AWS",
+    "title": "AWS is making a higher standard of security possible",
+    "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+    "date": "2026-12-01",
+    "topic": "evaluation",
+    "title_zh": "AWS 在 re:Invent 公布持续安全检查与合规工具更新",
+    "original_language": "en",
+    "description": "梳理 AWS Continuum 在软件供应链与智能体安全方面的扩展，以及新的合规证据工具。",
+    "author": "Dr. Matt Wood",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "3966b026c35e1e97",
@@ -2388,6 +2506,19 @@
     "topic": "research",
     "title_zh": "配备网络工具包的大语言模型可以在企业规模的计算机网络上执行多阶段网络行动",
     "chinese_archived": true
+  },
+  {
+    "article_id": "3df6baf43a86848d",
+    "company": "AWS",
+    "title": "AWS builds for more ambitious agents",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "date": "2026-12-01",
+    "topic": "products",
+    "title_zh": "AWS 在 re:Invent 发布 Amazon Ergo 与智能体治理更新",
+    "original_language": "en",
+    "description": "梳理 Amazon Ergo、AWS Greenlight 和 Bedrock 智能体运行基础设施的发布。",
+    "author": "Dr. Matt Wood",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "3dfc9f353bfc10d6",
@@ -2784,6 +2915,19 @@
     "original_language": "en",
     "description": "讨论 AI 在科研任务上表现不均的原因，以及如何判断哪些环节已经能提速。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "4429878c784dc5cc",
+    "company": "Allen Institute for AI",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "date": "2026-12-01",
+    "topic": "research",
+    "title_zh": "Ai2 发布用多种模拟环境训练的 DR Tulu 2",
+    "original_language": "en",
+    "description": "介绍如何构造用于训练深度研究智能体的模拟信息环境，以及如何验证其中学到的能力能否迁移到真实网页。",
+    "author": "Kyle Wiggers",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "449a5ebbef16a4ba",
@@ -4672,13 +4816,16 @@
     "article_id": "6f397884428e9f0f",
     "company": "GitHub",
     "title": "ReviewBench: An open benchmark for AI code review",
-    "url": "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "date": "2026-10-05",
     "topic": "evaluation",
     "title_zh": "ReviewBench：AI 代码审查的开放基准",
     "original_language": "en",
     "description": "看 GitHub 如何设计面向 AI 代码审查的可重复评估。",
-    "added_on": "2026-11-19"
+    "added_on": "2026-11-19",
+    "aliases": [
+      "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/"
+    ]
   },
   {
     "article_id": "6f42239c080ae496",
@@ -5060,6 +5207,22 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "7614136c26e5a116",
+    "company": "vLLM",
+    "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+    "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+    "date": "2026-12-01",
+    "topic": "infrastructure",
+    "title_zh": "Inferact 与 Red Hat 为 Kimi K3.1 Pro 和 Muse Spark Open 提供推测解码",
+    "original_language": "en",
+    "description": "说明新草稿模型的评测结果，以及 vLLM 中支持两类模型的 KV 缓存改进。",
+    "author": [
+      "Helen Zhao",
+      "Zixi Qi"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "762061e9584cb869",
     "company": "AWS",
     "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
@@ -5284,6 +5447,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "7ba84b2c2c80261c",
+    "company": "IBM",
+    "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Granite Embedding Vision R2 面向可视文档检索",
+    "original_language": "en",
+    "description": "比较单向量与多向量表示的搜索效果、编码速度和索引规模。",
+    "author": [
+      "Radu Florian",
+      "Parul Awasthy",
+      "Aashka Trivedi",
+      "Madison Lee",
+      "Yahan Yang"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "7bd3476504f89b80",
     "company": "Anthropic",
     "title": "Anthropic partners with BCG",
@@ -5345,14 +5527,17 @@
     "article_id": "7d5c43e3274406d0",
     "company": "GitHub",
     "title": "How to choose the next safe step in application modernization",
-    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
     "date": "2026-11-25",
     "topic": "engineering",
     "title_zh": "如何为遗留应用选择下一步改造",
     "original_language": "en",
     "description": "从现有行为和回归验证入手，把应用现代化拆成一次可以验证的小改动，并说明怎样复用这套流程。",
     "author": "Sam Quakenbush",
-    "added_on": "2026-11-26"
+    "added_on": "2026-11-26",
+    "aliases": [
+      "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+    ]
   },
   {
     "article_id": "7e61e3d8245b71dd",
@@ -5593,6 +5778,19 @@
     "author": "月之暗面"
   },
   {
+    "article_id": "832e1784a7f8e737",
+    "company": "Microsoft",
+    "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+    "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+    "date": "2026-12-01",
+    "topic": "engineering",
+    "title_zh": "用 Agent Framework 和 Foundry 构建 .NET 决策智能体",
+    "original_language": "en",
+    "description": "以工单分类为例，说明如何定义结构化决策结果，并在本地和 Foundry 托管环境中运行同一实现。",
+    "author": "Bruno Capuano",
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "8330c219eab8f928",
     "company": "Anthropic",
     "title": "Claude for Creative Work",
@@ -5634,6 +5832,19 @@
     "title_zh": "OpenAI 与 Cisco 推出 Shirudo",
     "description": "介绍用于 Linux 的开源防护运行时，以及管理员如何在正式补丁部署前降低已知漏洞风险。",
     "added_on": "2026-11-24"
+  },
+  {
+    "article_id": "83e121e4006f9d08",
+    "company": "Microsoft",
+    "title": "Accelerate SharePoint Embedded development with coding agents",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/",
+    "date": "2026-12-01",
+    "topic": "engineering",
+    "title_zh": "用编码智能体开发 SharePoint Embedded 应用",
+    "original_language": "en",
+    "description": "介绍如何在开发环境中使用相关工具，以及怎样把智能体的访问和操作控制在适当范围。",
+    "author": "Steve Pucelik",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "845fd769a93fbee8",
@@ -5846,6 +6057,24 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8865f1872d6a4d13",
+    "company": "Google DeepMind",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "date": "2026-12-01",
+    "topic": "research",
+    "title_zh": "用 Google Antigravity 整理论文数据与核对引文",
+    "original_language": "en",
+    "description": "介绍如何把论文中的信息整理成可核查的数据，并把书目和正文主张关联回原始材料。",
+    "author": [
+      "Anoushka Mazumdar",
+      "Lindsay Willmore",
+      "Taylan Cemgil",
+      "Johannes Welbl"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "88bd06d7e0e9b82f",
     "company": "Allen Institute for AI",
     "title": "Where scientists draw the line on AI agents",
@@ -6009,7 +6238,7 @@
     "article_id": "8bc9138e516754eb",
     "company": "GitHub",
     "title": "Build once, run on any agent: A practical guide to agent skills",
-    "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
     "date": "2026-11-12",
     "topic": "engineering",
     "title_zh": "一次编写，跨 Agent 运行：Skills 实践指南",
@@ -6025,7 +6254,10 @@
       "confirmed_on": "2026-11-16"
     },
     "qa": "passed",
-    "translation_model": "kimi-code/k3-256k"
+    "translation_model": "kimi-code/k3-256k",
+    "aliases": [
+      "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+    ]
   },
   {
     "article_id": "8bdd4935b0b1e150",
@@ -6923,6 +7155,18 @@
     "description": "通过一家小团队的案例了解如何用智能体协作整理日常任务，并把安全经验转成企业能执行的计划。",
     "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/smart-biz-it-dots/",
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "9e45f8192bad7237",
+    "company": "Mistral AI",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "date": "2026-12-01",
+    "topic": "research",
+    "title_zh": "Voxtral Transcribe 3 的多语种转写与说话人区分",
+    "original_language": "en",
+    "description": "介绍模型设计、多语言转写评测和说话人区分的实验结果。",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "9e4ef9c155b6d9f3",
@@ -8126,6 +8370,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "b71a10c214a5a104",
+    "company": "NVIDIA",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+    "date": "2026-12-01",
+    "topic": "infrastructure",
+    "title_zh": "用 Groq 3 LPX 降低智能体安全检查的决策延迟",
+    "original_language": "en",
+    "description": "介绍用于提示和工具调用检查的决策模型如何嵌入智能体流程，以及加速器对检查延迟的影响。",
+    "author": [
+      "Seth Weidman",
+      "Tim Jaschek",
+      "Shaunak Joshi",
+      "Julian Francisco",
+      "Andrew Ling"
+    ],
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "b86216cf8bfbd2b7",
     "company": "Anthropic",
     "title": "Teaching Claude why",
@@ -8416,6 +8679,19 @@
     "description": "以真实代码库为例，观察 AI 编程如何与持续交付并行。",
     "chinese_url": "https://cursor.com/cn/blog/navan",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "bfa13762078173a4",
+    "company": "Microsoft",
+    "title": "Everything released in November 2026 for Azure Developer CLI",
+    "url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
+    "date": "2026-12-01",
+    "topic": "products",
+    "title_zh": "Azure Developer CLI 11 月更新带来正式可用的 Foundry 扩展",
+    "original_language": "en",
+    "description": "梳理新扩展的发布状态，以及面向 Foundry 和 Logic Apps 的部署工具变化。",
+    "author": "Kristen Womack",
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "bfc4355d370530a8",
@@ -8794,6 +9070,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "c74c6b8fe723db65",
+    "company": "AWS",
+    "title": "AWS builds new paths from idea to app for developers",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "AWS 为编码智能体更新团队协作与应用部署工具",
+    "original_language": "en",
+    "description": "介绍 Kiro Crew、Amplify 和 AWS Emulator，覆盖从协作编写到本地测试与部署的环节。",
+    "author": "Eric Johnson",
+    "added_on": "2026-12-02"
+  },
+  {
     "article_id": "c765441e9673d957",
     "company": "Anthropic",
     "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
@@ -8911,6 +9200,25 @@
     "original_language": "en",
     "description": "介绍面向结构化提取的新版模型、适用任务与开放方式。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "c933d9097d7618e8",
+    "company": "NVIDIA",
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+    "date": "2026-12-01",
+    "topic": "infrastructure",
+    "title_zh": "NVIDIA 扩展在轨计算与地理空间智能体平台",
+    "original_language": "en",
+    "description": "介绍在轨计算平台怎样接入卫星观测数据处理，以及用于地理空间分析的工作流。",
+    "author": [
+      "May Casterline",
+      "Jenn Yonemitsu",
+      "Rohil Bhargava",
+      "Frank Bunger",
+      "Stephanie Rubenstein"
+    ],
+    "added_on": "2026-12-02"
   },
   {
     "article_id": "c99702fc56c66e79",
@@ -9705,14 +10013,17 @@
     "article_id": "dd4f35e3c7e9d2fd",
     "company": "GitHub",
     "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
     "date": "2026-11-30",
     "topic": "evaluation",
     "title_zh": "GitHub 上的私密漏洞报告如何改变开源安全协作",
     "original_language": "en",
     "description": "基于平台数据观察私密报告的采用、维护者的处理速度和公告信息完整性。",
     "author": "Jonathan Evans",
-    "added_on": "2026-12-01"
+    "added_on": "2026-12-01",
+    "aliases": [
+      "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+    ]
   },
   {
     "article_id": "df360eb5303ac31f",

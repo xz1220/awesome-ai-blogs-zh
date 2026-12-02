@@ -34,9 +34,10 @@
 - [Cursor Blog](<https://cursor.com/blog>) — AI 编程产品、长程 Agent 和内部工程实践。
 - [Google AI Blog](<https://blog.google/innovation-and-ai/technology/ai/>) — Google 的 AI 产品、模型应用与用户体验。 [订阅](<https://blog.google/innovation-and-ai/technology/ai/rss/>)
 - [Google Developers Blog](<https://developers.googleblog.com/>) — Gemini、Agent UI 和开发平台的实现与用法。
-- [GitHub Blog · AI & ML](<https://github.blog/ai-and-ml/>) — Copilot、编码 Agent、开源协作与开发流程。
+- [GitHub Blog · AI & ML](<https://blog.github.com/ai-and-ml/>) — Copilot、编码 Agent、开源协作与开发流程。
 - [Microsoft Developer Blogs](<https://devblogs.microsoft.com/>) — Agent Framework 与开发工具的实践指南。
 - [AWS Machine Learning Blog](<https://aws.amazon.com/blogs/machine-learning/>) — AI 应用从原型到部署的案例、架构和运维实践。 [订阅](<https://aws.amazon.com/blogs/machine-learning/feed/>)
+- [AWS News Blog · Artificial Intelligence](<https://aws.amazon.com/blogs/aws/category/artificial-intelligence/>) — AWS 机器学习与智能体产品首发、基础设施和安全治理更新。 [订阅](<https://aws.amazon.com/blogs/aws/category/artificial-intelligence/feed/>)
 - [NVIDIA Technical Blog](<https://developer.nvidia.com/blog/>) — GPU、推理优化、集群编排和 Agent 基础设施。
 - [Cloudflare Blog · AI](<https://blog.cloudflare.com/tag/ai/>) — 边缘推理、Agent 运行服务和基础设施经验。
 - [Linear Now](<https://linear.app/now>) — Linear 团队的产品设计、协作方法和工程实践。

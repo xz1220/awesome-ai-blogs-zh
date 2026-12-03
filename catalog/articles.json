@@ -2023,6 +2023,18 @@
     "added_on": "2026-12-02"
   },
   {
+    "article_id": "306779937977416c",
+    "company": "Anthropic",
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "Claude Managed Agents 在 Amazon Bedrock 上开放公测",
+    "original_language": "en",
+    "description": "介绍托管智能体的构建和部署方式，以及如何沿用 AWS 的身份、治理和基础设施能力。",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "3092873dd67884e1",
     "company": "OpenAI",
     "title": "Adversarial Attacks on LLMs",
@@ -3504,6 +3516,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "53540c31dd948603",
+    "company": "LangChain",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    "date": "2026-12-02",
+    "topic": "engineering",
+    "title_zh": "用生产轨迹微调 LangChain 文档智能体的开源模型",
+    "original_language": "en",
+    "description": "介绍如何从线上轨迹构造评测问题和训练任务，再对照离线与实际部署结果。",
+    "author": "LangChain Labs",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "5366723156519556",
     "company": "OpenAI",
     "title": "Time awareness and async input for personal agents",
@@ -3853,6 +3878,34 @@
     "chinese_archived": true
   },
   {
+    "article_id": "5c2bf9e7fd8ec725",
+    "company": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "OpenAI 分析企业用户对前沿推理模型的需求",
+    "original_language": "en",
+    "description": "从产品使用数据观察不同岗位的请求变化，并分析模型评测表现与用量增长之间的关系。",
+    "author": [
+      "Elliott Mokski",
+      "Suproteem Sarkar"
+    ],
+    "added_on": "2026-12-03"
+  },
+  {
+    "article_id": "5ccdb554683c8f8c",
+    "company": "Qwen",
+    "title": "Release v0.29.2",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.2 完善模型设置与阿拉伯语支持",
+    "original_language": "en",
+    "description": "介绍 Web Shell 的按模型默认设置、阿拉伯语与从右到左布局，以及独立工具调用的预处理并发。",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "5cda8fddacd5c5ca",
     "company": "Anthropic",
     "title": "Finding bugs across the Python ecosystem with Claude and property-based testing",
@@ -3881,6 +3934,18 @@
     "topic": "research",
     "title_zh": "探索模型福祉",
     "chinese_archived": true
+  },
+  {
+    "article_id": "5cfb09680a27c53a",
+    "company": "Mistral AI",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "Mistral 的 Keyrings 水印与 TextOrca 检测器",
+    "original_language": "en",
+    "description": "介绍如何在保留生成多样性的前提下为文本添加水印，并评估与推测解码同时使用的表现。",
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "5d3f1a46c035f064",
@@ -4129,6 +4194,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "614aa61b7f699354",
+    "company": "Mistral AI",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "Mistral 将生成内容标记与检测引入产品",
+    "original_language": "en",
+    "description": "介绍水印与 C2PA 来源元数据怎样用于识别生成内容，并说明不同部署方式支持的选项。",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "61967ef293614fa6",
     "company": "OpenAI",
     "title": "Self-Supervised Representation Learning",
@@ -4314,6 +4391,24 @@
     "description": "了解模型如何在 VLA 动作轨迹与代码控制之间选择，以及团队怎样评估仿真到实机的迁移。",
     "author": "Bruce",
     "added_on": "2026-11-26"
+  },
+  {
+    "article_id": "65d3a3117f935ac3",
+    "company": "Google",
+    "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "date": "2026-12-02",
+    "topic": "infrastructure",
+    "title_zh": "Ironwood 上的 MoE 训练评测（二）",
+    "original_language": "en",
+    "description": "介绍批次拆分调度、内存管理与内核融合如何提升 DeepSeek-V3 的 TPU 训练吞吐。",
+    "author": [
+      "Kevin Wang",
+      "Jesse Lu",
+      "Caitlin Stanton",
+      "Daniel Mandragona"
+    ],
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "65d68f6bba50e6be",
@@ -5649,6 +5744,35 @@
     "chinese_url": "https://openai.com/zh-Hans-CN/index/building-codex-windows-sandbox/"
   },
   {
+    "article_id": "8010028bca7526e4",
+    "company": "Anthropic",
+    "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+    "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "Anthropic 调查约 2000 名 Claude 用户的 AI 使用与身心感受",
+    "original_language": "en",
+    "description": "通过调查数据讨论使用动机、使用方式和频率与自报身心状况的关联。",
+    "author": [
+      "Saffron Huang",
+      "Jerry Hong",
+      "Jane Leibrock",
+      "Mo Julapalli",
+      "Thomas Millar",
+      "Jake Eaton",
+      "Chelsea Larsson",
+      "Kunal Handa",
+      "Chloe Lubinski",
+      "Ryn Linthicum",
+      "Adam Farina",
+      "Miranda Zhang",
+      "Monika Tuchowska",
+      "Deep Ganguli",
+      "Michael Stern"
+    ],
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "806ec4a7156a70d2",
     "company": "Anthropic",
     "title": "Using Claude Code: Spending your effort",
@@ -6316,6 +6440,29 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8d911eb36001a8ea",
+    "company": "ServiceNow AI",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "EVA-Bench 扩展到多语言语音智能体评测",
+    "original_language": "en",
+    "description": "通过本地化数据和面向语言的指标，分析语音智能体在各语言中的典型失败。",
+    "author": [
+      "Tara Bogavelli",
+      "Raghav Mehndiratta",
+      "Fanny Riols",
+      "Katrina Stankiewicz",
+      "Gabrielle Gauthier Melancon",
+      "Joseph Marinier",
+      "Lindsay Brin",
+      "Shama Gupta",
+      "Nifemi Bamgbose"
+    ],
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "8dbb2238c30b71eb",
     "company": "Anthropic",
     "title": "Inviting hard questions",
@@ -6414,6 +6561,22 @@
     "description": "介绍如何从先前响应生成候选词元并在 GPU 上校验，以及吞吐、延迟与内存的实验结果。",
     "author": "Nishant Revur",
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "8fe571ad384ef01f",
+    "company": "Hugging Face",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "Voice Code Bench 纳入开放语音识别榜单",
+    "original_language": "en",
+    "description": "评测文件路径、命令参数和标识符等关键字段是否准确，补充常规词错误率指标。",
+    "author": [
+      "Yi Zhong",
+      "Eric Bezzam"
+    ],
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "9023d5a56ff8771f",
@@ -7100,6 +7263,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9d3694f0ccb8a1c7",
+    "company": "独立作者",
+    "title": "如何让GDN2更稳定一些？（二）",
+    "url": "https://kexue.fm/archives/12029",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "如何让GDN2更稳定一些？（二）",
+    "original_language": "zh",
+    "author": "苏剑林",
+    "description": "苏剑林推导 GDN2 稳定条件对应的可行域，并比较如何用投影在尽量少改动参数的情况下满足约束。",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "9d44573c198f670a",
     "company": "Anthropic",
     "title": "Project Glasswing: An initial update",
@@ -7511,6 +7687,19 @@
     "original_language": "en",
     "description": "介绍如何保留搜索、地图与购物服务的历史记录，同时选择未来活动是否用于生成式 AI 训练。",
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "a631707a165c2178",
+    "company": "GitHub",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "AI 编写更多代码后，GitHub 如何把安全检查接入开发流程",
+    "original_language": "en",
+    "description": "梳理从编辑器、PR 审查到长期维护中的安全检查，以及工程师如何核对自动分析的结果。",
+    "author": "Pierre Tempel",
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "a66075dc0af41a68",
@@ -8360,6 +8549,19 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "b63be8ae138dbd99",
+    "company": "Allen Institute for AI",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "Ai2 发布视觉网页智能体 MolmoWeb 2",
+    "original_language": "en",
+    "description": "介绍如何用强化学习改善网页操作，并评测任务完成表现和对风险请求的拒绝。",
+    "author": "Kyle Wiggers",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "b6ae768c43e42f99",
     "company": "Anthropic",
     "title": "U.S. elections readiness",
@@ -8925,6 +9127,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c3bd158a0d643b47",
+    "company": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "OpenAI 与 Salesforce 扩展 ChatGPT 和 dots 的工作流",
+    "original_language": "en",
+    "description": "介绍销售和营销团队可通过更新后的插件使用哪些工作流，以及如何沿用已有 Salesforce 权限。",
+    "added_on": "2026-12-03"
+  },
+  {
     "article_id": "c3d1bbdfab443c53",
     "company": "Anthropic",
     "title": "Operate Claude Managed Agents inside your security perimeter",
@@ -9200,6 +9414,23 @@
     "original_language": "en",
     "description": "介绍面向结构化提取的新版模型、适用任务与开放方式。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "c9245e908cec6e52",
+    "company": "Prosus AI",
+    "title": "Made to order: generating personalised home pages",
+    "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+    "date": "2026-12-02",
+    "topic": "engineering",
+    "title_zh": "Prosus AI 如何生成个性化电商首页组件",
+    "original_language": "en",
+    "description": "介绍如何让电商模型生成可用组件，并比较离线评测与真实页面中的实验表现。",
+    "author": [
+      "Michał Mazuryk",
+      "Pradyut Nair",
+      "Dogu Araci"
+    ],
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "c933d9097d7618e8",
@@ -9830,6 +10061,18 @@
     "topic": "archive",
     "title_zh": "2024 年的选举与 AI：观察与经验",
     "chinese_archived": true
+  },
+  {
+    "article_id": "d89450edde032882",
+    "company": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "OpenAI 将 dots 扩展到 ChatGPT Plus",
+    "original_language": "en",
+    "description": "介绍 dots 的覆盖范围、跨应用任务和用户可控制的权限与记忆。",
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "d8bfee5124183804",
@@ -10628,6 +10871,18 @@
     "description": "官方文档，介绍子 Agent 的上下文隔离、工具边界和委派。",
     "chinese_archived": true,
     "chinese_url": "https://moonshotai.github.io/kimi-code/zh/customization/agents"
+  },
+  {
+    "article_id": "ec5f5e52f3dab25a",
+    "company": "Anthropic",
+    "title": "Run Claude on premises via AWS AI Factories",
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "date": "2026-12-02",
+    "topic": "infrastructure",
+    "title_zh": "通过 AWS AI Factories 在自己的数据中心运行 Claude",
+    "original_language": "en",
+    "description": "介绍由 AWS 运营的本地部署方式，并说明其如何适配有数据驻留和监管要求的工作负载。",
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "ed500889a8ff2381",
@@ -11444,6 +11699,26 @@
     "original_language": "en",
     "description": "讨论 Agent 大量产出代码后的版本控制和大仓库瓶颈。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ffaaca4a6f99baea",
+    "company": "NVIDIA",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+    "date": "2026-12-02",
+    "topic": "infrastructure",
+    "title_zh": "在 Groq 3 LPX 上为量子纠错运行低延迟解码",
+    "original_language": "en",
+    "description": "说明低延迟推理硬件如何处理量子纠错中的解码任务，并比较不同纠错码的时延。",
+    "author": [
+      "Shane Caldwell",
+      "Satvik Maurya",
+      "Ben Howe",
+      "Sanjif Shanmugavelu",
+      "Tobias Becker",
+      "Seth Weidman"
+    ],
+    "added_on": "2026-12-03"
   },
   {
     "article_id": "ffba49f79f0eef15",

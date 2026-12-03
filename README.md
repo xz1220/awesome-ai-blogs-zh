@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 947 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 965 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -18,12 +18,14 @@
 
 #### Allen Institute for AI
 
+- [Ai2 发布视觉网页智能体 MolmoWeb 2](<https://huggingface.co/blog/allenai/molmoweb2>) · 2026-12-02 · 仅原文
 - [Ai2 发布用多种模拟环境训练的 DR Tulu 2](<https://huggingface.co/blog/allenai/dr-tulu2>) · 2026-12-01 · 仅原文
 - [Ai2 发布 Olmicro 小型混合架构模型系列](<https://huggingface.co/blog/allenai/olmicro>) · 2026-11-30 · 仅原文
 - [RoboTrack：面向真实机器人操作的点追踪](<https://huggingface.co/blog/allenai/robotrack>) · 2026-11-23 · 仅原文
 
 #### Anthropic
 
+- [Anthropic 调查约 2000 名 Claude 用户的 AI 使用与身心感受](<https://www.anthropic.com/research/wellbeing-ai-use>) · 2026-12-02 · 仅原文
 - [与 AI 一起工作](<https://www.anthropic.com/research/working-with-ai>) · 2026-11-23 · 仅原文
 - [Claude 解出两个黑洞物理开放问题](<https://www.anthropic.com/research/claude-black-hole-physics>) · 2026-11-17 · 仅原文
 - [用真实电子设备检验 Claude 的设计能力](<https://www.anthropic.com/research/claude-electronics-design>) · 2026-11-09 · 仅原文
@@ -278,6 +280,7 @@
 
 #### Mistral AI
 
+- [Mistral 的 Keyrings 水印与 TextOrca 检测器](<https://mistral.ai/news/keyrings-textorca-watermark/>) · 2026-12-02 · 仅原文
 - [Voxtral Transcribe 3 的多语种转写与说话人区分](<https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/>) · 2026-12-01 · 仅原文
 - [Mistral 发布多模态嵌入模型 Clipstral](<https://mistral.ai/news/mistral-multimodal-embed/>) · 2026-11-30 · 仅原文
 
@@ -287,6 +290,7 @@
 
 #### OpenAI
 
+- [OpenAI 分析企业用户对前沿推理模型的需求](<https://openai.com/index/the-demand-for-frontier-intelligence/>) · 2026-12-02 · 仅原文
 - [用 Astra 在公开望远镜数据中寻找系外行星](<https://openai.com/index/searching-for-distant-planets-with-astra/>) · 2026-11-24 · 仅原文
 - [用 OpenAI 模型推进芯片设计](<https://openai.com/index/advancing-chip-design-with-our-models/>) · 2026-11-18 · 仅原文
 - [科研提速：参差不齐的能力前沿](<https://openai.com/index/research-acceleration-jagged-frontier/>) · 2026-11-18 · 仅原文
@@ -345,6 +349,7 @@
 
 #### 苏剑林
 
+- [如何让GDN2更稳定一些？（二）](<https://kexue.fm/archives/12029>) · 2026-12-02 · 中文原文
 - [Muon背后的优化理论：1. 全量、随机与动量](<https://kexue.fm/archives/12014>) · 2026-11-23 · 中文原文
 - [最佳学习率调度的变分估计](<https://kexue.fm/archives/12010>) · 2026-11-17 · 中文原文
 - [让炼丹更科学一些（十一）：无调度学习率新思路](<https://kexue.fm/archives/12003>) · 2026-11-09 · 中文原文
@@ -467,6 +472,7 @@
 
 #### LangChain
 
+- [用生产轨迹微调 LangChain 文档智能体的开源模型](<https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces>) · 2026-12-02 · 仅原文
 - [用 Agent Lake 从运行轨迹中找到改进机会](<https://www.langchain.com/blog/the-agent-lake>) · 2026-11-24 · 仅原文
 - [如何为 Agent 建立知识工厂](<https://www.langchain.com/blog/knowledge-factory>) · 2026-11-21 · 仅原文
 - [LangSmith Tool Gateway：集中治理 Agent 的工具调用](<https://www.langchain.com/blog/langsmith-tool-gateway>) · 2026-11-19 · 仅原文
@@ -535,6 +541,10 @@
 - [我们为什么要构建 Responses API](<https://developers.openai.com/blog/responses-api>) · 2025-09-22 · 已有中文全文（本库未公开）
 - [上下文工程——用 Session 管理短期记忆](<https://developers.openai.com/cookbook/examples/agents_sdk/session_memory>) · 2025-09-09 · 已有中文全文（本库未公开）
 
+#### Prosus AI
+
+- [Prosus AI 如何生成个性化电商首页组件](<https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages>) · 2026-12-02 · 仅原文
+
 #### Thinking Machines Lab
 
 - [Tinker 一年：把领域经验转成定制模型](<https://thinkingmachines.ai/news/one-year-of-tinker/>) · 2026-10-15 · 仅原文
@@ -547,6 +557,7 @@
 
 #### Anthropic
 
+- [通过 AWS AI Factories 在自己的数据中心运行 Claude](<https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories>) · 2026-12-02 · 仅原文
 - [量化智能体编程评测中的基础设施噪声](<https://www.anthropic.com/engineering/infrastructure-noise>) · 2026-02-05 · 已有中文全文（本库未公开）
 - [用 AI 保卫关键基础设施的实验](<https://www.anthropic.com/research/critical-infrastructure-defense>) · 2026-01-08 · 已有中文全文（本库未公开）
 - [Anthropic 向美国 AI 基础设施投资 500 亿美元](<https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure>) · 2025-11-12 · 已有中文全文（本库未公开）
@@ -587,6 +598,7 @@
 
 #### Google
 
+- [Ironwood 上的 MoE 训练评测（二）](<https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/>) · 2026-12-02 · 仅原文
 - [在 8192 个 Ironwood 芯片上评测 MoE 训练](<https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/>) · 2026-11-30 · 仅原文
 - [用 MaxText 的 Streaming DiLoCo 跨地区训练大模型](<https://developers.googleblog.com/en/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/>) · 2026-11-19 · 仅原文
 - [加速大型 Git 仓库上的开发](<https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/>) · 2026-11-17 · 仅原文
@@ -610,6 +622,7 @@
 
 #### NVIDIA
 
+- [在 Groq 3 LPX 上为量子纠错运行低延迟解码](<https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/>) · 2026-12-02 · 仅原文
 - [NVIDIA 扩展在轨计算与地理空间智能体平台](<https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/>) · 2026-12-01 · 仅原文
 - [用 Groq 3 LPX 降低智能体安全检查的决策延迟](<https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/>) · 2026-12-01 · 仅原文
 - [NVIDIA 为智能体工作负载提供数据处理参考架构](<https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/>) · 2026-12-01 · 仅原文
@@ -736,6 +749,7 @@
 
 #### GitHub
 
+- [AI 编写更多代码后，GitHub 如何把安全检查接入开发流程](<https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/>) · 2026-12-02 · 仅原文
 - [GitHub 上的私密漏洞报告如何改变开源安全协作](<https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/>) · 2026-11-30 · 仅原文
 - [ReviewBench：AI 代码审查的开放基准](<https://blog.github.com/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/>) · 2026-10-05 · 仅原文
 
@@ -749,6 +763,7 @@
 
 #### Hugging Face
 
+- [Voice Code Bench 纳入开放语音识别榜单](<https://huggingface.co/blog/voice-code-bench>) · 2026-12-02 · 仅原文
 - [怎样构建并维护 Agent 评测](<https://huggingface.co/blog/agentic-evals>) · 2026-11-23 · 仅原文
 
 #### LangChain
@@ -766,6 +781,10 @@
 
 - [用 PDD Kit 形式化验证 Agent 编写的全栈 Web 应用](<https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/>) · 2026-11-05 · 仅原文
 - [从合成企业数据到可信的 Copilot 评估](<https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/>) · 2026-10-30 · 仅原文
+
+#### Mistral AI
+
+- [Mistral 将生成内容标记与检测引入产品](<https://mistral.ai/news/content-authenticity/>) · 2026-12-02 · 仅原文
 
 #### NVIDIA
 
@@ -793,10 +812,15 @@
 - [保护前沿模型训练环境](content/OpenAI/%E5%AE%98%E6%96%B9/2026-10-23_%E4%BF%9D%E6%8A%A4%E5%89%8D%E6%B2%BF%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E7%8E%AF%E5%A2%83.%E4%B8%AD%E6%96%87.md) · 2026-10-23 · 中文译文 · [原文](<https://openai.com/index/securing-our-frontier-model-training-environment/>)
 - [Patch the Planet：协调应对 Agent 发现的重大漏洞](content/OpenAI/%E5%AE%98%E6%96%B9/2026-10-21_Patch%20the%20Planet%EF%BC%9A%E5%8D%8F%E8%B0%83%E5%BA%94%E5%AF%B9%20Agent%20%E5%8F%91%E7%8E%B0%E7%9A%84%E9%87%8D%E5%A4%A7%E6%BC%8F%E6%B4%9E.%E4%B8%AD%E6%96%87.md) · 2026-10-21 · 中文译文 · [原文](<https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/>)
 
+#### ServiceNow AI
+
+- [EVA-Bench 扩展到多语言语音智能体评测](<https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual>) · 2026-12-02 · 仅原文
+
 ### 产品与应用
 
 #### Anthropic
 
+- [Claude Managed Agents 在 Amazon Bedrock 上开放公测](<https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock>) · 2026-12-02 · 仅原文
 - [Claude 项目向 Team 和 Enterprise 计划开放测试](<https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise>) · 2026-11-30 · 仅原文
 - [将 Claude Artifacts 安装为 Mac 和 Windows 应用](<https://claude.com/resources/articles/install-as-app>) · 2026-11-24 · 仅原文
 - [推出 Claude Ship](<https://claude.com/resources/articles/introducing-claude-ship>) · 2026-11-23 · 仅原文
@@ -946,6 +970,8 @@
 
 #### OpenAI
 
+- [OpenAI 将 dots 扩展到 ChatGPT Plus](<https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/>) · 2026-12-02 · 仅原文
+- [OpenAI 与 Salesforce 扩展 ChatGPT 和 dots 的工作流](<https://openai.com/index/expanding-our-salesforce-partnership/>) · 2026-12-02 · 仅原文
 - [OpenAI 在 re:Invent 宣布扩大与 AWS 的合作](<https://openai.com/index/openai-aws-reinvent-2026/>) · 2026-12-01 · 仅原文
 - [Smart Biz iT 借助 dot 为小企业打造网络安全教练](<https://openai.com/zh-Hans-CN/business/customer-stories/smart-biz-it-dots/>) · 2026-11-30 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/smart-biz-it-dots/>)
 - [Netomi 为企业开启智能体网络新可能](<https://openai.com/zh-Hans-CN/business/customer-stories/netomi-2026/>) · 2026-11-30 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/netomi-2026/>)
@@ -968,6 +994,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.29.2 完善模型设置与阿拉伯语支持](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2>) · 2026-12-02 · 仅原文
 - [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · 2026-11-29 · 仅原文
 - [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · 2026-11-28 · 仅原文
 - [Qwen Code v0.28.6 支持托管会话暂停与恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6>) · 2026-11-26 · 仅原文

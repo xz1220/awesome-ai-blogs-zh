@@ -1,12 +1,46 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-03 -->
+<!-- recent-as-of: 2026-12-04 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-27 至 2026-12-03（北京时间）** · **新增 80 篇**
+**2026-11-28 至 2026-12-04（北京时间）** · **新增 103 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-04
+
+- [MiniMax M4: 算力约束下的智能前沿](<https://minimax.cn/blog/m4>) · MiniMax · 模型与研究 · 首发 2026-12-04 · 官方中文版 · [原文](<https://www.minimax.io/blog/m4>)
+- [Teams 智能体支持在回答中嵌入 HTML 组件](<https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/>) · Microsoft · 工程实践 · 首发 2026-12-03 · 仅原文
+- [Linear Documents 为团队与智能体集中整理项目资料](<https://linear.app/now/documents>) · Linear · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [在同一个 CUDA Tile 内核中调用 SIMT 库](<https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/>) · NVIDIA · 基础设施 · 首发 2026-12-03 · 仅原文
+- [Anthropic 回顾 Claude 在 2026 年美国中期选举期间的使用](<https://www.anthropic.com/research/2026-midterms>) · Anthropic · 评测与安全 · 首发 2026-12-03 · 仅原文
+- [Kimi Code Desktop 1.6.0 支持切换个人与企业工作区](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0>) · Kimi · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [Pillsbury 探索用 AI 检索律所的既有工作](<https://openai.com/business/customer-stories/pillsbury/>) · OpenAI · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [VisionPsy2 面向端侧的十亿参数以下视觉语言模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>) · QVAC · 模型与研究 · 首发 2026-12-03 · 仅原文
+- [Ai2 发布支持 3D 场景理解的 Molmo 3](<https://huggingface.co/blog/allenai/molmo3>) · Allen Institute for AI · 模型与研究 · 首发 2026-12-03 · 仅原文
+- [Kimi Code CLI 2.9.0 新增工作区切换与会话恢复提示](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.0>) · Kimi · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [用 Alpamayo 推理模型支持机器人导航](<https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/>) · NVIDIA · 工程实践 · 首发 2026-12-03 · 仅原文
+- [用 LangSmith Engine 的 Goals 推进智能体改进](<https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine>) · LangChain · 工程实践 · 首发 2026-12-03 · 仅原文
+- [用 Agent Anomaly Detection 识别异常 Token 消耗](<https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/>) · Google · 评测与安全 · 首发 2026-12-03 · 仅原文
+- [Gemini API 支持在对话中更新指令和工具](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/>) · Google · 工程实践 · 首发 2026-12-03 · 仅原文
+- [Google Antigravity 接入 Eclipse IDE](<https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/>) · Google · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [Anthropic 用诱饵令牌检测智能体越权](<https://www.anthropic.com/research/honeytokens>) · Anthropic · 评测与安全 · 首发 2026-12-03 · 仅原文
+- [Mistral 发布用于汽车碰撞仿真的 Crash Dynamics](<https://mistral.ai/news/mistral-crash-dynamics/>) · Mistral AI · 模型与研究 · 首发 2026-12-03 · 仅原文
+- [OpenAI 如何测量模型对齐](<https://openai.com/index/how-we-measure-alignment/>) · OpenAI · 评测与安全 · 首发 2026-12-03 · 仅原文
+- [Salesforce 发布语音理解与推理模型 SOV-Omni-1-Mini](<https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini>) · Salesforce · 模型与研究 · 首发 2026-12-03 · 仅原文
+- [在硬件交付前验证 AI 集群的软件栈](<https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/>) · NVIDIA · 基础设施 · 首发 2026-12-03 · 仅原文
+- [Google 发布医疗多模态模型 MedGemma 2](<https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/>) · Google · 模型与研究 · 首发 2026-12-03 · 仅原文
+- [Qwen Code v0.29.3 改善 Web Shell 本地化与审批体验](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3>) · Qwen · 产品与应用 · 首发 2026-12-03 · 仅原文
+- [四家企业如何衡量 Claude Code 的业务价值](<https://claude.com/resources/articles/understanding-the-business-value-of-claude-code>) · Anthropic · 评测与安全 · 首发 2026-12-03 · 仅原文
+- [Momentic 如何让软件测试随产品变化持续维护](<https://openai.com/business/customer-stories/momentic/>) · OpenAI · 工程实践 · 首发 2026-12-02 · 仅原文
+- [vLLM Semantic Router 0.5 Ariadne 更新模型路由](<https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release>) · vLLM · 基础设施 · 首发 2026-12-02 · 仅原文
+- [AI 产品的开发者为何开始成为公司的公共面孔](<https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html>) · Drew Breunig · 独立观点 · 首发 2026-12-02 · 仅原文
+- [多家科技机构发布抗量子密码迁移联合声明](<https://openai.com/index/joint-statement-post-quantum-cryptography/>) · OpenAI · 评测与安全 · 首发 2026-12-02 · 仅原文
+- [HyperTransport 为文生图模型提供可复用的条件控制](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
+- [FastFrames 面向交互式低延迟视频生成](<https://machinelearning.apple.com/research/fastframes-video-generation>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
+- [用高信息量的点提示完成免训练指代分割](<https://machinelearning.apple.com/research/informative-point-selection>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
+- [统计最优且接近线性时间的假设选择](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
 
 ## 2026-12-03
 
@@ -97,14 +131,3 @@
 - [Qwen Code 周报：PR 提交后自动跟进，定时任务加了道闸门，后台会话在终端里接着聊](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-29/>) · Qwen · 产品与应用 · 首发 2026-10-29 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-29/>)
 - [Qwen Code 周报：交互卡片随手调，项目工作流随处用，Web Shell 统一管理](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-22/>) · Qwen · 产品与应用 · 首发 2026-10-22 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-22/>)
 - [Qwen Code 周报：@ Claude Code、Codex 当队友，一个页面连几个 Qwen Code 项目，启动时点名去掉 MCP 服务](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-15/>) · Qwen · 产品与应用 · 首发 2026-10-15 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-15/>)
-
-## 2026-11-27
-
-- [Qwen Code v0.28.6 支持托管会话暂停与恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6>) · Qwen · 产品与应用 · 首发 2026-11-26 · 仅原文
-- [MiniMax H3 系列的模型、社区与后续计划](<https://www.minimax.io/blog/minimax-h3-family>) · MiniMax · 产品与应用 · 首发 2026-11-26 · 仅原文
-- [ModernELECTRA 如何预训练兼顾分类和嵌入的编码器](<https://huggingface.co/blog/knowledgator/modernelectra>) · Knowledgator Engineering · 模型与研究 · 首发 2026-11-26 · 仅原文
-- [llama.cpp 发布 AMD Ryzen 与 Radeon 推理基准面板](<https://huggingface.co/blog/ggml-org/llamacpp-amd-bench>) · ggml-org · 基础设施 · 首发 2026-11-26 · 仅原文
-- [如何构建、训练与评估多智能体系统](<https://huggingface.co/blog/training-swarms>) · Hugging Face · 模型与研究 · 首发 2026-11-26 · 仅原文
-- [用公开数据微调 Nemotron 3.5 Parse 并加速推理](<https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin>) · NVIDIA · 工程实践 · 首发 2026-11-26 · 仅原文
-- [Qwen Code v0.28.7 的 CLI 支持 Harness 内核](<https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7>) · Qwen · 产品与应用 · 首发 2026-11-26 · 仅原文
-- [Anthropic 如何评估 Claude 的选举相关回答](<https://www.anthropic.com/news/2026-us-midterms>) · Anthropic · 评测与安全 · 首发 2026-10-14 · 仅原文

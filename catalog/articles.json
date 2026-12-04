@@ -655,6 +655,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "0e8ddebd38ae7227",
+    "company": "Anthropic",
+    "title": "Understanding the business value of Claude Code",
+    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "四家企业如何衡量 Claude Code 的业务价值",
+    "original_language": "en",
+    "description": "阅读 Anthropic 赞助的 IDC 调研，了解受访企业从耗时、交付和代码现代化等角度衡量变化的方法。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "0f5ec30b7c5fb57a",
     "company": "Anthropic",
     "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
@@ -912,6 +924,18 @@
     "original_language": "en",
     "description": "Cookbook 教程，介绍长期记忆的合并、冲突处理和遗忘。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "14ec7d2aebd2664e",
+    "company": "Qwen",
+    "title": "Release v0.29.3",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.3 改善 Web Shell 本地化与审批体验",
+    "original_language": "en",
+    "description": "介绍中文本地化、流式状态操作，以及管理会话如何在长对话中查找并处理待审批运行。",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "15259a934338decb",
@@ -1506,6 +1530,22 @@
     "original_language": "en",
     "description": "分别测试 Skill 的触发、执行过程、产物和效率。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "22baa50f955c7a08",
+    "company": "Google",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "date": "2026-12-03",
+    "topic": "research",
+    "title_zh": "Google 发布医疗多模态模型 MedGemma 2",
+    "original_language": "en",
+    "description": "介绍面向医疗 AI 开发的模型规格、工具调用和结果定位功能，以及服务器与端侧版本的部署取向。",
+    "author": [
+      "Fereshteh Mahvar",
+      "Maddie Traverse"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "23665cecf2453df6",
@@ -2185,6 +2225,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "349cf226a76ba486",
+    "company": "NVIDIA",
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+    "date": "2026-12-03",
+    "topic": "infrastructure",
+    "title_zh": "在硬件交付前验证 AI 集群的软件栈",
+    "original_language": "en",
+    "description": "介绍用 Mokka 模拟 GPU 节点，并借助 DSX Air 在部署前检查软件和系统集成。",
+    "author": "Usha Kodali",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "35305757066a6f71",
     "company": "Anthropic",
     "title": "Previewing the Model Hardware Standard",
@@ -2449,6 +2502,34 @@
       "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/"
     ],
     "added_on": "2026-11-20"
+  },
+  {
+    "article_id": "3c0df8ac9124fb0d",
+    "company": "Salesforce",
+    "title": "Welcome Salesforce SOV-Omni-1-Mini: An Open-Weight Speech Understanding & Reasoning Model",
+    "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+    "date": "2026-12-03",
+    "topic": "research",
+    "title_zh": "Salesforce 发布语音理解与推理模型 SOV-Omni-1-Mini",
+    "original_language": "en",
+    "description": "介绍开放权重模型在多轮语音指令、推理、工具使用和各类口语任务上的表现。",
+    "author": [
+      "Jason Lee",
+      "Samir Walji",
+      "Ansh Moraje",
+      "Daniel Rupawalla",
+      "Raphael Shu",
+      "Ritvik Gupta",
+      "Patrick Maynard",
+      "Ben Stolovitz",
+      "Michael Crystal",
+      "Jianing Yang",
+      "Krish Vijayan",
+      "Alexey Dyakov",
+      "Daniel Lee",
+      "John Emmons"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "3c6f08515b77762a",
@@ -3166,6 +3247,18 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "4a5576f4779c996e",
+    "company": "OpenAI",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment/",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "OpenAI 如何测量模型对齐",
+    "original_language": "en",
+    "description": "梳理静态评测、训练与部署监控和对抗审计分别提供哪些行为证据，以及这些方法的局限。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "4a9a7ca0f94314dc",
     "company": "Kandinsky Lab",
     "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
@@ -3654,6 +3747,18 @@
     "original_language": "en",
     "description": "比较文本分块方式及其在数据库检索流程中的作用。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "5594ecef1d45da41",
+    "company": "Mistral AI",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "date": "2026-12-03",
+    "topic": "research",
+    "title_zh": "Mistral 发布用于汽车碰撞仿真的 Crash Dynamics",
+    "original_language": "en",
+    "description": "介绍物理模型如何预测整车碰撞形变，以及其仿真速度和精度的验证方式。",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "55cc348bcfa4f00c",
@@ -4287,6 +4392,18 @@
     "chinese_url": "https://moonshotai.github.io/kimi-code/zh/guides/sessions"
   },
   {
+    "article_id": "642c054c7600c4bd",
+    "company": "Anthropic",
+    "title": "Containing AI agents with honeytokens",
+    "url": "https://www.anthropic.com/research/honeytokens",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 用诱饵令牌检测智能体越权",
+    "original_language": "en",
+    "description": "介绍怎样在受控评测中用诱饵数据识别超出权限范围的行为，并讨论误报和适用边界。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "64510e405cf637dd",
     "company": "OpenAI",
     "title": "Shell + Skills + Compaction: Tips for long-running agents that do real work",
@@ -4451,6 +4568,19 @@
     "topic": "research",
     "title_zh": "Circuits 动态更新：2024 年 6 月",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6787b7db3b94e615",
+    "company": "Google",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Google Antigravity 接入 Eclipse IDE",
+    "original_language": "en",
+    "description": "介绍 Eclipse 插件如何把 Gemini 编码智能体和任务协作功能带入现有开发环境。",
+    "author": "Blanca Delgado",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "679ab5614dea0d16",
@@ -5302,6 +5432,19 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "75e5dd0c4a7c72c1",
+    "company": "Google",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-03",
+    "topic": "engineering",
+    "title_zh": "Gemini API 支持在对话中更新指令和工具",
+    "original_language": "en",
+    "description": "说明应用怎样在多轮会话里更换系统指令与工具配置，并保留此前的提示缓存。",
+    "author": "Trey Nguyen",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "7614136c26e5a116",
     "company": "vLLM",
     "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
@@ -5783,6 +5926,19 @@
     "original_language": "en",
     "description": "通过实验解释推理强度对验证、边界测试、质量和成本的影响。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "80cba603e0326f26",
+    "company": "MiniMax",
+    "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+    "url": "https://www.minimax.io/blog/m4",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "MiniMax M4: 算力约束下的智能前沿",
+    "original_language": "en",
+    "description": "介绍原生多模态模型的架构、显存优化和强化学习基础设施，以及算力受限时的训练取舍。",
+    "chinese_url": "https://minimax.cn/blog/m4",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "80edea19d5fdcf28",
@@ -6406,6 +6562,23 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "8c3feba954740bbe",
+    "company": "Apple",
+    "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+    "url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+    "date": "2026-12",
+    "topic": "research",
+    "title_zh": "统计最优且接近线性时间的假设选择",
+    "original_language": "en",
+    "description": "研究如何用有限样本从一组候选分布中选择接近目标的分布，并分析统计与计算复杂度。",
+    "author": [
+      "Satyen Kale",
+      "Amirreza Shaeiri",
+      "Kunal Talwar"
+    ],
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "8c4d3bb629c2f49b",
     "company": "OpenAI",
     "title": "Kuken Industries searches 70 years of drawings in minutes",
@@ -6773,6 +6946,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9575abd3084bcf22",
+    "company": "Google",
+    "title": "Catch token misuse with Agent Anomaly Detection",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "用 Agent Anomaly Detection 识别异常 Token 消耗",
+    "original_language": "en",
+    "description": "介绍两阶段检测器怎样区分异常消耗与合理高用量，并展示模拟流量测试结果。",
+    "author": "Kevin Islas",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "95b7e4c31688fac7",
     "company": "Anthropic",
     "title": "Assessing Claude Mythos Preview’s cybersecurity capabilities",
@@ -6781,6 +6967,21 @@
     "topic": "evaluation",
     "title_zh": "评估 Claude Mythos Preview 的网络安全能力",
     "chinese_archived": true
+  },
+  {
+    "article_id": "95be51e5180ad1df",
+    "company": "OpenAI",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "多家科技机构发布抗量子密码迁移联合声明",
+    "original_language": "en",
+    "description": "了解联合声明对采用 NIST 抗量子密码标准的立场，以及参与方计划如何支持迁移。",
+    "aliases": [
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "964fcb0853dc7408",
@@ -7632,6 +7833,19 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "a51a3ff8d7ee533d",
+    "company": "LangChain",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "date": "2026-12-03",
+    "topic": "engineering",
+    "title_zh": "用 LangSmith Engine 的 Goals 推进智能体改进",
+    "original_language": "en",
+    "description": "介绍如何用自然语言定义改进目标，让系统围绕目标调查生成轨迹并提出有针对性的修改。",
+    "author": "Ben Tannyhill",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "a52104fdae873a31",
     "company": "Microsoft",
     "title": "Azure DevOps integration with the GitHub Copilot app (public preview)",
@@ -7710,6 +7924,19 @@
     "topic": "archive",
     "title_zh": "向 Claude 提问 Anthropic 经济指数",
     "chinese_archived": true
+  },
+  {
+    "article_id": "a6896cf7e632d630",
+    "company": "独立作者",
+    "title": "Silicon Valley Embraces the Franchise Player",
+    "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+    "date": "2026-12-02",
+    "topic": "perspectives",
+    "title_zh": "AI 产品的开发者为何开始成为公司的公共面孔",
+    "original_language": "en",
+    "description": "Drew Breunig 讨论工程师和产品经理对外代表产品、直接接收反馈所带来的组织变化。",
+    "author": "Drew Breunig",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "a6a9c6448b198e8c",
@@ -7835,6 +8062,26 @@
     "description": "通过界面迭代的真实工作流，讨论什么时候更快的模型响应有价值。",
     "author": "Dominik Kundel",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "a87d7531ca3f2641",
+    "company": "Apple",
+    "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+    "url": "https://machinelearning.apple.com/research/informative-point-selection",
+    "date": "2026-12",
+    "topic": "research",
+    "title_zh": "用高信息量的点提示完成免训练指代分割",
+    "original_language": "en",
+    "description": "分析如何挑选有用的点来连接语言定位与像素分割，并减少背景和干扰物的影响。",
+    "author": [
+      "Pouya Sadeghi",
+      "Shawn (Data) He",
+      "Pablo Guerrero Vela",
+      "C (they them) Thomas",
+      "Alex Wong",
+      "Sirisha Rambhatla"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "a88ccd9cde45b630",
@@ -8146,6 +8393,27 @@
     "chinese_archived": true
   },
   {
+    "article_id": "af79c4d00da4ec45",
+    "company": "Apple",
+    "title": "FastFrames: Video Generation at Interactive Latency",
+    "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+    "date": "2026-12",
+    "topic": "research",
+    "title_zh": "FastFrames 面向交互式低延迟视频生成",
+    "original_language": "en",
+    "description": "介绍自回归视频生成如何根据新输入继续生成帧，以及设计如何降低交互延迟。",
+    "author": [
+      "Gene Chou",
+      "Guandao Yang",
+      "Fujun Luan",
+      "Lars Mescheder",
+      "Wei Dong",
+      "Stephan R. Richter",
+      "Vladlen Koltun"
+    ],
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "b017db0483658dfc",
     "company": "LangChain",
     "title": "Building Evidence-Grounded Agent Memory with OpenWiki and Graphs",
@@ -8205,6 +8473,19 @@
     "topic": "evaluation",
     "title_zh": "与客户共同开发企业前沿防护措施",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b11a99ac0b2b8bda",
+    "company": "vLLM",
+    "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+    "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+    "date": "2026-12-02",
+    "topic": "infrastructure",
+    "title_zh": "vLLM Semantic Router 0.5 Ariadne 更新模型路由",
+    "original_language": "en",
+    "description": "介绍如何把路由判断集中到同一个决策模型、简化服务栈，并为编码智能体提供网关连接。",
+    "author": "vLLM Semantic Router Team",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "b11cb5d74cc4c058",
@@ -8296,6 +8577,25 @@
     "title_zh": "写给好奇者的深度学习综述",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b1ace0541b87b519",
+    "company": "NVIDIA",
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+    "date": "2026-12-03",
+    "topic": "engineering",
+    "title_zh": "用 Alpamayo 推理模型支持机器人导航",
+    "original_language": "en",
+    "description": "介绍如何结合任务意图和场景信息进行非车辆机器人导航，并评估轨迹表现。",
+    "author": [
+      "Thomas Tian",
+      "Wenhao Ding",
+      "Rucha Apte",
+      "Itai Zadok",
+      "Yasaman Esfandiari"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "b205cd86d4ec238d",
@@ -9016,6 +9316,18 @@
     "chinese_url": "https://openai.com/zh-Hans-CN/index/equip-responses-api-computer-environment/"
   },
   {
+    "article_id": "c2a0fedb701487e4",
+    "company": "Kimi",
+    "title": "Kimi Code CLI 2.9.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.0",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Kimi Code CLI 2.9.0 新增工作区切换与会话恢复提示",
+    "original_language": "en",
+    "description": "介绍个人和企业工作区切换、面向支持协议的终端的会话恢复，以及 Lab 功能的新分组。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "c2bd7953104652e4",
     "company": "Hugging Face",
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -9367,6 +9679,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c86dc9c84cf7f490",
+    "company": "Allen Institute for AI",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-03",
+    "topic": "research",
+    "title_zh": "Ai2 发布支持 3D 场景理解的 Molmo 3",
+    "original_language": "en",
+    "description": "了解模型怎样结合指点、分割和空间定位，以及研究团队怎样构建数据并测试空间理解。",
+    "author": "Kyle Wiggers",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "c86f2f6f839859c2",
     "company": "OpenAI",
     "title": "Why we built the Responses API",
@@ -9544,6 +9869,28 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "cbe7fe7c43bf2c42",
+    "company": "QVAC",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-03",
+    "topic": "research",
+    "title_zh": "VisionPsy2 面向端侧的十亿参数以下视觉语言模型",
+    "original_language": "en",
+    "description": "介绍小模型在文档理解、密集 OCR 等任务上的训练设计和评测表现。",
+    "author": [
+      "Khurram Azeem Hashmi",
+      "Rishabh Jain",
+      "Nicholas Moratelli",
+      "Changdae Park",
+      "Louis",
+      "pengfei",
+      "Tianchi Liu",
+      "Amril Nurman"
+    ],
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "cbef9a7a25f712ac",
     "company": "OpenAI",
     "title": "A step toward defining the Standard Model on a lattice",
@@ -9601,6 +9948,18 @@
       "https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship"
     ],
     "chinese_archived": true
+  },
+  {
+    "article_id": "cd4f428758b1c694",
+    "company": "OpenAI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury/",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Pillsbury 探索用 AI 检索律所的既有工作",
+    "original_language": "en",
+    "description": "通过律所案例了解团队如何组织历史资料、帮助律师找到相关先例，并保留对结果的人工判断。",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "cdd8d819f4855db7",
@@ -10123,6 +10482,18 @@
     "author": "苏剑林"
   },
   {
+    "article_id": "d9ba4860479a7bb5",
+    "company": "Kimi",
+    "title": "Kimi Code Desktop 1.6.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Kimi Code Desktop 1.6.0 支持切换个人与企业工作区",
+    "original_language": "en",
+    "description": "介绍账户菜单中的工作区切换、在草稿光标处插入技能，以及实验功能分组。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "da2626b07e4771f5",
     "company": "Anthropic",
     "title": "Lawrence Livermore National Laboratory expands Claude for Enterprise use to empower scientists and researchers",
@@ -10531,6 +10902,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "e54294d7c674b628",
+    "company": "Anthropic",
+    "title": "Looking back on the 2026 midterms",
+    "url": "https://www.anthropic.com/research/2026-midterms",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 回顾 Claude 在 2026 年美国中期选举期间的使用",
+    "original_language": "en",
+    "description": "分析美国用户提出的选举问题、信息查询的比例，以及用于审查模型行为的指标。",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "e547d0d8cbe359a0",
     "company": "DeepSeek",
     "title": "发布全家桶应用 API",
@@ -10702,6 +11085,19 @@
     "added_on": "2026-11-22"
   },
   {
+    "article_id": "e84f351ba8565a47",
+    "company": "NVIDIA",
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+    "date": "2026-12-03",
+    "topic": "infrastructure",
+    "title_zh": "在同一个 CUDA Tile 内核中调用 SIMT 库",
+    "original_language": "en",
+    "description": "介绍怎样在按 Tile 编写的内核中复用按线程执行的库接口，以及两种执行方式如何协作。",
+    "author": "Dheemanth Manur",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "e88bc937214729b3",
     "company": "OpenAI",
     "title": "Advancing chip design with OpenAI models",
@@ -10846,6 +11242,26 @@
     "title_zh": "我们为何思考",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ebbfe3d9f0b37257",
+    "company": "Apple",
+    "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+    "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+    "date": "2026-12",
+    "topic": "research",
+    "title_zh": "HyperTransport 为文生图模型提供可复用的条件控制",
+    "original_language": "en",
+    "description": "研究如何将条件控制的计算成本分摊到多次生成中，使模型更灵活地适配新条件。",
+    "author": [
+      "Valentino Maiorca",
+      "Eleonora Gualdoni",
+      "Xavier Suau",
+      "Marco Cuturi",
+      "Luca Zappella",
+      "Pau Rodríguez"
+    ],
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "ec56b5eff9affb1c",
@@ -11050,6 +11466,18 @@
     "original_language": "en",
     "description": "介绍日志、记忆笔记、知识库和上下文注入的分工。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "f07f57a1a45bc0f1",
+    "company": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic/",
+    "date": "2026-12-02",
+    "topic": "engineering",
+    "title_zh": "Momentic 如何让软件测试随产品变化持续维护",
+    "original_language": "en",
+    "description": "介绍测试智能体怎样生成测试、诊断失败，以及在界面变动后修复已有用例。",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "f099908b2eca9d8c",
@@ -11412,6 +11840,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "f9064f876bb4c0d9",
+    "company": "Linear",
+    "title": "Linear Documents",
+    "url": "https://linear.app/now/documents",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Linear Documents 为团队与智能体集中整理项目资料",
+    "original_language": "en",
+    "description": "介绍如何把规范、决策和参考资料关联到对应项目，并给团队成员和智能体提供同一个入口。",
+    "author": "Karri Saarinen",
+    "added_on": "2026-12-04"
+  },
+  {
     "article_id": "f9519c51d5d4feb4",
     "company": "OpenAI",
     "title": "Prompt Engineering",
@@ -11687,6 +12128,19 @@
     "title_zh": "关于高质量人类数据的思考",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ff3d37a41c2aa843",
+    "company": "Microsoft",
+    "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/",
+    "date": "2026-12-03",
+    "topic": "engineering",
+    "title_zh": "Teams 智能体支持在回答中嵌入 HTML 组件",
+    "original_language": "en",
+    "description": "介绍怎样为智能体回复提供交互界面，以便用户筛选数据、比较选项并处理结果。",
+    "author": "Luyao Wang",
+    "added_on": "2026-12-04"
   },
   {
     "article_id": "ff44501d216cdf26",

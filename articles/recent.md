@@ -1,12 +1,34 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-04 -->
+<!-- recent-as-of: 2026-12-05 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-28 至 2026-12-04（北京时间）** · **新增 103 篇**
+**2026-11-29 至 2026-12-05（北京时间）** · **新增 114 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-05
+
+- [用 TFU 测量集群中 GPU 的计算效率](<https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/>) · NVIDIA · 基础设施 · 首发 2026-12-04 · 仅原文
+- [vLLM 在发布当天支持 Qwen4-35B-A3B](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>) · vLLM · 基础设施 · 首发 2026-12-04 · 仅原文
+- [OpenAI 扩大面向加州州政府与地方机构的 AI 服务](<https://openai.com/index/expanding-ai-access-california-government/>) · OpenAI · 产品与应用 · 首发 2026-12-04 · 仅原文
+- [NVIDIA NIM 如何调优开源模型推理](<https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/>) · NVIDIA · 基础设施 · 首发 2026-12-04 · 仅原文
+- [在 AWS 中汇总组织的 Quick 和 Kiro 使用情况](<https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/>) · AWS · 工程实践 · 首发 2026-12-04 · 仅原文
+- [用 Commitment Tuning 训练推理模型](<https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/>) · Google · 模型与研究 · 首发 2026-12-04 · 仅原文
+- [Anthropic 公开预训练损失数据并讨论如何追踪前沿模型进展](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · Anthropic · 评测与安全 · 首发 2026-12-04 · 仅原文
+- [Sierra 如何用 Codex 搭建和扩展内部 AI 平台](<https://openai.com/business/customer-stories/sierra-internal-ai-codex/>) · OpenAI · 工程实践 · 首发 2026-12-04 · 仅原文
+- [Reachy Mini 如何把对话意图转成表情和动作](<https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy>) · Andres Marafioti · 工程实践 · 首发 2026-12-04 · 仅原文
+- [Qwen Code v0.29.4 增强托管智能体连接与定时任务](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4>) · Qwen · 产品与应用 · 首发 2026-12-04 · 仅原文
+- [Hugging Face 介绍 Qwen4-35B-A3B 与首日推理支持](<https://huggingface.co/blog/qwen4>) · Hugging Face · 模型与研究 · 首发 2026-12-04 · 仅原文
+- [Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法](<https://minimax.cn/blog/forge-v2>) · MiniMax · 基础设施 · 首发 2026-12-04 · 官方中文版 · [原文](<https://www.minimax.io/blog/forge-v2>)
+- [Ash 面向本地运行的紧凑机器人模型](<https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>) · Multiverse Computing · 模型与研究 · 首发 2026-12-04 · 仅原文
+- [从子串到词：无监督分词的边界校准](<https://kexue.fm/archives/12036>) · 苏剑林 · 模型与研究 · 首发 2026-12-04 · 中文原文
+- [用 LiteRT-LM 在笔记本上运行 Qwen 4](<https://huggingface.co/blog/litert-community/qwen4-in-litertlm>) · LiteRT Community · 工程实践 · 首发 2026-12-04 · 仅原文
+- [Claude 推出用推理钩子检查文件上传的测试功能](<https://claude.com/changelog/inference-hooks-check-uploaded-files>) · Anthropic · 评测与安全 · 首发 2026-12-04 · 仅原文
+- [Claude 正式提供按敏感度标签限制文件和邮件读取的功能](<https://claude.com/changelog/sensitivity-label-blocking-generally-available>) · Anthropic · 评测与安全 · 首发 2026-12-02 · 仅原文
+- [Claude 支持 Apple Watch](<https://claude.com/changelog/claude-comes-to-apple-watch>) · Anthropic · 产品与应用 · 首发 2026-12-01 · 仅原文
+- [Claude Design 并入 Claude](<https://claude.com/changelog/claude-design-has-moved-into-claude>) · Anthropic · 产品与应用 · 首发 2026-12-01 · 仅原文
 
 ## 2026-12-04
 
@@ -120,14 +142,3 @@
 - [为什么用代码生成的 AI 插图更容易修改](<https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>) · Simon Willison · 独立观点 · 首发 2026-11-28 · 仅原文
 - [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · Qwen · 产品与应用 · 首发 2026-11-28 · 仅原文
 - [Bytepiece 0.8.0：更高效的Unigram Tokenizer](<https://kexue.fm/archives/12024>) · 苏剑林 · 工程实践 · 首发 2026-11-28 · 中文原文
-
-## 2026-11-28
-
-- [在 AWS Trainium3 上用 LTX-2.5 生成有声视频](<https://huggingface.co/blog/video-trainium3>) · Hugging Face · 基础设施 · 首发 2026-11-27 · 仅原文
-- [为什么 AI 的主动操作会被解读为破坏](<https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html>) · Drew Breunig · 独立观点 · 首发 2026-11-27 · 仅原文
-- [KVAE 3.0 用潜在空间对齐改进多模态编码器](<https://huggingface.co/blog/kandinskylab/kvae-3>) · Kandinsky Lab · 模型与研究 · 首发 2026-11-27 · 仅原文
-- [AI Model Market Daily 如何整理模型用量、能力与安全数据](<https://huggingface.co/blog/FINAL-Bench/ai-model-market-daily-reading-ai-models-like-a-sto>) · FINAL-Bench · 评测与安全 · 首发 2026-11-27 · 仅原文
-- [Qwen Code 周报：远程连接更方便，GitHub 动态推进会话，会话状态更清楚](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-05/>) · Qwen · 产品与应用 · 首发 2026-11-05 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-05/>)
-- [Qwen Code 周报：PR 提交后自动跟进，定时任务加了道闸门，后台会话在终端里接着聊](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-29/>) · Qwen · 产品与应用 · 首发 2026-10-29 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-29/>)
-- [Qwen Code 周报：交互卡片随手调，项目工作流随处用，Web Shell 统一管理](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-22/>) · Qwen · 产品与应用 · 首发 2026-10-22 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-22/>)
-- [Qwen Code 周报：@ Claude Code、Codex 当队友，一个页面连几个 Qwen Code 项目，启动时点名去掉 MCP 服务](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-15/>) · Qwen · 产品与应用 · 首发 2026-10-15 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-15/>)

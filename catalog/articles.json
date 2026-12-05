@@ -357,6 +357,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "09a3a5c60e314f2c",
+    "company": "Anthropic",
+    "title": "Claude Design has moved into Claude",
+    "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+    "date": "2026-12-01",
+    "topic": "products",
+    "title_zh": "Claude Design 并入 Claude",
+    "original_language": "en",
+    "description": "说明设计功能在 Claude 内的新入口、独立站计划关闭的日期，以及项目可转移或下载的内容。",
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "09ba549edd61d160",
     "company": "OpenAI",
     "title": "Advancing computer-use agents for healthcare teams",
@@ -473,6 +485,18 @@
     "topic": "research",
     "title_zh": "Softmax 线性单元",
     "chinese_archived": true
+  },
+  {
+    "article_id": "0c0cc3fbc6d8b474",
+    "company": "Anthropic",
+    "title": "Inference hooks can now check uploaded files",
+    "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+    "date": "2026-12-04",
+    "topic": "evaluation",
+    "title_zh": "Claude 推出用推理钩子检查文件上传的测试功能",
+    "original_language": "en",
+    "description": "介绍企业端如何在文件存储前检查上传请求，以及可用于判定的文件详情、敏感度标签与内容。",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "0c715b98f7c82532",
@@ -810,6 +834,26 @@
     "original_language": "en",
     "description": "按完整任务核算重试、上下文缓存和推理强度的成本。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "119658d5c48807b3",
+    "company": "LiteRT Community",
+    "title": "Bringing Qwen 4 to Your Laptop: 1M Context Local Agentic Workflows with LiteRT-LM",
+    "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "title_zh": "用 LiteRT-LM 在笔记本上运行 Qwen 4",
+    "original_language": "en",
+    "description": "介绍如何部署本地长上下文工作流、处理图像输入，以及通过兼容接口连接本地应用。",
+    "author": [
+      "SF",
+      "Weiyi Wang",
+      "Jingjiang Li",
+      "Fengwu Yao",
+      "Wai Hon Law",
+      "Xiaoming Hu"
+    ],
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "126e07cf0d684e03",
@@ -1915,6 +1959,19 @@
     "topic": "research",
     "title_zh": "叠加的玩具模型",
     "chinese_archived": true
+  },
+  {
+    "article_id": "2ea6567e3be4e929",
+    "company": "独立作者",
+    "title": "从子串到词：无监督分词的边界校准",
+    "url": "https://kexue.fm/archives/12036",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "从子串到词：无监督分词的边界校准",
+    "author": "苏剑林",
+    "original_language": "zh",
+    "description": "分析用子串频率估计独立词频时产生的偏差，并推导无监督分词中的词首和词尾边界校准方法。",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "2ef1fbc3458e029d",
@@ -3329,6 +3386,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "4d233fcb8e8623e4",
+    "company": "Multiverse Computing",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "Ash 面向本地运行的紧凑机器人模型",
+    "original_language": "en",
+    "description": "介绍视觉语言动作模型如何缩小规模，以及在机械臂任务中的运行速度和基准结果。",
+    "author": [
+      "Antonio Tiene",
+      "Ander Alvarez Sanz",
+      "Alessandro Genuardi",
+      "Oliver Wirjadi",
+      "Bakbergen Ryskulov"
+    ],
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "4d418dad93eb839e",
     "company": "Anthropic",
     "title": "The \"think\" tool: Enabling Claude to stop and think in complex tool use situations",
@@ -3869,6 +3945,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "59fa74f89a605db1",
+    "company": "MiniMax",
+    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+    "url": "https://www.minimax.io/blog/forge-v2",
+    "date": "2026-12-04",
+    "topic": "infrastructure",
+    "title_zh": "Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法",
+    "original_language": "en",
+    "description": "介绍 MiniMax M4 的集群级智能体强化学习系统，重点是采样调度、训练流水线和多任务运行。",
+    "chinese_url": "https://minimax.cn/blog/forge-v2",
+    "aliases": [
+      "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+    ],
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "5a51bac8c3b3abfe",
     "company": "Anthropic",
     "title": "Frontier model security",
@@ -4145,6 +4237,30 @@
     "topic": "evaluation",
     "title_zh": "与 Accenture 合作开展嵌入式评估",
     "chinese_archived": true
+  },
+  {
+    "article_id": "5eca8860eaebf67e",
+    "company": "Hugging Face",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "Hugging Face 介绍 Qwen4-35B-A3B 与首日推理支持",
+    "original_language": "en",
+    "description": "梳理混合模型架构、公开评测和各推理框架的可用方式。",
+    "author": [
+      "merve",
+      "Adina Yakefu",
+      "Pedro Cuenca",
+      "Albert Villanova del Moral",
+      "Jun Kim",
+      "Anton Vlasjuk",
+      "Xuan-Son Nguyen",
+      "ben burtenshaw",
+      "Aritra Roy Gosthipaty",
+      "Alvaro Bartolome"
+    ],
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "5f3963726dbe36e6",
@@ -4466,6 +4582,18 @@
     "topic": "engineering",
     "title_zh": "我们如何跨产品对 Claude 实施隔离控制",
     "chinese_archived": true
+  },
+  {
+    "article_id": "64c1c871d9fc8c34",
+    "company": "Qwen",
+    "title": "Release v0.29.4",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+    "date": "2026-12-04",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.4 增强托管智能体连接与定时任务",
+    "original_language": "en",
+    "description": "介绍托管连接的 TLS 支持、定时任务的多频道交付，以及钩子失败时阻止操作的选项。",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "64cac4df0cad34a7",
@@ -4981,6 +5109,19 @@
     "title_zh": "降低语言模型的毒性",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6e5058f0b35e781d",
+    "company": "独立作者",
+    "title": "Reachy Mini comes alive: teaching Reachy empathy",
+    "url": "https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "title_zh": "Reachy Mini 如何把对话意图转成表情和动作",
+    "original_language": "en",
+    "description": "记录作者怎样构造数据、蒸馏小模型并在真实机器人上检验表现。",
+    "author": "Andres Marafioti",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "6e571b86cdcf74a0",
@@ -5516,6 +5657,18 @@
     "topic": "archive",
     "title_zh": "我们理解与应对 AI 危害的方法",
     "chinese_archived": true
+  },
+  {
+    "article_id": "76cf40d9ac2b0f44",
+    "company": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "title_zh": "Sierra 如何用 Codex 搭建和扩展内部 AI 平台",
+    "original_language": "en",
+    "description": "通过企业案例了解云端智能体如何进入员工日常工作，以及团队如何交付平台升级。",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "7708d4e1b8241c35",
@@ -7659,6 +7812,19 @@
     "topic": "archive",
     "title_zh": "Anthropic 签署白宫-致美国青年：投资 AI 教育-承诺",
     "chinese_archived": true
+  },
+  {
+    "article_id": "a01aee818330be8c",
+    "company": "Anthropic",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "date": "2026-12-04",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 公开预训练损失数据并讨论如何追踪前沿模型进展",
+    "original_language": "en",
+    "description": "比较预训练损失与综合能力指标，并讨论用它们判断研发节奏时的优势与局限。",
+    "author": "Jared Kaplan",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "a05ac2a749c14fc0",
@@ -10422,6 +10588,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "d87c2752850002db",
+    "company": "Anthropic",
+    "title": "Block files and email by sensitivity label, now generally available",
+    "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+    "date": "2026-12-02",
+    "topic": "evaluation",
+    "title_zh": "Claude 正式提供按敏感度标签限制文件和邮件读取的功能",
+    "original_language": "en",
+    "description": "说明企业管理员如何在受支持的 Microsoft 365 连接器及应用里限制待处理内容，以及过滤的覆盖范围。",
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "d89450edde032882",
     "company": "OpenAI",
     "title": "Bringing dots to more people in ChatGPT",
@@ -11019,6 +11197,22 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "e7551dee97c1f938",
+    "company": "Google",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "用 Commitment Tuning 训练推理模型",
+    "original_language": "en",
+    "description": "介绍一组在强化学习与最大似然之间调节的训练目标，以及只用答案监督的单阶段试验。",
+    "author": [
+      "Chu-Cheng Lin",
+      "Eugene Ie"
+    ],
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "e770cc6a0f63aaa2",
     "company": "OpenAI",
     "title": "Meta Reinforcement Learning",
@@ -11096,6 +11290,25 @@
     "description": "介绍怎样在按 Tile 编写的内核中复用按线程执行的库接口，以及两种执行方式如何协作。",
     "author": "Dheemanth Manur",
     "added_on": "2026-12-04"
+  },
+  {
+    "article_id": "e8797e15e047ac2c",
+    "company": "AWS",
+    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+    "date": "2026-12-04",
+    "topic": "engineering",
+    "title_zh": "在 AWS 中汇总组织的 Quick 和 Kiro 使用情况",
+    "original_language": "en",
+    "description": "介绍用平台提供的数据集观察用户覆盖、使用量与智能体运行时间。",
+    "author": [
+      "Mohit Banka",
+      "Ram Khoury",
+      "Eyal Shalev",
+      "Tohar Gilbar",
+      "Vineet Kachhawaha"
+    ],
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "e88bc937214729b3",
@@ -11210,6 +11423,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "eb1ca91dabc016f8",
+    "company": "NVIDIA",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "date": "2026-12-04",
+    "topic": "infrastructure",
+    "title_zh": "NVIDIA NIM 如何调优开源模型推理",
+    "original_language": "en",
+    "description": "通过 Blackwell 与 Hopper 的基准测试，比较推理精度配置和吞吐的取舍。",
+    "author": [
+      "Rajath Narasimha",
+      "Arun Venkatesan",
+      "Sandeep Agrawal",
+      "Donghan Ryu",
+      "Anahita Bhiwandiwalla"
+    ],
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "eb2701ff66febea2",
     "company": "Allen Institute for AI",
     "title": "RoboTrack: Point tracking for real-world robotic manipulation",
@@ -11231,6 +11463,18 @@
     "original_language": "zh",
     "description": "用 Kimi CLI 和子 Agent 完成论文翻译、编译与错误修复。",
     "author": "苏剑林"
+  },
+  {
+    "article_id": "ebacfc6d29aafec0",
+    "company": "Anthropic",
+    "title": "Claude is now available on Apple Watch",
+    "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
+    "date": "2026-12-01",
+    "topic": "products",
+    "title_zh": "Claude 支持 Apple Watch",
+    "original_language": "en",
+    "description": "介绍手表端的语音会话和操作审批，以及企业计划中的管理选项。",
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "ebb155c1ad2cd8bb",
@@ -11510,6 +11754,18 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "f114df2178f3f896",
+    "company": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government/",
+    "date": "2026-12-04",
+    "topic": "products",
+    "title_zh": "OpenAI 扩大面向加州州政府与地方机构的 AI 服务",
+    "original_language": "en",
+    "description": "介绍加州公共部门合作的覆盖对象和可使用的企业服务。",
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "f140eb9aaf81ef6b",
     "company": "OpenAI",
     "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
@@ -11769,6 +12025,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "f75d1290ecc14f50",
+    "company": "vLLM",
+    "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+    "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+    "date": "2026-12-04",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 在发布当天支持 Qwen4-35B-A3B",
+    "original_language": "en",
+    "description": "介绍适配混合注意力、KV 缓存与推测解码时的设计，以及如何降低小模型的推理开销。",
+    "author": "vLLM Team and Inferact",
+    "added_on": "2026-12-05"
+  },
+  {
     "article_id": "f7ac8eb11ad257e2",
     "company": "独立作者",
     "title": "从参数对称性到有效学习率",
@@ -11818,6 +12087,25 @@
     "original_language": "en",
     "description": "总结多 Agent 协调、信息共享、信任与失效模式。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "f8c79ba1395ec20e",
+    "company": "NVIDIA",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "date": "2026-12-04",
+    "topic": "infrastructure",
+    "title_zh": "用 TFU 测量集群中 GPU 的计算效率",
+    "original_language": "en",
+    "description": "介绍怎样用 GPU 遥测估计计算利用率，并比较 TFU、MFU 和 HFU 的测量口径。",
+    "author": [
+      "Connor Pedersen",
+      "Matt Nightingale",
+      "Collin Neale",
+      "Dong Ahn",
+      "Michel Migdal"
+    ],
+    "added_on": "2026-12-05"
   },
   {
     "article_id": "f8e84c3236afe2df",

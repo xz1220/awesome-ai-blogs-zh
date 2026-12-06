@@ -1,12 +1,34 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-05 -->
+<!-- recent-as-of: 2026-12-06 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-29 至 2026-12-05（北京时间）** · **新增 114 篇**
+**2026-11-30 至 2026-12-06（北京时间）** · **新增 130 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-06
+
+- [ColdWeight 在外部事实库上测试模型问答](<https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a>) · VIDRAFT_LAB · 模型与研究 · 首发 2026-12-05 · 仅原文
+- [MiniMax Research：Finance Last Exam —— 当金融 AI 面对真实的 MD 终审](<https://minimax.cn/blog/finance-last-exam>) · MiniMax · 评测与安全 · 首发 2026-12-05 · 官方中文版 · [原文](<https://www.minimax.io/blog/finance-last-exam>)
+- [OpenAI 与 Anthropic 就近期密码学发现发表联合声明](<https://openai.com/index/joint-statement-recent-advances-cryptography/>) · OpenAI · 评测与安全 · 首发 2026-12-05 · 仅原文
+- [用 Datasette Agent 探索 SQLite 数据并给图表添加说明](<https://simonwillison.net/2026/Dec/5/datasette-agent/>) · Simon Willison · 工程实践 · 首发 2026-12-05 · 仅原文
+- [PaddleOCR-VL-1.8 改进文档解析和多语种识别](<https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b>) · PaddlePaddle · 模型与研究 · 首发 2026-12-04 · 仅原文
+- [用 Terraform 管理 Claude Platform 资源](<https://claude.com/changelog/manage-claude-platform-with-terraform>) · Anthropic · 工程实践 · 首发 2026-12-03 · 仅原文
+- [Qwen Code 周报：Qwen 订阅账号可生图、听写，PR 可持续跟进，任务工作树共用项目记忆](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/>) · Qwen · 产品与应用 · 首发 2026-12-03 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-03/>)
+- [CoRe 联合学习图文理解与生成的上下文表征](<https://machinelearning.apple.com/research/core-contextual-representations>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
+- [用 AI 辅助开发重新评估跨平台应用框架](<https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/>) · Microsoft · 工程实践 · 首发 2026-11-20 · 仅原文
+- [跨智能体和模型验证 SPFx 1.24.1 开发技能](<https://devblogs.microsoft.com/microsoft365dev/spfx-dev-skills-for-spfx-1-24-1-tested-across-agents-and-models/>) · Microsoft · 评测与安全 · 首发 2026-11-18 · 仅原文
+- [Microsoft Foundry Dev Pack 提供多种智能体开发入口](<https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/>) · Microsoft · 工程实践 · 首发 2026-11-18 · 仅原文
+- [Microsoft Foundry Agent Service 的 Ignite 2026 更新](<https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/>) · Microsoft · 产品与应用 · 首发 2026-11-18 · 仅原文
+- [Microsoft Foundry 更新企业浏览器自动化工具](<https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/>) · Microsoft · 工程实践 · 首发 2026-11-18 · 仅原文
+- [Visual Studio 正式支持接入自有模型](<https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/>) · Microsoft · 产品与应用 · 首发 2026-11-11 · 仅原文
+- [Visual Studio 将 Copilot Chat 迁移到 Copilot SDK](<https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/>) · Microsoft · 工程实践 · 首发 2026-11-10 · 仅原文
+- [何时用 Azure Content Understanding 的智能体模式分析文档](<https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/>) · Microsoft · 工程实践 · 首发 2026-11-09 · 仅原文
+- [用 Foundry Local 和 Qwen3.8-27B 在本地运行编程智能体](<https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/>) · Microsoft · 工程实践 · 首发 2026-11-05 · 仅原文
+- [通过 NuGet 包分发智能体技能](<https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/>) · Microsoft · 工程实践 · 首发 2026-11-03 · 仅原文
+- [Azure AI Speech LLM 扩展语音转写语种](<https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026/>) · Microsoft · 产品与应用 · 首发 2026-10-26 · 仅原文
 
 ## 2026-12-05
 
@@ -136,9 +158,3 @@
 - [Simon Willison 谈编码智能体普及后的工程职责](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>) · Simon Willison · 独立观点 · 首发 2026-11-29 · 仅原文
 - [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · Qwen · 产品与应用 · 首发 2026-11-29 · 仅原文
 - [安全公告：Cursor VS Code 扩展市场中发现恶意版本的 Anthropic.claude-code（2.1.312 和 2.1.313）](<https://cursor.com/cn/blog/claude-code-extension-security-notice>) · Cursor · 评测与安全 · 首发 2026-10-29 · 官方中文版 · [原文](<https://cursor.com/blog/claude-code-extension-security-notice>)
-
-## 2026-11-29
-
-- [为什么用代码生成的 AI 插图更容易修改](<https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/>) · Simon Willison · 独立观点 · 首发 2026-11-28 · 仅原文
-- [Qwen Code v0.29.0 改进托管会话故障恢复](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0>) · Qwen · 产品与应用 · 首发 2026-11-28 · 仅原文
-- [Bytepiece 0.8.0：更高效的Unigram Tokenizer](<https://kexue.fm/archives/12024>) · 苏剑林 · 工程实践 · 首发 2026-11-28 · 中文原文

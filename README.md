@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1015 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1034 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -206,6 +206,7 @@
 - [FastFrames 面向交互式低延迟视频生成](<https://machinelearning.apple.com/research/fastframes-video-generation>) · 2026-12 · 仅原文
 - [用高信息量的点提示完成免训练指代分割](<https://machinelearning.apple.com/research/informative-point-selection>) · 2026-12 · 仅原文
 - [统计最优且接近线性时间的假设选择](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) · 2026-12 · 仅原文
+- [CoRe 联合学习图文理解与生成的上下文表征](<https://machinelearning.apple.com/research/core-contextual-representations>) · 2026-12 · 仅原文
 - [Depth Pro 2：清晰且时序一致的单目深度估计](<https://machinelearning.apple.com/research/depth-pro-2-monocular>) · 2026-11-20 · 仅原文
 - [拆分与缩放：三维潜在表示](<https://machinelearning.apple.com/research/split-scale-latent-3d>) · 2026-11-16 · 仅原文
 - [用状态加权融合改善长上下文检索](<https://machinelearning.apple.com/research/weighted-state-souping>) · 2026-11 · 仅原文
@@ -334,6 +335,10 @@
 - [深入解析 Codex 智能体循环](<https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/>) · 2026-01-23 · 官方中文版 · [原文](<https://openai.com/index/unrolling-the-codex-agent-loop/>)
 - [我们如何使用 Codex 在 28 天内发布 Android 版 Sora](<https://openai.com/zh-Hans-CN/index/shipping-sora-for-android-with-codex/>) · 2025-12-12 · 官方中文版 · [原文](<https://openai.com/index/shipping-sora-for-android-with-codex/>)
 
+#### PaddlePaddle
+
+- [PaddleOCR-VL-1.8 改进文档解析和多语种识别](<https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b>) · 2026-12-04 · 仅原文
+
 #### Peter Steinberger
 
 - [以推理速度交付](<https://steipete.me/posts/2025/shipping-at-inference-speed>) · 2025-12-28 · 已有中文全文（本库未公开）
@@ -364,6 +369,10 @@
 - [Mantic 如何用 Tinker 训练可扩展的预测 Agent](<https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/>) · 2026-11-24 · 仅原文
 - [端到端的 4 位训练](<https://thinkingmachines.ai/blog/end-to-end-4-bit-training/>) · 2026-11-13 · 仅原文
 
+#### VIDRAFT_LAB
+
+- [ColdWeight 在外部事实库上测试模型问答](<https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a>) · 2026-12-05 · 仅原文
+
 #### Xijie Gong
 
 - [循环语言模型在哪些任务上受益于更多迭代](<https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i>) · 2026-11-24 · 仅原文
@@ -393,6 +402,7 @@
 
 #### Anthropic
 
+- [用 Terraform 管理 Claude Platform 资源](<https://claude.com/changelog/manage-claude-platform-with-terraform>) · 2026-12-03 · 仅原文
 - [Anthropic 如何验证 Messages API 的 Rust 迁移](<https://www.anthropic.com/research/migrating-api-to-rust>) · 2026-11-25 · 仅原文
 - [Claude 的 MCP 支持分发技能和运行任务](<https://claude.com/resources/articles/skills-over-mcp-tasks-and-more>) · 2026-11-24 · 仅原文
 - [开出 PR 后如何用 Claude Code 跟进](<https://claude.dev/blog/the-work-after-you-open-a-pr/>) · 2026-11-24 · 仅原文
@@ -536,10 +546,17 @@
 - [在 Windows 的 .NET 应用里运行本地 Llama 模型](<https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/>) · 2026-11-23 · 仅原文
 - [Foundry 托管 Agent 接入私有网络时的五项检查](<https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup/>) · 2026-11-21 · 仅原文
 - [在 Azure SQL Database 中为 RAG 拆分文档](<https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/>) · 2026-11-20 · 仅原文
+- [用 AI 辅助开发重新评估跨平台应用框架](<https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/>) · 2026-11-20 · 仅原文
 - [在 Microsoft Foundry 为团队构建可信的自主 Agent](<https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry/>) · 2026-11-19 · 仅原文
 - [在企业环境中把 Foundry 托管 Agent 从试点推向生产](<https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/>) · 2026-11-18 · 仅原文
+- [Microsoft Foundry Dev Pack 提供多种智能体开发入口](<https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/>) · 2026-11-18 · 仅原文
+- [Microsoft Foundry 更新企业浏览器自动化工具](<https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/>) · 2026-11-18 · 仅原文
 - [在 Foundry 为多套 Agent 复用工具](<https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/>) · 2026-11-18 · 仅原文
 - [Microsoft Agent Framework for Go 的预配置 Agent](content/Microsoft/%E5%AE%98%E6%96%B9/2026-11-11_Microsoft%20Agent%20Framework%20for%20Go%20%E7%9A%84%E9%A2%84%E9%85%8D%E7%BD%AE%20Agent.%E4%B8%AD%E6%96%87.md) · 2026-11-11 · 中文译文 · [原文](<https://devblogs.microsoft.com/go/preconfigured-agents-with-microsoft-agent-framework-for-go/>)
+- [Visual Studio 将 Copilot Chat 迁移到 Copilot SDK](<https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/>) · 2026-11-10 · 仅原文
+- [何时用 Azure Content Understanding 的智能体模式分析文档](<https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/>) · 2026-11-09 · 仅原文
+- [用 Foundry Local 和 Qwen3.8-27B 在本地运行编程智能体](<https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/>) · 2026-11-05 · 仅原文
+- [通过 NuGet 包分发智能体技能](<https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/>) · 2026-11-03 · 仅原文
 - [Microsoft Copilot Harness 进入 Foundry Agent Service](<https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/>) · 2026-10-28 · 仅原文
 
 #### NVIDIA
@@ -585,6 +602,10 @@
 #### Prosus AI
 
 - [Prosus AI 如何生成个性化电商首页组件](<https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages>) · 2026-12-02 · 仅原文
+
+#### Simon Willison
+
+- [用 Datasette Agent 探索 SQLite 数据并给图表添加说明](<https://simonwillison.net/2026/Dec/5/datasette-agent/>) · 2026-12-05 · 仅原文
 
 #### Thinking Machines Lab
 
@@ -834,11 +855,16 @@
 #### Microsoft
 
 - [Azure DevOps 的 Agentic Autofix 开启公测](<https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/>) · 2026-11-23 · 仅原文
+- [跨智能体和模型验证 SPFx 1.24.1 开发技能](<https://devblogs.microsoft.com/microsoft365dev/spfx-dev-skills-for-spfx-1-24-1-tested-across-agents-and-models/>) · 2026-11-18 · 仅原文
 
 #### Microsoft Research
 
 - [用 PDD Kit 形式化验证 Agent 编写的全栈 Web 应用](<https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/>) · 2026-11-05 · 仅原文
 - [从合成企业数据到可信的 Copilot 评估](<https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/>) · 2026-10-30 · 仅原文
+
+#### MiniMax
+
+- [MiniMax Research：Finance Last Exam —— 当金融 AI 面对真实的 MD 终审](<https://minimax.cn/blog/finance-last-exam>) · 2026-12-05 · 官方中文版 · [原文](<https://www.minimax.io/blog/finance-last-exam>)
 
 #### Mistral AI
 
@@ -851,6 +877,7 @@
 
 #### OpenAI
 
+- [OpenAI 与 Anthropic 就近期密码学发现发表联合声明](<https://openai.com/index/joint-statement-recent-advances-cryptography/>) · 2026-12-05 · 仅原文
 - [OpenAI 如何测量模型对齐](<https://openai.com/index/how-we-measure-alignment/>) · 2026-12-03 · 仅原文
 - [多家科技机构发布抗量子密码迁移联合声明](<https://openai.com/index/joint-statement-post-quantum-cryptography/>) · 2026-12-02 · 仅原文
 - [OpenAI 提出让人类保持控制的 AI 安全原则](<https://openai.com/index/people-must-remain-in-control-of-the-future/>) · 2026-11-30 · 仅原文
@@ -1025,6 +1052,9 @@
 - [Visual Studio 11 月更新带来新 Copilot Chat 和评审分组](<https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/>) · 2026-11-24 · 仅原文
 - [Copilot 代码审查在 Azure Repos 正式可用](<https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/>) · 2026-11-20 · 仅原文
 - [GitHub Copilot 应用与 Azure DevOps 集成进入公测](<https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/>) · 2026-11-19 · 仅原文
+- [Microsoft Foundry Agent Service 的 Ignite 2026 更新](<https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/>) · 2026-11-18 · 仅原文
+- [Visual Studio 正式支持接入自有模型](<https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/>) · 2026-11-11 · 仅原文
+- [Azure AI Speech LLM 扩展语音转写语种](<https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026/>) · 2026-10-26 · 仅原文
 
 #### MiniMax
 
@@ -1066,6 +1096,7 @@
 #### Qwen
 
 - [Qwen Code v0.29.4 增强托管智能体连接与定时任务](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4>) · 2026-12-04 · 仅原文
+- [Qwen Code 周报：Qwen 订阅账号可生图、听写，PR 可持续跟进，任务工作树共用项目记忆](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/>) · 2026-12-03 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-03/>)
 - [Qwen Code v0.29.3 改善 Web Shell 本地化与审批体验](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3>) · 2026-12-03 · 仅原文
 - [Qwen Code v0.29.2 完善模型设置与阿拉伯语支持](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2>) · 2026-12-02 · 仅原文
 - [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · 2026-11-29 · 仅原文

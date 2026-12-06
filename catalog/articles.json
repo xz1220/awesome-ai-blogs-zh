@@ -408,6 +408,25 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "09daa45a3d75643f",
+    "company": "Apple",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+    "date": "2026-12",
+    "topic": "research",
+    "title_zh": "CoRe 联合学习图文理解与生成的上下文表征",
+    "original_language": "en",
+    "description": "介绍如何用理解与生成两个目标共同训练图像和文本的上下文表征。",
+    "author": [
+      "Hangke Sui",
+      "Chang Li",
+      "Yuyan Li",
+      "Mohammad Haris Baig",
+      "Daniel Ulbricht"
+    ],
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "0a1a9915f1bf1a41",
     "company": "Anthropic",
     "title": "Claude-shaped science",
@@ -619,6 +638,22 @@
     "original_language": "en",
     "description": "Cordis 论文，讨论插件动态组合、生命周期和副作用撤销。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "0d79859204150c53",
+    "company": "PaddlePaddle",
+    "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference & Broader Language Coverage for Document Parsing",
+    "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "PaddleOCR-VL-1.8 改进文档解析和多语种识别",
+    "original_language": "en",
+    "description": "介绍文档布局、阅读顺序和长尾识别数据的改进，以及不同文档解析基准的评测。",
+    "author": [
+      "cuicheng",
+      "chagndazhou"
+    ],
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "0dba0c3d7be35ac4",
@@ -1092,6 +1127,20 @@
     "added_on": "2026-12-02"
   },
   {
+    "article_id": "16e075a7eef52d8d",
+    "company": "Qwen",
+    "title": "Qwen Code Weekly: Images and Dictation with a Qwen Subscription, PR Monitoring, and Shared Worktree Memory",
+    "url": "https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-03/",
+    "date": "2026-12-03",
+    "topic": "products",
+    "title_zh": "Qwen Code 周报：Qwen 订阅账号可生图、听写，PR 可持续跟进，任务工作树共用项目记忆",
+    "original_language": "en",
+    "description": "梳理订阅账号的生图与语音输入、持续跟进 PR、跨工作树共享项目记忆，以及 Web Shell 的会话管理更新。",
+    "author": "Qwen Team",
+    "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "17af56100ac622bb",
     "company": "Anthropic",
     "title": "Circuits Updates – April 2024",
@@ -1179,6 +1228,19 @@
     "original_language": "en",
     "description": "介绍把工具接口组织成可复用工具箱的方式。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "19f48b065b5191ee",
+    "company": "Microsoft",
+    "title": "Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements",
+    "url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
+    "date": "2026-11-18",
+    "topic": "engineering",
+    "title_zh": "Microsoft Foundry 更新企业浏览器自动化工具",
+    "original_language": "en",
+    "description": "以跨应用处理发票为例，介绍批量浏览器操作、会话录制和人工接管。",
+    "author": "Nandini Muralidharan",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "19f8bc589a9b194d",
@@ -2174,6 +2236,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "325ee78cf209aa47",
+    "company": "Microsoft",
+    "title": "Bring Agentic Coding On-Device with Foundry Local",
+    "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
+    "date": "2026-11-05",
+    "topic": "engineering",
+    "title_zh": "用 Foundry Local 和 Qwen3.8-27B 在本地运行编程智能体",
+    "original_language": "en",
+    "description": "介绍本地推理的优化方式、编程任务评测和接入编程工具的方法。",
+    "author": "Baiju Meswani",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "329b02e00108e185",
     "company": "Google",
     "title": "Accelerating development for massive Git repositories",
@@ -2904,6 +2979,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "42209a333e8ba36c",
+    "company": "Microsoft",
+    "title": "AI is Changing the Cross-Platform Decision Matrix",
+    "url": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
+    "date": "2026-11-20",
+    "topic": "engineering",
+    "title_zh": "用 AI 辅助开发重新评估跨平台应用框架",
+    "original_language": "en",
+    "description": "用一个迁移实验比较在不同框架重写应用的工作量，以及随后添加功能时的维护成本。",
+    "author": "David Ortinau",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "42468eb1c49ef4da",
     "company": "Anthropic",
     "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
@@ -3139,6 +3227,19 @@
     "title_zh": "通用视觉语言模型",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "457c231f24523e06",
+    "company": "独立作者",
+    "title": "Datasette Agent—an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "date": "2026-12-05",
+    "topic": "engineering",
+    "title_zh": "用 Datasette Agent 探索 SQLite 数据并给图表添加说明",
+    "original_language": "en",
+    "description": "Simon Willison 用录屏演示如何查询和分析 SQLite 数据，以及如何结合 Datasette Charts 标记图表中的变化。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "4589680bbb8c9718",
@@ -3925,6 +4026,18 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "586c4134752a72fb",
+    "company": "Anthropic",
+    "title": "Manage the Claude Platform with Terraform",
+    "url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+    "date": "2026-12-03",
+    "topic": "engineering",
+    "title_zh": "用 Terraform 管理 Claude Platform 资源",
+    "original_language": "en",
+    "description": "介绍 Anthropic Terraform 提供程序的公测，以及如何管理工作区、服务账号和托管智能体资源。",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "58720da884bd6c54",
     "company": "Anthropic",
     "title": "Dario Amodei’s prepared remarks from the AI Safety Summit on Anthropic’s Responsible Scaling Policy",
@@ -4015,6 +4128,18 @@
     "original_language": "en",
     "description": "了解实验性浏览器引擎的架构，以及如何把它用于 Agent 测试和部署。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "5aed11bfb3bc63bb",
+    "company": "Microsoft",
+    "title": "What’s new in Foundry Agent Service at Ignite 2026",
+    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
+    "date": "2026-11-18",
+    "topic": "products",
+    "title_zh": "Microsoft Foundry Agent Service 的 Ignite 2026 更新",
+    "original_language": "en",
+    "description": "汇总构建、部署和观察智能体的新能力，以及语音交互和工具连接的更新。",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "5b18db4042eebc5d",
@@ -4506,6 +4631,19 @@
     "description": "官方文档，介绍会话恢复、上下文压缩和会话分叉。",
     "chinese_archived": true,
     "chinese_url": "https://moonshotai.github.io/kimi-code/zh/guides/sessions"
+  },
+  {
+    "article_id": "63e69490abe21c55",
+    "company": "Microsoft",
+    "title": "The Foundry Dev Pack is here: build Foundry agents your way",
+    "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
+    "date": "2026-11-18",
+    "topic": "engineering",
+    "title_zh": "Microsoft Foundry Dev Pack 提供多种智能体开发入口",
+    "original_language": "en",
+    "description": "梳理 Foundry Toolkit、命令行工具和 Copilot 插件可以如何接入开发流程。",
+    "author": "Rong Lu",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "642c054c7600c4bd",
@@ -6081,6 +6219,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "80871d53c619f415",
+    "company": "Microsoft",
+    "title": "Copilot in Visual Studio Just Got a Major Upgrade",
+    "url": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
+    "date": "2026-11-10",
+    "topic": "engineering",
+    "title_zh": "Visual Studio 将 Copilot Chat 迁移到 Copilot SDK",
+    "original_language": "en",
+    "description": "介绍新的运行框架，比较迁移前后的任务完成情况，并梳理界面中的功能变化。",
+    "author": "Dalia Abo Sheasha",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "80cba603e0326f26",
     "company": "MiniMax",
     "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
@@ -6506,6 +6657,19 @@
       "Johannes Welbl"
     ],
     "added_on": "2026-12-02"
+  },
+  {
+    "article_id": "88b66ab4804ec5f0",
+    "company": "Microsoft",
+    "title": "Announcing Azure AI Speech LLM 09-2026: Broader locale support",
+    "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026/",
+    "date": "2026-10-26",
+    "topic": "products",
+    "title_zh": "Azure AI Speech LLM 扩展语音转写语种",
+    "original_language": "en",
+    "description": "介绍新版语音识别模型新增的语言、混合语言转写和短语表支持。",
+    "author": "Rena Liu",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "88bd06d7e0e9b82f",
@@ -7341,6 +7505,19 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "992c0b427c23c6d5",
+    "company": "Microsoft",
+    "title": "Delivering Skills in NuGet packages",
+    "url": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
+    "date": "2026-11-03",
+    "topic": "engineering",
+    "title_zh": "通过 NuGet 包分发智能体技能",
+    "original_language": "en",
+    "description": "介绍如何把技能说明随 .NET 库发给应用开发者，及工具如何从包中发现说明。",
+    "author": "Richard Lander",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "99d3d029848cb1e2",
     "company": "Anthropic",
     "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
@@ -7727,6 +7904,19 @@
     "topic": "archive",
     "title_zh": "马里兰州与 Anthropic 合作，更好地服务本州居民",
     "chinese_archived": true
+  },
+  {
+    "article_id": "9ed160feb166dfaf",
+    "company": "Microsoft",
+    "title": "SPFx Dev Skills for SPFx 1.24.1: tested across agents and models",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/spfx-dev-skills-for-spfx-1-24-1-tested-across-agents-and-models/",
+    "date": "2026-11-18",
+    "topic": "evaluation",
+    "title_zh": "跨智能体和模型验证 SPFx 1.24.1 开发技能",
+    "original_language": "en",
+    "description": "介绍如何用新建项目给升级结果打分，并比较更新技能前后的质量和推理成本。",
+    "author": "Vesa Juvonen",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "9eededa070f60859",
@@ -8375,6 +8565,21 @@
     "topic": "research",
     "title_zh": "降低浏览器使用中的提示注入风险",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ac4c28c6ab04bee8",
+    "company": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "date": "2026-12-05",
+    "topic": "evaluation",
+    "title_zh": "OpenAI 与 Anthropic 就近期密码学发现发表联合声明",
+    "original_language": "en",
+    "description": "两家公司说明近期发现的通报安排，并说明它与抗量子密码迁移的关系。",
+    "aliases": [
+      "https://www.anthropic.com/news/joint-statement-cryptography"
+    ],
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "ac5f8a05b1ace50c",
@@ -9725,6 +9930,20 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c56678d58b5fbbb5",
+    "company": "MiniMax",
+    "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
+    "url": "https://www.minimax.io/blog/finance-last-exam",
+    "date": "2026-12-05",
+    "topic": "evaluation",
+    "title_zh": "MiniMax Research：Finance Last Exam —— 当金融 AI 面对真实的 MD 终审",
+    "original_language": "en",
+    "description": "介绍面向金融长任务的评测集如何组织材料、核验交付物和模拟资深从业者复审。",
+    "author": "MiniMax Financial Research Team",
+    "chinese_url": "https://minimax.cn/blog/finance-last-exam",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "c62a0320aad2551d",
     "company": "OpenAI",
     "title": "Inside the Codex sandbox",
@@ -10818,6 +11037,19 @@
     ]
   },
   {
+    "article_id": "ddda41b615ba966a",
+    "company": "Microsoft",
+    "title": "When one pass isn’t enough: agentic mode in Azure Content Understanding",
+    "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/",
+    "date": "2026-11-09",
+    "topic": "engineering",
+    "title_zh": "何时用 Azure Content Understanding 的智能体模式分析文档",
+    "original_language": "en",
+    "description": "通过跨页汇总和图表证据等例子，说明何时需要分步查找证据和核算结果。",
+    "author": "Joe Filcik",
+    "added_on": "2026-12-06"
+  },
+  {
     "article_id": "df360eb5303ac31f",
     "company": "Google",
     "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
@@ -10970,6 +11202,19 @@
     "description": "比较紧凑嵌入模型在检索质量和资源占用之间的取舍。",
     "author": "David Mezzetti",
     "added_on": "2026-11-22"
+  },
+  {
+    "article_id": "e227c49a149adfd0",
+    "company": "Microsoft",
+    "title": "Bring Your Own Model is now generally available in Visual Studio",
+    "url": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
+    "date": "2026-11-11",
+    "topic": "products",
+    "title_zh": "Visual Studio 正式支持接入自有模型",
+    "original_language": "en",
+    "description": "介绍如何连接模型服务和自定义端点，以及如何选择配套的 API。",
+    "author": "Praveen Sethuraman",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "e283b9c34207eff8",
@@ -11575,6 +11820,19 @@
     "original_language": "en",
     "description": "介绍把视觉编码与语言模型推理拆分部署的架构与权衡。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "ee17b85aa815687f",
+    "company": "独立作者",
+    "title": "Stop Baking Facts into Weights: ColdWeight Takes a 35B Model from 20 to 56 Without Training",
+    "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a",
+    "date": "2026-12-05",
+    "topic": "research",
+    "title_zh": "ColdWeight 在外部事实库上测试模型问答",
+    "original_language": "en",
+    "description": "记录作者在事实问答基准上比较模型直接作答和提供外部资料的结果，并讨论何时仍需要模型完成推理。",
+    "author": "VIDRAFT_LAB",
+    "added_on": "2026-12-06"
   },
   {
     "article_id": "ee5039d49e7833a4",

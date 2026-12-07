@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1034 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1055 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -207,6 +207,7 @@
 - [用高信息量的点提示完成免训练指代分割](<https://machinelearning.apple.com/research/informative-point-selection>) · 2026-12 · 仅原文
 - [统计最优且接近线性时间的假设选择](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) · 2026-12 · 仅原文
 - [CoRe 联合学习图文理解与生成的上下文表征](<https://machinelearning.apple.com/research/core-contextual-representations>) · 2026-12 · 仅原文
+- [Apple 比较小模型从头训练与结构化剪枝的成本](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) · 2026-11-30 · 仅原文
 - [Depth Pro 2：清晰且时序一致的单目深度估计](<https://machinelearning.apple.com/research/depth-pro-2-monocular>) · 2026-11-20 · 仅原文
 - [拆分与缩放：三维潜在表示](<https://machinelearning.apple.com/research/split-scale-latent-3d>) · 2026-11-16 · 仅原文
 - [用状态加权融合改善长上下文检索](<https://machinelearning.apple.com/research/weighted-state-souping>) · 2026-11 · 仅原文
@@ -229,6 +230,7 @@
 
 #### FrontiersMind
 
+- [EmbeddingNandi 发布面向英语、南亚和东南亚语言的嵌入模型](<https://huggingface.co/blog/FrontiersMind/introducing-embeddingnandi>) · 2026-11-30 · 仅原文
 - [NandiBERT 开放支持英语与印度多种语言的编码模型](<https://huggingface.co/blog/FrontiersMind/introducing-nandibert>) · 2026-11-24 · 仅原文
 
 #### Google
@@ -238,6 +240,7 @@
 - [用 GenFocal 细化气候风险预测](<https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/>) · 2026-11-30 · 仅原文
 - [改进 Transformer 的残差连接](<https://research.google/blog/supercharging-transformer-residual-connections/>) · 2026-11-23 · 仅原文
 - [在 Google TPU 上用 Tunix 与 Gemma 4 做多轮 Agent 强化学习](<https://developers.googleblog.com/en/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/>) · 2026-11-19 · 仅原文
+- [Gemini 4 Hydrogen 面向通用机器人控制](<https://developers.googleblog.com/en/gemini-hydrogen-for-robotics/>) · 2026-11-17 · 仅原文
 - [Gemini Decisions API：快速且经过校准的多模态判断](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/>) · 2026-11-11 · 仅原文
 - [用 Language Explorer 探索世界语言](<https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/>) · 2026-11-09 · 仅原文
 - [用 Agile Deliberation 澄清图像分类的模糊边界](<https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/>) · 2026-11-04 · 仅原文
@@ -495,6 +498,8 @@
 - [在 Gemini Enterprise 自定义界面中处理多层认证](<https://developers.googleblog.com/en/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/>) · 2026-11-20 · 仅原文
 - [Gemini API 推出工具检索](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/>) · 2026-11-19 · 仅原文
 - [用 Antigravity 的 /teamwork 功能推进科学与工程](<https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/>) · 2026-11-13 · 仅原文
+- [Google AI Edge Gallery 支持本地语音识别和合成](<https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/>) · 2026-11-10 · 仅原文
+- [用 A2UI 和 CopilotKit 构建智能体生成的交互界面](<https://developers.googleblog.com/en/build-generative-ui-apps-with-a2ui-copilotkit-agents/>) · 2026-10-29 · 仅原文
 
 #### Hugging Face
 
@@ -514,6 +519,7 @@
 
 #### LangChain
 
+- [工单如何帮助人与智能体协作](<https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents>) · 2026-12-06 · 仅原文
 - [用 LangSmith Engine 的 Goals 推进智能体改进](<https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine>) · 2026-12-03 · 仅原文
 - [用生产轨迹微调 LangChain 文档智能体的开源模型](<https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces>) · 2026-12-02 · 仅原文
 - [用 Agent Lake 从运行轨迹中找到改进机会](<https://www.langchain.com/blog/the-agent-lake>) · 2026-11-24 · 仅原文
@@ -542,6 +548,7 @@
 - [Teams 智能体支持在回答中嵌入 HTML 组件](<https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/>) · 2026-12-03 · 仅原文
 - [用编码智能体开发 SharePoint Embedded 应用](<https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/>) · 2026-12-01 · 仅原文
 - [用 Agent Framework 和 Foundry 构建 .NET 决策智能体](<https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/>) · 2026-12-01 · 仅原文
+- [Microsoft Agent Framework 如何让智能体从中断处恢复](<https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/>) · 2026-12-01 · 仅原文
 - [用 DocumentExtractionClient 在 .NET 中提取文档](<https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/>) · 2026-11-24 · 仅原文
 - [在 Windows 的 .NET 应用里运行本地 Llama 模型](<https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/>) · 2026-11-23 · 仅原文
 - [Foundry 托管 Agent 接入私有网络时的五项检查](<https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup/>) · 2026-11-21 · 仅原文
@@ -552,10 +559,13 @@
 - [Microsoft Foundry Dev Pack 提供多种智能体开发入口](<https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/>) · 2026-11-18 · 仅原文
 - [Microsoft Foundry 更新企业浏览器自动化工具](<https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/>) · 2026-11-18 · 仅原文
 - [在 Foundry 为多套 Agent 复用工具](<https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/>) · 2026-11-18 · 仅原文
+- [GitHub Copilot 智能体与代码审查接入 Azure DevOps](<https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/>) · 2026-11-17 · 仅原文
 - [Microsoft Agent Framework for Go 的预配置 Agent](content/Microsoft/%E5%AE%98%E6%96%B9/2026-11-11_Microsoft%20Agent%20Framework%20for%20Go%20%E7%9A%84%E9%A2%84%E9%85%8D%E7%BD%AE%20Agent.%E4%B8%AD%E6%96%87.md) · 2026-11-11 · 中文译文 · [原文](<https://devblogs.microsoft.com/go/preconfigured-agents-with-microsoft-agent-framework-for-go/>)
 - [Visual Studio 将 Copilot Chat 迁移到 Copilot SDK](<https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/>) · 2026-11-10 · 仅原文
 - [何时用 Azure Content Understanding 的智能体模式分析文档](<https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/>) · 2026-11-09 · 仅原文
+- [Microsoft Foundry 扩展正式支持 Azure Developer CLI](<https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/>) · 2026-11-05 · 仅原文
 - [用 Foundry Local 和 Qwen3.8-27B 在本地运行编程智能体](<https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/>) · 2026-11-05 · 仅原文
+- [Microsoft Agent Framework 发布 .NET 与 Python 开发技能](<https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/>) · 2026-11-04 · 仅原文
 - [通过 NuGet 包分发智能体技能](<https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/>) · 2026-11-03 · 仅原文
 - [Microsoft Copilot Harness 进入 Foundry Agent Service](<https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/>) · 2026-10-28 · 仅原文
 
@@ -605,6 +615,7 @@
 
 #### Simon Willison
 
+- [用 Datasette Apps 为 SQLite 数据搭建自定义面板](<https://simonwillison.net/2026/Dec/6/datasette-apps/>) · 2026-12-06 · 仅原文
 - [用 Datasette Agent 探索 SQLite 数据并给图表添加说明](<https://simonwillison.net/2026/Dec/5/datasette-agent/>) · 2026-12-05 · 仅原文
 
 #### Thinking Machines Lab
@@ -620,6 +631,7 @@
 #### Anthropic
 
 - [通过 AWS AI Factories 在自己的数据中心运行 Claude](<https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories>) · 2026-12-02 · 仅原文
+- [Anthropic 介绍在 AWS 上部署 Claude 的新选项](<https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws>) · 2026-12-02 · 仅原文
 - [量化智能体编程评测中的基础设施噪声](<https://www.anthropic.com/engineering/infrastructure-noise>) · 2026-02-05 · 已有中文全文（本库未公开）
 - [用 AI 保卫关键基础设施的实验](<https://www.anthropic.com/research/critical-infrastructure-defense>) · 2026-01-08 · 已有中文全文（本库未公开）
 - [Anthropic 向美国 AI 基础设施投资 500 亿美元](<https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure>) · 2025-11-12 · 已有中文全文（本库未公开）
@@ -665,8 +677,11 @@
 - [用 MaxText 的 Streaming DiLoCo 跨地区训练大模型](<https://developers.googleblog.com/en/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/>) · 2026-11-19 · 仅原文
 - [加速大型 Git 仓库上的开发](<https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/>) · 2026-11-17 · 仅原文
 - [如何为长会话 Agent 规划 GKE 节点池](<https://developers.googleblog.com/en/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/>) · 2026-11-16 · 仅原文
+- [Google 的 TPU 模型设计与性能调优指南](<https://developers.googleblog.com/en/tpu-model-design-considerations-and-optimization-guide/>) · 2026-11-16 · 仅原文
 - [在 TPU 上对齐强化学习训练与推理的计算结果](<https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/>) · 2026-11-16 · 仅原文
 - [用 MaxText 的上下文并行在 TPU 上训练长上下文模型](<https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/>) · 2026-11-09 · 仅原文
+- [Google Pathways 用单一控制器协调大模型训练](<https://developers.googleblog.com/en/what-is-pathways-single-controller-training-for-large-models/>) · 2026-11-09 · 仅原文
+- [Google Play 服务的 LiteRT 支持 GPU 推理](<https://developers.googleblog.com/en/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/>) · 2026-10-28 · 仅原文
 
 #### Hugging Face
 
@@ -698,6 +713,7 @@
 - [NVIDIA 为智能体工作负载提供数据处理参考架构](<https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/>) · 2026-12-01 · 仅原文
 - [通过寄存器复用优化 RTX Blackwell 上的 NVFP4 注意力](<https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/>) · 2026-11-25 · 仅原文
 - [用 Diffusers 在本地设备运行 Cosmos 3 Nano](<https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/>) · 2026-11-24 · 仅原文
+- [用 Sirius Core 为 DuckDB 分析查询接入 GPU 加速](<https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/>) · 2026-11-23 · 仅原文
 - [用 NVIDIA Dynamo 缓解强化学习的采样瓶颈](<https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/>) · 2026-11-19 · 仅原文
 - [协同设计稀疏注意力以提升长上下文推理效率](<https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/>) · 2026-11-17 · 仅原文
 - [Agent Substrate：推进 Kubernetes 上的大规模 Agent 运行](content/NVIDIA/%E5%AE%98%E6%96%B9/2026-11-10_Agent%20Substrate%EF%BC%9A%E6%8E%A8%E8%BF%9B%20Kubernetes%20%E4%B8%8A%E7%9A%84%E5%A4%A7%E8%A7%84%E6%A8%A1%20Agent%20%E8%BF%90%E8%A1%8C.%E4%B8%AD%E6%96%87.md) · 2026-11-10 · 中文译文 · [原文](<https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/>)
@@ -837,12 +853,15 @@
 - [用可验证任务评估大语言模型的社交推理](<https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/>) · 2026-11-25 · 仅原文
 - [这真是用户要求的吗？用语义治理策略保护 Agent](<https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/>) · 2026-11-23 · 仅原文
 - [Agent 异常检测扩展至其他云环境](<https://developers.googleblog.com/en/agent-anomaly-detection-safeguarding-agents-across-other-clouds/>) · 2026-11-20 · 仅原文
+- [Google 在智能体执行动作前检查语义治理策略](<https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/>) · 2026-11-20 · 仅原文
 - [用外部基准评测 Agent 异常检测](content/Google/%E5%AE%98%E6%96%B9/2026-11-12_%E7%94%A8%E5%A4%96%E9%83%A8%E5%9F%BA%E5%87%86%E8%AF%84%E6%B5%8B%20Agent%20%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B.%E4%B8%AD%E6%96%87.md) · 2026-11-12 · 中文译文 · [原文](<https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/>)
+- [用 Agents CLI 跟踪智能体评测的变化](<https://developers.googleblog.com/en/hill-climbing-agent-quality-with-agents-cli-evaluation/>) · 2026-10-28 · 仅原文
 - [用 Deep Review 核查技术文档](<https://research.google/blog/analyzing-technical-documents-with-deep-review/>) · 2026-10-14 · 仅原文
 
 #### Hugging Face
 
 - [Voice Code Bench 纳入开放语音识别榜单](<https://huggingface.co/blog/voice-code-bench>) · 2026-12-02 · 仅原文
+- [在 Hugging Face Hub 上运行长任务智能体评测](<https://huggingface.co/blog/agent-evals-on-the-hub>) · 2026-11-28 · 仅原文
 - [怎样构建并维护 Agent 评测](<https://huggingface.co/blog/agentic-evals>) · 2026-11-23 · 仅原文
 
 #### LangChain
@@ -995,6 +1014,7 @@
 
 #### Cursor
 
+- [多人协作智能体：无论你在哪里工作](<https://cursor.com/cn/changelog/multiplayer-slack>) · 2026-12-07 · 官方中文版 · [原文](<https://cursor.com/changelog/multiplayer-slack>)
 - [Cursor Projects 支持多人协作](content/Cursor/%E5%AE%98%E6%96%B9/2026-11-10_Cursor%20Projects%20%E6%94%AF%E6%8C%81%E5%A4%9A%E4%BA%BA%E5%8D%8F%E4%BD%9C.%E4%B8%AD%E6%96%87.md) · 2026-11-10 · 中文译文 · [原文](<https://cursor.com/blog/projects-multiplayer>)
 - [与智能体语音聊天](<https://cursor.com/cn/changelog/voice-chat>) · 2026-11-06 · 官方中文版 · [原文](<https://cursor.com/changelog/voice-chat>)
 - [在 Cursor 中构建可上线运行的应用](<https://cursor.com/cn/changelog/build-live-apps>) · 2026-11-05 · 官方中文版 · [原文](<https://cursor.com/changelog/build-live-apps>)
@@ -1095,6 +1115,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.29.5 更新 JavaScript 会话与托管命令隔离](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5>) · 2026-12-06 · 仅原文
 - [Qwen Code v0.29.4 增强托管智能体连接与定时任务](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4>) · 2026-12-04 · 仅原文
 - [Qwen Code 周报：Qwen 订阅账号可生图、听写，PR 可持续跟进，任务工作树共用项目记忆](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/>) · 2026-12-03 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-03/>)
 - [Qwen Code v0.29.3 改善 Web Shell 本地化与审批体验](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3>) · 2026-12-03 · 仅原文

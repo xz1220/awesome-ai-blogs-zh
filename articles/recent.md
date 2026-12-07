@@ -1,12 +1,36 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-06 -->
+<!-- recent-as-of: 2026-12-07 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-11-30 至 2026-12-06（北京时间）** · **新增 130 篇**
+**2026-12-01 至 2026-12-07（北京时间）** · **新增 148 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-07
+
+- [多人协作智能体：无论你在哪里工作](<https://cursor.com/cn/changelog/multiplayer-slack>) · Cursor · 产品与应用 · 首发 2026-12-07 · 官方中文版 · [原文](<https://cursor.com/changelog/multiplayer-slack>)
+- [Qwen Code v0.29.5 更新 JavaScript 会话与托管命令隔离](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5>) · Qwen · 产品与应用 · 首发 2026-12-06 · 仅原文
+- [工单如何帮助人与智能体协作](<https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents>) · LangChain · 工程实践 · 首发 2026-12-06 · 仅原文
+- [用 Datasette Apps 为 SQLite 数据搭建自定义面板](<https://simonwillison.net/2026/Dec/6/datasette-apps/>) · Simon Willison · 工程实践 · 首发 2026-12-06 · 仅原文
+- [Anthropic 介绍在 AWS 上部署 Claude 的新选项](<https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws>) · Anthropic · 基础设施 · 首发 2026-12-02 · 仅原文
+- [Microsoft Agent Framework 如何让智能体从中断处恢复](<https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/>) · Microsoft · 工程实践 · 首发 2026-12-01 · 仅原文
+- [EmbeddingNandi 发布面向英语、南亚和东南亚语言的嵌入模型](<https://huggingface.co/blog/FrontiersMind/introducing-embeddingnandi>) · FrontiersMind · 模型与研究 · 首发 2026-11-30 · 仅原文
+- [Apple 比较小模型从头训练与结构化剪枝的成本](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) · Apple · 模型与研究 · 首发 2026-11-30 · 仅原文
+- [在 Hugging Face Hub 上运行长任务智能体评测](<https://huggingface.co/blog/agent-evals-on-the-hub>) · Hugging Face · 评测与安全 · 首发 2026-11-28 · 仅原文
+- [用 Sirius Core 为 DuckDB 分析查询接入 GPU 加速](<https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/>) · NVIDIA · 基础设施 · 首发 2026-11-23 · 仅原文
+- [Google 在智能体执行动作前检查语义治理策略](<https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/>) · Google · 评测与安全 · 首发 2026-11-20 · 仅原文
+- [GitHub Copilot 智能体与代码审查接入 Azure DevOps](<https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/>) · Microsoft · 工程实践 · 首发 2026-11-17 · 仅原文
+- [Gemini 4 Hydrogen 面向通用机器人控制](<https://developers.googleblog.com/en/gemini-hydrogen-for-robotics/>) · Google · 模型与研究 · 首发 2026-11-17 · 仅原文
+- [Google 的 TPU 模型设计与性能调优指南](<https://developers.googleblog.com/en/tpu-model-design-considerations-and-optimization-guide/>) · Google · 基础设施 · 首发 2026-11-16 · 仅原文
+- [Google AI Edge Gallery 支持本地语音识别和合成](<https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/>) · Google · 工程实践 · 首发 2026-11-10 · 仅原文
+- [Google Pathways 用单一控制器协调大模型训练](<https://developers.googleblog.com/en/what-is-pathways-single-controller-training-for-large-models/>) · Google · 基础设施 · 首发 2026-11-09 · 仅原文
+- [Microsoft Foundry 扩展正式支持 Azure Developer CLI](<https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/>) · Microsoft · 工程实践 · 首发 2026-11-05 · 仅原文
+- [Microsoft Agent Framework 发布 .NET 与 Python 开发技能](<https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/>) · Microsoft · 工程实践 · 首发 2026-11-04 · 仅原文
+- [用 A2UI 和 CopilotKit 构建智能体生成的交互界面](<https://developers.googleblog.com/en/build-generative-ui-apps-with-a2ui-copilotkit-agents/>) · Google · 工程实践 · 首发 2026-10-29 · 仅原文
+- [用 Agents CLI 跟踪智能体评测的变化](<https://developers.googleblog.com/en/hill-climbing-agent-quality-with-agents-cli-evaluation/>) · Google · 评测与安全 · 首发 2026-10-28 · 仅原文
+- [Google Play 服务的 LiteRT 支持 GPU 推理](<https://developers.googleblog.com/en/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/>) · Google · 基础设施 · 首发 2026-10-28 · 仅原文
 
 ## 2026-12-06
 
@@ -152,9 +176,3 @@
 - [Netomi 为企业开启智能体网络新可能](<https://openai.com/zh-Hans-CN/business/customer-stories/netomi-2026/>) · OpenAI · 产品与应用 · 首发 2026-11-30 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/netomi-2026/>)
 - [Qwen Code 周报：给另一个会话派活，定时任务结果可推送到指定地址，生成的文件集中看](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-26/>) · Qwen · 产品与应用 · 首发 2026-11-26 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-11-26/>)
 - [多模态模型解空间谜题时会形成怎样的视觉表征](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) · Apple · 模型与研究 · 首发 2026-11 · 仅原文
-
-## 2026-11-30
-
-- [Simon Willison 谈编码智能体普及后的工程职责](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>) · Simon Willison · 独立观点 · 首发 2026-11-29 · 仅原文
-- [Qwen Code v0.29.1 更新 PR 验证与托管会话调度](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1>) · Qwen · 产品与应用 · 首发 2026-11-29 · 仅原文
-- [安全公告：Cursor VS Code 扩展市场中发现恶意版本的 Anthropic.claude-code（2.1.312 和 2.1.313）](<https://cursor.com/cn/blog/claude-code-extension-security-notice>) · Cursor · 评测与安全 · 首发 2026-10-29 · 官方中文版 · [原文](<https://cursor.com/blog/claude-code-extension-security-notice>)

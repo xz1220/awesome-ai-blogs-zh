@@ -947,6 +947,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "13eaa21799a21ea5",
+    "company": "Microsoft",
+    "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+    "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+    "date": "2026-12-01",
+    "topic": "engineering",
+    "title_zh": "Microsoft Agent Framework 如何让智能体从中断处恢复",
+    "original_language": "en",
+    "description": "从消息队列、对话记录和幂等处理的设计入手，解释程序重启后怎样恢复执行。",
+    "author": "Tamir Dresher",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "14383ac75ba71973",
     "company": "Cursor",
     "title": "Improved token efficiency for longer agent runs",
@@ -2236,6 +2249,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3159b97282b2cc36",
+    "company": "独立作者",
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "date": "2026-12-06",
+    "topic": "engineering",
+    "title_zh": "用 Datasette Apps 为 SQLite 数据搭建自定义面板",
+    "original_language": "en",
+    "description": "用观鸟记录演示如何在 Datasette 的沙箱中运行 HTML 和 JavaScript 界面，以受控权限访问数据。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "325ee78cf209aa47",
     "company": "Microsoft",
     "title": "Bring Agentic Coding On-Device with Foundry Local",
@@ -3347,6 +3373,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "486c3b4a4df1226c",
+    "company": "Anthropic",
+    "title": "New ways to build with Claude on AWS",
+    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "date": "2026-12-02",
+    "topic": "infrastructure",
+    "title_zh": "Anthropic 介绍在 AWS 上部署 Claude 的新选项",
+    "original_language": "en",
+    "description": "比较通过 Amazon Bedrock 使用 Claude Managed Agents 与通过 AWS AI Factories 部署 Claude 的资源和数据边界。",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "48d3aa1168f3b7b2",
     "company": "Anthropic",
     "title": "Anthropic and Iceland announce one of the world’s first national AI education pilots",
@@ -4074,6 +4112,23 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "5a48d29d0613f34c",
+    "company": "Google",
+    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
+    "url": "https://developers.googleblog.com/en/gemini-hydrogen-for-robotics/",
+    "date": "2026-11-17",
+    "topic": "research",
+    "title_zh": "Gemini 4 Hydrogen 面向通用机器人控制",
+    "original_language": "en",
+    "description": "通过共享视觉信息、低延迟控制和模拟工作台的示例，了解模型如何接入机器人应用。",
+    "author": [
+      "Alex Gruenstein",
+      "Gabe Cohen",
+      "Gemini Robotics Team"
+    ],
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "5a51bac8c3b3abfe",
     "company": "Anthropic",
     "title": "Frontier model security",
@@ -4286,6 +4341,22 @@
     "added_on": "2026-11-22"
   },
   {
+    "article_id": "5d64ab8f9cc9cb42",
+    "company": "Google",
+    "title": "TPU Model Design Considerations and Optimization Guide",
+    "url": "https://developers.googleblog.com/en/tpu-model-design-considerations-and-optimization-guide/",
+    "date": "2026-11-16",
+    "topic": "infrastructure",
+    "title_zh": "Google 的 TPU 模型设计与性能调优指南",
+    "original_language": "en",
+    "description": "介绍怎样结合 TPU 的计算和内存特点安排模型算子、并行和数据形状。",
+    "author": [
+      "Gagik Amirkhanyan",
+      "Vaibhav Singh"
+    ],
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "5d9ec4463df8a668",
     "company": "OpenAI",
     "title": "Inside OpenAI’s in-house data agent",
@@ -4431,6 +4502,22 @@
     "topic": "archive",
     "title_zh": "Anthropic 透明度中心：自愿承诺",
     "chinese_archived": true
+  },
+  {
+    "article_id": "5f604398e977b3d0",
+    "company": "Google",
+    "title": "Smaller apps and faster GPU inference with LiteRT in Google Play services",
+    "url": "https://developers.googleblog.com/en/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/",
+    "date": "2026-10-28",
+    "topic": "infrastructure",
+    "title_zh": "Google Play 服务的 LiteRT 支持 GPU 推理",
+    "original_language": "en",
+    "description": "介绍 Android 应用如何通过 LiteRT API 使用 GPU、部署自定义模型并减少随包分发的组件。",
+    "author": [
+      "Google AI Edge Team",
+      "Android ML Team"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "5f83f5347c32a35f",
@@ -5391,6 +5478,22 @@
     "original_language": "en",
     "description": "从内核设计看如何在 Agent 推理中降低解码延迟并提升交互性。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "70f9b6ec861e646a",
+    "company": "Google",
+    "title": "Build Generative UI Apps with A2UI & CopilotKit Agents",
+    "url": "https://developers.googleblog.com/en/build-generative-ui-apps-with-a2ui-copilotkit-agents/",
+    "date": "2026-10-29",
+    "topic": "engineering",
+    "title_zh": "用 A2UI 和 CopilotKit 构建智能体生成的交互界面",
+    "original_language": "en",
+    "description": "展示智能体如何用结构化消息生成界面，并接收用户对组件的操作。",
+    "author": [
+      "Google A2UI Team",
+      "Atai Barkai"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "7160cfc6b1914a7e",
@@ -7230,6 +7333,22 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "94a3b12a79afece7",
+    "company": "Google",
+    "title": "On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery",
+    "url": "https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
+    "date": "2026-11-10",
+    "topic": "engineering",
+    "title_zh": "Google AI Edge Gallery 支持本地语音识别和合成",
+    "original_language": "en",
+    "description": "通过语言学习工具演示端侧语音识别、音频输出和多模态交互如何串接。",
+    "author": [
+      "Google AI Edge Team",
+      "Android ML Team"
+    ],
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "94c029683a721aef",
     "company": "Anthropic",
     "title": "Claude Code is All You Need",
@@ -7841,6 +7960,19 @@
     "description": "介绍独立评估者参与模型安全工作的范围、访问权限和发表协议。"
   },
   {
+    "article_id": "9d99ce7c2296976c",
+    "company": "LangChain",
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "date": "2026-12-06",
+    "topic": "engineering",
+    "title_zh": "工单如何帮助人与智能体协作",
+    "original_language": "en",
+    "description": "通过从人工处理到智能体交接的场景，说明工单如何记录任务规格、进度和评测结果。",
+    "author": "Harrison Chase",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "9d9e4fbe80b29906",
     "company": "Anthropic",
     "title": "Anthropic is donating another $20 million to Public First Action",
@@ -8282,6 +8414,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a66be2106b3d3caf",
+    "company": "Google",
+    "title": "Hill-Climbing Agent Quality with Agents CLI Evaluation",
+    "url": "https://developers.googleblog.com/en/hill-climbing-agent-quality-with-agents-cli-evaluation/",
+    "date": "2026-10-28",
+    "topic": "evaluation",
+    "title_zh": "用 Agents CLI 跟踪智能体评测的变化",
+    "original_language": "en",
+    "description": "走完首次评测、修改后复测、结果对比和自动回归报警的流程。",
+    "author": [
+      "Pier Paolo Ippolito",
+      "Elia Secchi"
+    ],
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "a6896cf7e632d630",
     "company": "独立作者",
     "title": "Silicon Valley Embraces the Franchise Player",
@@ -8565,6 +8713,27 @@
     "topic": "research",
     "title_zh": "降低浏览器使用中的提示注入风险",
     "chinese_archived": true
+  },
+  {
+    "article_id": "abf42666bd066bec",
+    "company": "Apple",
+    "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+    "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "Apple 比较小模型从头训练与结构化剪枝的成本",
+    "original_language": "en",
+    "description": "将大模型的预训练和剪枝成本一并纳入比较，研究在什么预算下能得到同样规模的小模型。",
+    "author": [
+      "Yixiao Li",
+      "Xianzhi Du",
+      "Ajay Kumar Jaiswal",
+      "Tao Lei",
+      "Tuo Zhao",
+      "Chong Wang",
+      "Jianyu Wang"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "ac4c28c6ab04bee8",
@@ -9282,6 +9451,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "b8f222f6a07741e2",
+    "company": "Google",
+    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+    "url": "https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+    "date": "2026-11-20",
+    "topic": "evaluation",
+    "title_zh": "Google 在智能体执行动作前检查语义治理策略",
+    "original_language": "en",
+    "description": "介绍用意图检查和组织策略判断拟执行的动作，并通过企业数据外发案例说明适用范围。",
+    "author": "Deepti Sehrawat",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "b948d6282416b586",
     "company": "Anthropic",
     "title": "A Mathematical Framework for Transformer Circuits",
@@ -9463,6 +9645,19 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "bd70f056b2cbac60",
+    "company": "Microsoft",
+    "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
+    "url": "https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/",
+    "date": "2026-11-05",
+    "topic": "engineering",
+    "title_zh": "Microsoft Foundry 扩展正式支持 Azure Developer CLI",
+    "original_language": "en",
+    "description": "用一个托管智能体项目串起初始化、本地测试和 Azure 资源部署。",
+    "author": "John Miller",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "bdc7b775ab8d2106",
     "company": "Anthropic",
     "title": "Donating Agent Skills to the Agentic AI Foundation",
@@ -9588,6 +9783,23 @@
       "https://www.anthropic.com/news/anthropic-education-report-how-university-students-use-claude"
     ],
     "chinese_archived": true
+  },
+  {
+    "article_id": "c04dcf5137601f99",
+    "company": "NVIDIA",
+    "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+    "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
+    "date": "2026-11-23",
+    "topic": "infrastructure",
+    "title_zh": "用 Sirius Core 为 DuckDB 分析查询接入 GPU 加速",
+    "original_language": "en",
+    "description": "说明扩展支持哪些查询，并通过示例比较运行时间与计算成本。",
+    "author": [
+      "Allison Ding",
+      "Rodrigo Aramburu",
+      "Xiangyao Yu"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "c06fca3b9549fb95",
@@ -10710,6 +10922,24 @@
     "chinese_archived": true
   },
   {
+    "article_id": "d6eb6f1d39af5127",
+    "company": "FrontiersMind",
+    "title": "Introducing EmbeddingNandi",
+    "url": "https://huggingface.co/blog/FrontiersMind/introducing-embeddingnandi",
+    "date": "2026-11-30",
+    "topic": "research",
+    "title_zh": "EmbeddingNandi 发布面向英语、南亚和东南亚语言的嵌入模型",
+    "original_language": "en",
+    "description": "介绍长上下文、多语种检索和可截短向量的设计，并比较不同向量维度下的效果。",
+    "author": [
+      "Vishesh Tripathi",
+      "Abhay kumar",
+      "Rohit",
+      "Ramsha"
+    ],
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "d6f6970b30183c40",
     "company": "Anthropic",
     "title": "Anthropic forms $200 million partnership with the Gates Foundation",
@@ -11590,6 +11820,19 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "e905cdda43e51be5",
+    "company": "Cursor",
+    "title": "Multiplayer Agents Everywhere you Work",
+    "url": "https://cursor.com/changelog/multiplayer-slack",
+    "date": "2026-12-07",
+    "topic": "products",
+    "title_zh": "多人协作智能体：无论你在哪里工作",
+    "original_language": "en",
+    "description": "介绍团队成员如何在 Slack、GitHub、Jira 等工具内共同引导同一个云端智能体，以及服务账号如何归属。",
+    "chinese_url": "https://cursor.com/cn/changelog/multiplayer-slack",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "e91e6f80eaaceb58",
     "company": "Anthropic",
     "title": "Claude 3.5 Sonnet",
@@ -11627,6 +11870,22 @@
     "topic": "products",
     "title_zh": "隆重推出 Claude Haiku 4.5",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ea2c82fd05e2cab5",
+    "company": "Microsoft",
+    "title": "Give your coding agent a head start with Microsoft Agent Framework skills for .NET and Python",
+    "url": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+    "date": "2026-11-04",
+    "topic": "engineering",
+    "title_zh": "Microsoft Agent Framework 发布 .NET 与 Python 开发技能",
+    "original_language": "en",
+    "description": "介绍两种语言的开发技能如何帮助编程智能体选择框架 API，并配合 Microsoft Learn 核对文档。",
+    "author": [
+      "Eduard van Valkenburg",
+      "Wes Steyn"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "ea41a986fe715307",
@@ -11790,6 +12049,31 @@
     "added_on": "2026-12-03"
   },
   {
+    "article_id": "ecc7e6dac4e20186",
+    "company": "Microsoft",
+    "title": "Azure DevOps and GitHub: Start Your Agentic Journey Where You Are",
+    "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+    "date": "2026-11-17",
+    "topic": "engineering",
+    "title_zh": "GitHub Copilot 智能体与代码审查接入 Azure DevOps",
+    "original_language": "en",
+    "description": "介绍使用 Azure Repos 的团队如何把工作项交给 Copilot，以及如何在现有拉取请求中使用代码审查。",
+    "author": "Rajesh Ramamurthy",
+    "added_on": "2026-12-07"
+  },
+  {
+    "article_id": "ed4e1acde03358ad",
+    "company": "Qwen",
+    "title": "Release v0.29.5",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+    "date": "2026-12-06",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.5 更新 JavaScript 会话与托管命令隔离",
+    "original_language": "en",
+    "description": "查看会话内共享的 JavaScript 运行时、托管智能体的受限 Shell，以及跨会话搜索优化。",
+    "added_on": "2026-12-07"
+  },
+  {
     "article_id": "ed500889a8ff2381",
     "company": "Anthropic",
     "title": "Challenges in red teaming AI systems",
@@ -11798,6 +12082,19 @@
     "topic": "evaluation",
     "title_zh": "AI 系统红队测试面临的挑战",
     "chinese_archived": true
+  },
+  {
+    "article_id": "edaed740a3692733",
+    "company": "Hugging Face",
+    "title": "Evaluating agents on the Hub: a benchmark run with no machine of your own",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "date": "2026-11-28",
+    "topic": "evaluation",
+    "title_zh": "在 Hugging Face Hub 上运行长任务智能体评测",
+    "original_language": "en",
+    "description": "介绍如何组织任务容器、模型与评分服务，并记录一次完整评测的成本和排错过程。",
+    "author": "Niels Rogge",
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "edb954ad2acfec57",
@@ -11843,6 +12140,30 @@
     "topic": "research",
     "title_zh": "AI 智能体在区块链智能合约中发现 460 万美元漏洞利用收益",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ee627593bddd7deb",
+    "company": "Google",
+    "title": "What is Pathways? Single-controller training for large models",
+    "url": "https://developers.googleblog.com/en/what-is-pathways-single-controller-training-for-large-models/",
+    "date": "2026-11-09",
+    "topic": "infrastructure",
+    "title_zh": "Google Pathways 用单一控制器协调大模型训练",
+    "original_language": "en",
+    "description": "说明规模扩大后设备同步和资源调度为何变难，以及 Pathways 如何组织跨设备计算。",
+    "author": [
+      "Sujeeth Jinesh",
+      "Shaurya Gupta",
+      "Luke Baumann",
+      "Monica Song",
+      "Ivan Nardini",
+      "Akanksha Gupta",
+      "Anthony Owusu",
+      "Jing Yang",
+      "Sadi Kneipp",
+      "Yu Li"
+    ],
+    "added_on": "2026-12-07"
   },
   {
     "article_id": "ef1b3a4772eab837",

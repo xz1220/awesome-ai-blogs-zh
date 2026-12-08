@@ -321,6 +321,24 @@
     "chinese_archived": true
   },
   {
+    "article_id": "08b4ef745fc96504",
+    "company": "AWS",
+    "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+    "date": "2026-12-07",
+    "topic": "evaluation",
+    "title_zh": "用提示词实验降低图像摘要的推理成本",
+    "original_language": "en",
+    "description": "说明如何构建图像摘要评测、控制输出长度，并比较质量与使用成本。",
+    "author": [
+      "Anirban Dutta",
+      "Rahul Sharma",
+      "Vicky Katara",
+      "Vivek Kumkar"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "08fba4038b5b168c",
     "company": "NVIDIA",
     "title": "AutoFA: Towards Targeted AI Improvement",
@@ -979,6 +997,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "1455ed06d168b2b5",
+    "company": "Microsoft",
+    "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+    "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+    "date": "2026-12-07",
+    "topic": "products",
+    "title_zh": "新版 Azure Speech LLM 支持 103 种语言",
+    "original_language": "en",
+    "description": "梳理新版语音转写的语言范围、地区变体和同一段音频里的多语处理能力。",
+    "author": "Rena Liu",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "147cb7ce976477a9",
     "company": "Qwen",
     "title": "Qwen Code Weekly: Remote Connections Get Their Own Switch, GitHub Events Push Sessions Forward, and Session Status Is Clear at a Glance",
@@ -1356,6 +1387,19 @@
     "description": "编码 Agent 的任务拆分、计划审查、复核与接管。",
     "author": "Adam Storm、Rafi Shamim",
     "chinese_archived": true
+  },
+  {
+    "article_id": "1cb235fae63983df",
+    "company": "Cohere",
+    "title": "Build a financial research assistant with Cohere on AWS",
+    "url": "https://cohere.com/blog/financial-research-assistant-cohere-aws",
+    "date": "2026-10-29",
+    "topic": "engineering",
+    "title_zh": "用 Cohere 和 AWS 搭建带出处的财报检索助手",
+    "original_language": "en",
+    "description": "用财报文档说明怎样结合解析、嵌入和重排，把检索结果指回原始表格和段落。",
+    "author": "Payal Singh",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "1cd5d2f8ba12a464",
@@ -1823,6 +1867,23 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "288cba53196ccb94",
+    "company": "Apple",
+    "title": "Rubrics as Privileged Information for Open-Ended Generation",
+    "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "Apple 用评分准则帮助模型自蒸馏开放式答案",
+    "original_language": "en",
+    "description": "探索在没有单一正确答案的任务里，怎样把评分准则作为教师模型的额外信息来训练学生模型。",
+    "author": [
+      "Deepika Bablani",
+      "Ajay Gupta",
+      "Wanming Chen"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "291d3e62ed3e6e13",
     "company": "OpenAI",
     "title": "Predict Stock Prices Using RNN: Part 2",
@@ -2049,6 +2110,22 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "2ee4bc58a0fe0b94",
+    "company": "AWS",
+    "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "用 AgentCore 在多个智能体之间共享语义记忆",
+    "original_language": "en",
+    "description": "介绍如何设计共享记忆的存取范围，以便不同业务智能体在交接时延续上下文。",
+    "author": [
+      "Amit Banerjee",
+      "Neha Sharma"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "2ef1fbc3458e029d",
     "company": "Anthropic",
     "title": "Discovering and exploiting vulnerabilities in critical, real-world software with Claude",
@@ -2249,6 +2326,23 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3142ec775a271192",
+    "company": "AWS",
+    "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Carbon Arc 用 AgentCore 加快数据管道开发",
+    "original_language": "en",
+    "description": "描述如何把第三方数据映射到统一的数据模型，并将判断和重复处理交给多个工作步骤。",
+    "author": [
+      "Connor Moore",
+      "David Roberts",
+      "Shashank Ramachandran"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "3159b97282b2cc36",
     "company": "独立作者",
     "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -2414,6 +2508,25 @@
     "topic": "research",
     "title_zh": "大型生成模型中的可预测性与意外",
     "chinese_archived": true
+  },
+  {
+    "article_id": "35eaeaa01ebca902",
+    "company": "AWS",
+    "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "AWS Quick 怎样调度智能体并保留运行状态",
+    "original_language": "en",
+    "description": "沿着触发器、工作进程、会话与协调逻辑理解长任务如何跨步骤运行。",
+    "author": [
+      "Edouard Belval",
+      "Alessandro Achille",
+      "Amir Dudai",
+      "Elad Ben Avraham",
+      "Roy Ganz"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "35ed151d37ae4d00",
@@ -3748,6 +3861,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "526bb9d44760e040",
+    "company": "Kimi",
+    "title": "Kimi Code CLI 2.9.1",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.1",
+    "date": "2026-12-07",
+    "topic": "products",
+    "title_zh": "Kimi Code CLI 2.9.1 修复工具调用与服务端兼容性问题",
+    "original_language": "en",
+    "description": "说明如何保留无效调用的失败结果，以及兼容第三方服务扩展字段和空参数定义的修复。",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "527fa4738dcd75e9",
     "company": "Anthropic",
     "title": "Claude plays robotics",
@@ -4457,6 +4582,19 @@
       "Alvaro Bartolome"
     ],
     "added_on": "2026-12-05"
+  },
+  {
+    "article_id": "5ed257b754ba8659",
+    "company": "Cohere",
+    "title": "The world's leading open models, fully under your control",
+    "url": "https://cohere.com/blog/open-source-model-vault",
+    "date": "2026-11-03",
+    "topic": "infrastructure",
+    "title_zh": "Cohere Model Vault 提供开放模型的托管推理",
+    "original_language": "en",
+    "description": "介绍模型选择、单租户部署及机密计算选项，以及它们对数据和运行环境的控制范围。",
+    "author": "Cohere Team",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "5f3963726dbe36e6",
@@ -5496,6 +5634,32 @@
     "added_on": "2026-12-07"
   },
   {
+    "article_id": "712ca555a082e4fd",
+    "company": "Google",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+    "date": "2026-12-07",
+    "topic": "evaluation",
+    "title_zh": "Google 用长期模拟评测健康智能体",
+    "original_language": "en",
+    "description": "介绍如何生成带日程与生活变化的模拟用户，发现单轮回答评分难以捕捉的长期行为问题。",
+    "author": [
+      "Akekawit Jitprasert",
+      "Yojan Patel",
+      "Shubh Mondal",
+      "Alex Hartoto",
+      "Allen Shih",
+      "Aadhiti Ghankota",
+      "Zach Newbery",
+      "Vikas Vikas",
+      "Joon Son",
+      "Misha Papkov",
+      "Kiryl Zhautouski",
+      "Blanca Tebar"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "7160cfc6b1914a7e",
     "company": "Anthropic",
     "title": "Measuring tactical intelligence targeting and conventional weapons capabilities of AI models",
@@ -5880,6 +6044,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "7672424dabc5aec5",
+    "company": "AWS",
+    "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "evaluation",
+    "title_zh": "在 AgentCore 工具网关实施内容安全规则",
+    "original_language": "en",
+    "description": "介绍用网关策略检查工具请求或返回结果，并说明内容拦截规则和校验方式。",
+    "author": [
+      "Michael Butler",
+      "Mohamed Sherif"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "76aa88e8f675765d",
     "company": "Anthropic",
     "title": "Question decomposition improves the faithfulness of model-generated reasoning",
@@ -6018,6 +6198,23 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "7a170e9012b89a4d",
+    "company": "AWS",
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "用四级缓存加速文档和图像搜索",
+    "original_language": "en",
+    "description": "介绍怎样缓存全文、摘要、页面图像编码和视觉模型结果，减少多轮搜索中的重复处理。",
+    "author": [
+      "Mahesh Kotha",
+      "Phanee Gottumukkala",
+      "Sreeji Gopal"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "7a21b9c5237a8a16",
     "company": "Anthropic",
     "title": "From shortcuts to sabotage: natural emergent misalignment from reward hacking",
@@ -6141,6 +6338,24 @@
     "topic": "research",
     "title_zh": "评估 AI 系统的挑战",
     "chinese_archived": true
+  },
+  {
+    "article_id": "7c5e086c3c21fe4f",
+    "company": "AWS",
+    "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "evaluation",
+    "title_zh": "为大规模文档抽取建立自动评测流程",
+    "original_language": "en",
+    "description": "说明怎样在下游系统消费抽取结果之前，用字段规则和样本核验检查完整性与准确性。",
+    "author": [
+      "Giri Reddy",
+      "Hadi Ghahremannezhad",
+      "Przemek Warias",
+      "Ajay Raghunathan"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "7c8506fea817bcb6",
@@ -6820,6 +7035,48 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8944fc9f4e1ae0f0",
+    "company": "AWS",
+    "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Telia 如何支持各业务团队运营自己的智能体",
+    "original_language": "en",
+    "description": "通过电信企业案例了解中央平台如何提供运行能力，以及团队怎样分别维护业务逻辑。",
+    "author": [
+      "Erkin Ekici",
+      "Tomas Brimor"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "8968235e411dff2d",
+    "company": "独立作者",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 用 Cohere Transcribe 2 做实时转写网页",
+    "original_language": "en",
+    "description": "通过一个可运行的小工具，展示怎样从浏览器提交音频并试用两个版本的语音识别模型。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "8972d74ed442a2d7",
+    "company": "独立作者",
+    "title": "最优截断阈值的Scaling Law",
+    "url": "https://kexue.fm/archives/12042",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "最优截断阈值的Scaling Law",
+    "original_language": "zh",
+    "author": "苏剑林",
+    "description": "从语料量、词表大小与截断阈值的关系出发，推导 BytePiece 训练中 min_count 的经验取值并用实验验证。",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "89c09d6960f28f3f",
     "company": "Anthropic",
     "title": "Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries",
@@ -6958,6 +7215,24 @@
     "aliases": [
       "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
     ]
+  },
+  {
+    "article_id": "8bd1bcb55bb606c9",
+    "company": "Cohere",
+    "title": "Video intelligence: Make every moment in your video library searchable",
+    "url": "https://cohere.com/blog/video-intelligence-preview",
+    "date": "2026-11-16",
+    "topic": "products",
+    "title_zh": "Cohere 预览可定位视频片段的视频检索功能",
+    "original_language": "en",
+    "description": "介绍把视频内容索引到时间片段，以及如何让检索结果回到对应的原片时刻。",
+    "author": [
+      "Cohere Team",
+      "Luke Ross",
+      "Dennis Zhao",
+      "Timothy Ang"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "8bdd4935b0b1e150",
@@ -8254,6 +8529,23 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "a394222af432e9a5",
+    "company": "Anthropic",
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "编码智能体能否加快社会科学研究",
+    "original_language": "en",
+    "description": "通过调查和随机对照试验，观察社会科学研究者怎样采用编码智能体，以及它们对研究流程与产出的影响。",
+    "author": [
+      "Thomas Lyttelton",
+      "Maxim Massenkoff",
+      "Nathan Wilmers"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "a3afc1e8c7c23916",
     "company": "Anthropic",
     "title": "How we built our multi-agent research system",
@@ -8771,6 +9063,24 @@
     "description": "X 线程，介绍并行会话、计划模式、项目规则与验证反馈。",
     "author": "Boris Cherny",
     "chinese_archived": true
+  },
+  {
+    "article_id": "acaf7f17f3ed1766",
+    "company": "vLLM",
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 休眠时怎样把 GPU 显存还给训练进程",
+    "original_language": "en",
+    "description": "拆解强化学习采样和训练共用 GPU 时的显存释放、进程检查点与恢复流程，并给出实测。",
+    "author": [
+      "Ao Shen",
+      "NVIDIA Team",
+      "Zhixin Huo",
+      "Pengrong Xie"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "ad2c6046e8eb81ef",
@@ -9714,6 +10024,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "bec0be7fde514d1e",
+    "company": "AWS",
+    "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "用 AWS Batch 批量运行现有的智能体 CLI",
+    "original_language": "en",
+    "description": "介绍如何将已验证的命令行工作流封装成批任务，并集中管理并发、结果和重试。",
+    "author": "Yugank Purohit",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "bf12ec006e6180d1",
     "company": "OpenAI",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
@@ -10178,6 +10501,22 @@
     "original_language": "en",
     "description": "系统论文，讨论 MLA、MoE、FP8、通信和软硬件协同设计。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "c6b5fec3df59075d",
+    "company": "AWS",
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "SageMaker Studio 接入 HyperPod EKS 的训练、部署和观测",
+    "original_language": "en",
+    "description": "从一个工作区管理训练任务、模型部署和集群指标，并了解现有 HyperPod 集群的接入条件。",
+    "author": [
+      "Harini Narayanan",
+      "Arantza Rodriguez"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "c72468ea526bf5de",
@@ -10708,6 +11047,26 @@
     "chinese_archived": true
   },
   {
+    "article_id": "d1e5b9f8c0977534",
+    "company": "AWS",
+    "title": "How Commonwealth Bank of Australia built agentic data lineage",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "澳大利亚联邦银行用智能体梳理数据血缘",
+    "original_language": "en",
+    "description": "介绍怎样从流水线代码和历史记录生成带证据的数据血缘，并组织成可查询的图。",
+    "author": [
+      "Nivedha Balakrishnan",
+      "Shubham Arora",
+      "Conor Huh",
+      "Luke Gerschwitz",
+      "Shariva Verma",
+      "Taylor Jensen"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "d271dd5b7b9d38d0",
     "company": "OpenAI",
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
@@ -10820,6 +11179,24 @@
     "original_language": "en",
     "description": "介绍如何让团队共用工具，同时保留身份、访问控制和审计能力。",
     "added_on": "2026-11-20"
+  },
+  {
+    "article_id": "d46886757902f8d6",
+    "company": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "Hugging Face 训练适配不同智能体运行框架的模型",
+    "original_language": "en",
+    "description": "以 Inkling 2 Mini 和六种运行框架为例，记录如何筛选训练任务并检验各适配器在实际工具链中的表现。",
+    "author": [
+      "ben burtenshaw",
+      "Younes B",
+      "Nathan Habib",
+      "Lysandre"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "d47347f1fb8e842f",
@@ -11156,6 +11533,26 @@
     "chinese_archived": true
   },
   {
+    "article_id": "db356eed1e42d467",
+    "company": "AWS",
+    "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "把仪表板、数据集与已有智能体接入 AWS Quick 会话",
+    "original_language": "en",
+    "description": "用统一工具入口连接组织已有的数据和分析能力，并解释何时委派给专门的智能体。",
+    "author": [
+      "Monica Jain",
+      "Akhand Singh",
+      "Alok Singh",
+      "Sarita Maharia",
+      "Sai Meka",
+      "Shekhar Kopuri"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "db82b1b3ec08f7a3",
     "company": "NVIDIA",
     "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
@@ -11249,6 +11646,19 @@
     "original_language": "en",
     "description": "以 Gemini 生成 SVG 海报为例，比较代码定义的插图和位图在文字、布局与图形细节修改上的取舍。",
     "added_on": "2026-11-29"
+  },
+  {
+    "article_id": "dd1bb0176d0e515e",
+    "company": "Cohere",
+    "title": "What is an agent harness and why does it matter?",
+    "url": "https://cohere.com/blog/what-is-an-agent-harness",
+    "date": "2026-11-30",
+    "topic": "engineering",
+    "title_zh": "Cohere 解释智能体运行框架负责什么",
+    "original_language": "en",
+    "description": "梳理运行框架如何处理工具权限、上下文和执行循环，以及企业集成时需要考虑的边界。",
+    "author": "Cohere Team",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "dd4f35e3c7e9d2fd",
@@ -11368,6 +11778,19 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "e0e03f2247270836",
+    "company": "Cohere",
+    "title": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "Cohere 发布开放权重语音识别模型 Transcribe 2",
+    "original_language": "en",
+    "description": "比较标准版和 Nano 版的识别表现、资源需求及适用的部署方式。",
+    "author": "Cohere Team",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "e0ec1a49bf82577f",
     "company": "Anthropic",
     "title": "Introducing Agent Skills",
@@ -11467,6 +11890,19 @@
     "original_language": "en",
     "description": "技术报告，讨论多轮 Agent 的缓存存储瓶颈和推理调度。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "e31c5b9f2978358b",
+    "company": "Cohere",
+    "title": "How Cohere’s AI helps Lemy support frontline workers",
+    "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Lemy 用 Cohere Embed 与 Rerank 为一线员工查找资料",
+    "original_language": "en",
+    "description": "了解这个企业案例如何把内部文档的向量检索与重排接到员工日常工作中。",
+    "author": "Cindy Yogmas",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "e35f1b9db0c287fd",
@@ -11620,6 +12056,23 @@
     "original_language": "en",
     "description": "介绍开放权重的循环架构模型及其推理表现。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "e5bf00449e64563a",
+    "company": "AWS",
+    "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
+    "url": "https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/",
+    "date": "2026-12-07",
+    "topic": "evaluation",
+    "title_zh": "用 Bedrock Automated Reasoning 核对从政策文档生成的规则",
+    "original_language": "en",
+    "description": "通过工资政策示例说明如何将自然语言转为可检查的规则，并用样例核验规则的行为。",
+    "author": [
+      "Kavya Kosaraju",
+      "Dimitra Giannakopoulou",
+      "Jason Harris"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "e63c44ee253751eb",
@@ -11852,6 +12305,23 @@
     "chinese_archived": true
   },
   {
+    "article_id": "e98e80362550fefc",
+    "company": "AWS",
+    "title": "Foundation first: an agentic approach to foundation model development",
+    "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "AWS 从应用系统出发规划基础模型开发",
+    "original_language": "en",
+    "description": "从现有模型、工具和评测组成最小系统，再用失败例子决定该优化工具还是训练模型。",
+    "author": [
+      "Andy Lapastora",
+      "Ellis Gooden",
+      "Sharlina Keshava"
+    ],
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "e99a5c1697baa07d",
     "company": "Anthropic",
     "title": "Constitutional AI: Harmlessness from AI feedback",
@@ -12012,6 +12482,19 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "ec2a059c7508ed0f",
+    "company": "Microsoft",
+    "title": "Hosted agents on your own AKS cluster, in public preview",
+    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "Microsoft Foundry 公测在自有 AKS 集群运行托管智能体",
+    "original_language": "en",
+    "description": "说明 Foundry 管理平面如何与自管 Kubernetes 计算环境配合，以及团队能控制哪些部署资源。",
+    "author": "Muzz Imam",
+    "added_on": "2026-12-08"
+  },
+  {
     "article_id": "ec56b5eff9affb1c",
     "company": "Hugging Face",
     "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
@@ -12047,6 +12530,19 @@
     "original_language": "en",
     "description": "介绍由 AWS 运营的本地部署方式，并说明其如何适配有数据驻留和监管要求的工作负载。",
     "added_on": "2026-12-03"
+  },
+  {
+    "article_id": "ec7145f2bd8ca0ad",
+    "company": "Microsoft",
+    "title": "Add semantic search to Jellyfin with the .NET AI stack",
+    "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "用 .NET AI 技术栈为 Jellyfin 添加语义搜索",
+    "original_language": "en",
+    "description": "用自建媒体库的例子串起 PDF 文本提取、视觉模型、带页码的分块与语义检索。",
+    "author": "Luis Quintanilla",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "ecc7e6dac4e20186",
@@ -12164,6 +12660,19 @@
       "Yu Li"
     ],
     "added_on": "2026-12-07"
+  },
+  {
+    "article_id": "ef0258c6c89b6058",
+    "company": "Anthropic",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Anthropic 工程师如何把想法做成可上线的智能体",
+    "original_language": "en",
+    "description": "介绍前线工程团队如何筛选场景、明确评测标准、在生产环境验证，并安排上线后的维护。",
+    "author": "Abby Sticha",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "ef1b3a4772eab837",
@@ -12314,6 +12823,22 @@
     "description": "Drew Breunig 通过演讲讨论生成结果为什么容易趋同，以及如何让人的判断和意外发现参与创作。",
     "author": "Drew Breunig",
     "added_on": "2026-11-25"
+  },
+  {
+    "article_id": "f0b7861735bd0c68",
+    "company": "AWS",
+    "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "用 AgentCore Gateway 统一管理智能体的多服务认证",
+    "original_language": "en",
+    "description": "比较用户委托、服务身份和密钥三种认证方式，以及如何按后端能力划分权限。",
+    "author": [
+      "Balu Nair",
+      "Nandhini Nagarajan"
+    ],
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "f0ce5b4c1fa8f945",
@@ -12845,6 +13370,19 @@
     "topic": "evaluation",
     "title_zh": "用新的漏洞赏金计划测试我们的安全防御",
     "chinese_archived": true
+  },
+  {
+    "article_id": "fc8b854315f19b2f",
+    "company": "AWS",
+    "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "在 SageMaker AI 上使用大模型提示词缓存",
+    "original_language": "en",
+    "description": "用实测区分缓存命中与未命中时的预填充、首 token 延迟和资源开销。",
+    "author": "Shailesh Shivakumar",
+    "added_on": "2026-12-08"
   },
   {
     "article_id": "fd35ae042f354cb3",

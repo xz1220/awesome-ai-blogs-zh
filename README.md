@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1055 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1089 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -26,6 +26,7 @@
 
 #### Anthropic
 
+- [编码智能体能否加快社会科学研究](<https://www.anthropic.com/research/social-science-rct>) · 2026-12-07 · 仅原文
 - [Anthropic 调查约 2000 名 Claude 用户的 AI 使用与身心感受](<https://www.anthropic.com/research/wellbeing-ai-use>) · 2026-12-02 · 仅原文
 - [与 AI 一起工作](<https://www.anthropic.com/research/working-with-ai>) · 2026-11-23 · 仅原文
 - [Claude 解出两个黑洞物理开放问题](<https://www.anthropic.com/research/claude-black-hole-physics>) · 2026-11-17 · 仅原文
@@ -202,6 +203,7 @@
 
 #### Apple
 
+- [Apple 用评分准则帮助模型自蒸馏开放式答案](<https://machinelearning.apple.com/research/rubrics-privileged-information>) · 2026-12-07 · 仅原文
 - [HyperTransport 为文生图模型提供可复用的条件控制](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) · 2026-12 · 仅原文
 - [FastFrames 面向交互式低延迟视频生成](<https://machinelearning.apple.com/research/fastframes-video-generation>) · 2026-12 · 仅原文
 - [用高信息量的点提示完成免训练指代分割](<https://machinelearning.apple.com/research/informative-point-selection>) · 2026-12 · 仅原文
@@ -213,6 +215,10 @@
 - [用状态加权融合改善长上下文检索](<https://machinelearning.apple.com/research/weighted-state-souping>) · 2026-11 · 仅原文
 - [状态空间模型的门控怎样影响记忆和上下文学习](<https://machinelearning.apple.com/research/gating-memorization-in-context>) · 2026-11 · 仅原文
 - [多模态模型解空间谜题时会形成怎样的视觉表征](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) · 2026-11 · 仅原文
+
+#### Cohere
+
+- [Cohere 发布开放权重语音识别模型 Transcribe 2](<https://cohere.com/blog/transcribe-2>) · 2026-12-07 · 仅原文
 
 #### Cursor
 
@@ -255,6 +261,7 @@
 
 #### Hugging Face
 
+- [Hugging Face 训练适配不同智能体运行框架的模型](<https://huggingface.co/blog/harness-adapters-for-all>) · 2026-12-07 · 仅原文
 - [Hugging Face 介绍 Qwen4-35B-A3B 与首日推理支持](<https://huggingface.co/blog/qwen4>) · 2026-12-04 · 仅原文
 - [Hugging Face 2026 年秋季开源生态报告](<https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>) · 2026-11-30 · 仅原文
 - [如何构建、训练与评估多智能体系统](<https://huggingface.co/blog/training-swarms>) · 2026-11-26 · 仅原文
@@ -386,6 +393,7 @@
 
 #### 苏剑林
 
+- [最优截断阈值的Scaling Law](<https://kexue.fm/archives/12042>) · 2026-12-07 · 中文原文
 - [从子串到词：无监督分词的边界校准](<https://kexue.fm/archives/12036>) · 2026-12-04 · 中文原文
 - [如何让GDN2更稳定一些？（二）](<https://kexue.fm/archives/12029>) · 2026-12-02 · 中文原文
 - [Muon背后的优化理论：1. 全量、随机与动量](<https://kexue.fm/archives/12014>) · 2026-11-23 · 中文原文
@@ -405,6 +413,7 @@
 
 #### Anthropic
 
+- [Anthropic 工程师如何把想法做成可上线的智能体](<https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents>) · 2026-12-07 · 仅原文
 - [用 Terraform 管理 Claude Platform 资源](<https://claude.com/changelog/manage-claude-platform-with-terraform>) · 2026-12-03 · 仅原文
 - [Anthropic 如何验证 Messages API 的 Rust 迁移](<https://www.anthropic.com/research/migrating-api-to-rust>) · 2026-11-25 · 仅原文
 - [Claude 的 MCP 支持分发技能和运行任务](<https://claude.com/resources/articles/skills-over-mcp-tasks-and-more>) · 2026-11-24 · 仅原文
@@ -454,6 +463,14 @@
 
 #### AWS
 
+- [用 AgentCore Gateway 统一管理智能体的多服务认证](<https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/>) · 2026-12-07 · 仅原文
+- [AWS 从应用系统出发规划基础模型开发](<https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/>) · 2026-12-07 · 仅原文
+- [把仪表板、数据集与已有智能体接入 AWS Quick 会话](<https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/>) · 2026-12-07 · 仅原文
+- [澳大利亚联邦银行用智能体梳理数据血缘](<https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/>) · 2026-12-07 · 仅原文
+- [Telia 如何支持各业务团队运营自己的智能体](<https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
+- [AWS Quick 怎样调度智能体并保留运行状态](<https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/>) · 2026-12-07 · 仅原文
+- [Carbon Arc 用 AgentCore 加快数据管道开发](<https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
+- [用 AgentCore 在多个智能体之间共享语义记忆](<https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
 - [在 AWS 中汇总组织的 Quick 和 Kiro 使用情况](<https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/>) · 2026-12-04 · 仅原文
 - [AWS 为编码智能体更新团队协作与应用部署工具](<https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/>) · 2026-11-30 · 仅原文
 - [Bedrock AgentCore 新增 Strands 默认配置、内置工具与生命周期钩子](<https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/>) · 2026-11-19 · 仅原文
@@ -472,6 +489,12 @@
 #### Cockroach Labs
 
 - [五个月来把 bug 当病人治、把编码 Agent 当医疗团队管](<https://www.cockroachlabs.com/blog/experiment-running-hospital-code/>) · 2026-10-09 · 已有中文全文（本库未公开）
+
+#### Cohere
+
+- [Lemy 用 Cohere Embed 与 Rerank 为一线员工查找资料](<https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers>) · 2026-12-07 · 仅原文
+- [Cohere 解释智能体运行框架负责什么](<https://cohere.com/blog/what-is-an-agent-harness>) · 2026-11-30 · 仅原文
+- [用 Cohere 和 AWS 搭建带出处的财报检索助手](<https://cohere.com/blog/financial-research-assistant-cohere-aws>) · 2026-10-29 · 仅原文
 
 #### Cursor
 
@@ -545,6 +568,7 @@
 
 #### Microsoft
 
+- [用 .NET AI 技术栈为 Jellyfin 添加语义搜索](<https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/>) · 2026-12-07 · 仅原文
 - [Teams 智能体支持在回答中嵌入 HTML 组件](<https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/>) · 2026-12-03 · 仅原文
 - [用编码智能体开发 SharePoint Embedded 应用](<https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/>) · 2026-12-01 · 仅原文
 - [用 Agent Framework 和 Foundry 构建 .NET 决策智能体](<https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/>) · 2026-12-01 · 仅原文
@@ -615,6 +639,7 @@
 
 #### Simon Willison
 
+- [Simon Willison 用 Cohere Transcribe 2 做实时转写网页](<https://simonwillison.net/2026/Dec/7/transcribe-2/>) · 2026-12-07 · 仅原文
 - [用 Datasette Apps 为 SQLite 数据搭建自定义面板](<https://simonwillison.net/2026/Dec/6/datasette-apps/>) · 2026-12-06 · 仅原文
 - [用 Datasette Agent 探索 SQLite 数据并给图表添加说明](<https://simonwillison.net/2026/Dec/5/datasette-agent/>) · 2026-12-05 · 仅原文
 
@@ -639,6 +664,10 @@
 
 #### AWS
 
+- [在 SageMaker AI 上使用大模型提示词缓存](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>) · 2026-12-07 · 仅原文
+- [SageMaker Studio 接入 HyperPod EKS 的训练、部署和观测](<https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/>) · 2026-12-07 · 仅原文
+- [用 AWS Batch 批量运行现有的智能体 CLI](<https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/>) · 2026-12-07 · 仅原文
+- [用四级缓存加速文档和图像搜索](<https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/>) · 2026-12-07 · 仅原文
 - [SageMaker HyperPod 增强训练可观测性](<https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/>) · 2026-11-20 · 仅原文
 - [SageMaker HyperPod Slurm 的托管集群扩展](<https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/>) · 2026-11-20 · 仅原文
 - [用分布式 KV 缓存降低自托管模型成本和延迟](<https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/>) · 2026-11-20 · 仅原文
@@ -657,6 +686,10 @@
 #### Cloudflare
 
 - [Cloudflare 如何把推理账单降低 68%](<https://blog.cloudflare.com/obsessive-inference-optimization/>) · 2026-10-19 · 仅原文
+
+#### Cohere
+
+- [Cohere Model Vault 提供开放模型的托管推理](<https://cohere.com/blog/open-source-model-vault>) · 2026-11-03 · 仅原文
 
 #### DeepSeek
 
@@ -695,6 +728,7 @@
 
 #### Microsoft
 
+- [Microsoft Foundry 公测在自有 AKS 集群运行托管智能体](<https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/>) · 2026-12-07 · 仅原文
 - [用 Foundry Managed Compute 部署开放模型](<https://devblogs.microsoft.com/foundry/managed-compute-ga/>) · 2026-11-20 · 仅原文
 
 #### MiniMax
@@ -725,6 +759,7 @@
 
 #### vLLM
 
+- [vLLM 休眠时怎样把 GPU 显存还给训练进程](<https://vllm.ai/blog/2026-12-07-sleep-whole-gpu>) · 2026-12-07 · 仅原文
 - [vLLM 在发布当天支持 Qwen4-35B-A3B](<https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b>) · 2026-12-04 · 仅原文
 - [vLLM Semantic Router 0.5 Ariadne 更新模型路由](<https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release>) · 2026-12-02 · 仅原文
 - [Inferact 与 Red Hat 为 Kimi K3.1 Pro 和 Muse Spark Open 提供推测解码](<https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding>) · 2026-12-01 · 仅原文
@@ -818,6 +853,10 @@
 
 #### AWS
 
+- [用 Bedrock Automated Reasoning 核对从政策文档生成的规则](<https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/>) · 2026-12-07 · 仅原文
+- [为大规模文档抽取建立自动评测流程](<https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
+- [在 AgentCore 工具网关实施内容安全规则](<https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
+- [用提示词实验降低图像摘要的推理成本](<https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/>) · 2026-12-07 · 仅原文
 - [AWS 在 re:Invent 公布持续安全检查与合规工具更新](<https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/>) · 2026-12-01 · 仅原文
 - [在 SageMaker AI 微调语言模型时记录 FLOPs](<https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/>) · 2026-11-30 · 仅原文
 - [渣打银行集团自动化生成式 AI 风险评估的实践](<https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/>) · 2026-11-20 · 仅原文
@@ -849,6 +888,7 @@
 
 #### Google
 
+- [Google 用长期模拟评测健康智能体](<https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/>) · 2026-12-07 · 仅原文
 - [用 Agent Anomaly Detection 识别异常 Token 消耗](<https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/>) · 2026-12-03 · 仅原文
 - [用可验证任务评估大语言模型的社交推理](<https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/>) · 2026-11-25 · 仅原文
 - [这真是用户要求的吗？用语义治理策略保护 Agent](<https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/>) · 2026-11-23 · 仅原文
@@ -1012,6 +1052,10 @@
 
 - [推出面向 ChatGPT 和 Codex 的 CockroachDB 插件](<https://www.cockroachlabs.com/blog/cockroachdb-plugin-for-chatgpt-and-codex/>) · 2026-11-05 · 仅原文
 
+#### Cohere
+
+- [Cohere 预览可定位视频片段的视频检索功能](<https://cohere.com/blog/video-intelligence-preview>) · 2026-11-16 · 仅原文
+
 #### Cursor
 
 - [多人协作智能体：无论你在哪里工作](<https://cursor.com/cn/changelog/multiplayer-slack>) · 2026-12-07 · 官方中文版 · [原文](<https://cursor.com/changelog/multiplayer-slack>)
@@ -1045,6 +1089,7 @@
 
 #### Kimi
 
+- [Kimi Code CLI 2.9.1 修复工具调用与服务端兼容性问题](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.1>) · 2026-12-07 · 仅原文
 - [Kimi Code Desktop 1.6.0 支持切换个人与企业工作区](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0>) · 2026-12-03 · 仅原文
 - [Kimi Code CLI 2.9.0 新增工作区切换与会话恢复提示](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.0>) · 2026-12-03 · 仅原文
 - [Kimi Code CLI 2.8.0 改进提示词预测](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.8.0>) · 2026-11-25 · 仅原文
@@ -1066,6 +1111,7 @@
 
 #### Microsoft
 
+- [新版 Azure Speech LLM 支持 103 种语言](<https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/>) · 2026-12-07 · 仅原文
 - [Azure Developer CLI 11 月更新带来正式可用的 Foundry 扩展](<https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/>) · 2026-12-01 · 仅原文
 - [Microsoft Foundry 在 Ignite 2026 上发布了什么](<https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/>) · 2026-11-24 · 仅原文
 - [Copilot Cowork 支持通过插件使用 Copilot UX 组件](<https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026/>) · 2026-11-24 · 仅原文

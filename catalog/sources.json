@@ -14,6 +14,7 @@
   {"id":"thinking-machines","name":"Thinking Machines Lab · Connectionism","url":"https://thinkingmachines.ai/blog/","group":"labs","description":"语言模型训练、推理和系统设计的研究文章。"},
   {"id":"thinking-machines-news","name":"Thinking Machines Lab · News","url":"https://thinkingmachines.ai/news/","group":"labs","description":"Inkling 模型、Tinker 训练服务及项目更新。"},
   {"id":"minimax-research","name":"MiniMax Research","url":"https://www.minimax.io/blog","group":"labs","description":"MiniMax 的模型研发、技术报告及产品发布。"},
+  {"id":"cohere","name":"Cohere Blog","url":"https://cohere.com/blog","group":"labs","description":"语音、检索和语言模型的发布，以及面向生产环境的企业 AI 案例。"},
   {"id":"openai-developers","name":"OpenAI Developers Blog","url":"https://developers.openai.com/blog","group":"builders","description":"API、Codex、开发实践和真实构建案例。"},
   {"id":"anthropic-engineering","name":"Anthropic Engineering","url":"https://www.anthropic.com/engineering","group":"builders","description":"Agent 架构、工具设计、上下文管理和生产经验。"},
   {"id":"claude","name":"Claude Blog","url":"https://claude.com/resources/articles","group":"builders","description":"Claude 产品使用经验、性能改进和案例。","feeds":["https://claude.com/resources/articles/rss.xml"]},

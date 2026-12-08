@@ -23,6 +23,7 @@
 - [Thinking Machines Lab · Connectionism](<https://thinkingmachines.ai/blog/>) — 语言模型训练、推理和系统设计的研究文章。
 - [Thinking Machines Lab · News](<https://thinkingmachines.ai/news/>) — Inkling 模型、Tinker 训练服务及项目更新。
 - [MiniMax Research](<https://www.minimax.io/blog>) — MiniMax 的模型研发、技术报告及产品发布。
+- [Cohere Blog](<https://cohere.com/blog>) — 语音、检索和语言模型的发布，以及面向生产环境的企业 AI 案例。
 
 ### 工程团队与产品博客
 

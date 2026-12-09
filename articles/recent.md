@@ -1,12 +1,50 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-08 -->
+<!-- recent-as-of: 2026-12-09 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-02 至 2026-12-08（北京时间）** · **新增 161 篇**
+**2026-12-03 至 2026-12-09（北京时间）** · **新增 177 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-09
+
+- [NVIDIA 用 STRATA 加速公里尺度的天气模拟](<https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/>) · NVIDIA · 模型与研究 · 首发 2026-12-08 · 仅原文
+- [Anthropic 如何让代码审查跟上 PR 增长](<https://claude.dev/blog/our-prs-doubled-every-45-days/>) · Anthropic · 工程实践 · 首发 2026-12-08 · 仅原文
+- [CentralSquare 如何用 AI 协助开发与测试](<https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/>) · AWS · 工程实践 · 首发 2026-12-08 · 仅原文
+- [在 Google AI Edge 上运行 MedGemma 2](<https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/>) · Google · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Perplexity 如何在搜索产品的开发流程中使用 Codex](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/>) · OpenAI · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Google 与 WMO 在不同流域试点洪水预报](<https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/>) · Google · 模型与研究 · 首发 2026-12-08 · 仅原文
+- [Anthropic 更新密码分析相关的使用政策与防护](<https://claude.com/changelog/cyber-safeguards-cryptanalysis>) · Anthropic · 评测与安全 · 首发 2026-12-08 · 仅原文
+- [在 NVIDIA Rubin 与 Blackwell 上部署 Amazon Ergo](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>) · NVIDIA · 基础设施 · 首发 2026-12-08 · 仅原文
+- [用 JAX 和 XLA 优化 Ironwood TPU 上的 Splash Attention](<https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/>) · Google · 基础设施 · 首发 2026-12-08 · 仅原文
+- [Claude 接入 Intuit QuickBooks 财务平台](<https://claude.com/resources/articles/intuit-quickbooks-in-claude>) · Anthropic · 产品与应用 · 首发 2026-12-08 · 仅原文
+- [Microsoft Foundry 支持托管 OpenCode 和 Pi 等编程框架](<https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/>) · Microsoft · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Google AI Edge 在本地运行结构化判断](<https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/>) · Google · 工程实践 · 首发 2026-12-08 · 仅原文
+- [用 Strands Box 为 AgentCore 智能体设置分层隔离](<https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/>) · AWS · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Microsoft Agent Framework 收紧声明式工作流的出站请求](<https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/>) · Microsoft · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Cloudflare 更新网站内容的 AI 发现入口](<https://blog.cloudflare.com/ai-discovery/>) · Cloudflare · 基础设施 · 首发 2026-12-08 · 仅原文
+- [LangChain 如何构建持续运行的智能体](<https://www.langchain.com/blog/building-persistent-agents>) · LangChain · 工程实践 · 首发 2026-12-08 · 仅原文
+- [NVIDIA 如何检查分布式训练集群的 GPU 节点健康](<https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/>) · NVIDIA · 基础设施 · 首发 2026-12-08 · 仅原文
+- [.NET 的 A2A 智能体组件进入候选发布阶段](<https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/>) · Microsoft · 工程实践 · 首发 2026-12-08 · 仅原文
+- [模型升级后如何精简智能体运行框架](<https://claude.dev/blog/unhobbling-agent-harnesses/>) · Anthropic · 工程实践 · 首发 2026-12-08 · 仅原文
+- [SPECTER3 为科学文献和专利检索提供嵌入模型](<https://huggingface.co/blog/allenai/specter3>) · Allen Institute for AI · 模型与研究 · 首发 2026-12-08 · 仅原文
+- [Workload Authorization Grant 为智能体访问提供开放授权标准](<https://claude.com/resources/articles/workload-authorization-grant>) · Anthropic · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Claude Tag 在 Slack 正式上线](<https://claude.com/resources/articles/claude-tag-generally-available-in-slack>) · Anthropic · 产品与应用 · 首发 2026-12-08 · 仅原文
+- [OpenAI 探讨如何协调关键漏洞的通报与修复](<https://openai.com/index/vulnerability-response-with-ai/>) · OpenAI · 评测与安全 · 首发 2026-12-08 · 仅原文
+- [Nano Banana 3 提升图像局部编辑的控制精度](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/>) · Google DeepMind · 模型与研究 · 首发 2026-12-08 · 仅原文
+- [Earshot 在浏览器里完成本地语音转写](<https://robert.wittams.com/posts/earshot/>) · Robert Wittams · 工程实践 · 首发 2026-12-08 · 仅原文
+- [Hugging Face Hub 启用抗量子 SSH 密钥交换](<https://huggingface.co/blog/ssh-post-quantum>) · Hugging Face · 基础设施 · 首发 2026-12-08 · 仅原文
+- [为 Gemini Enterprise 智能体配置机器间访问权限](<https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/>) · Google · 工程实践 · 首发 2026-12-08 · 仅原文
+- [用编码智能体从公开天文档案中寻找矮行星候选体](<https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data>) · Anthropic · 模型与研究 · 首发 2026-12-08 · 仅原文
+- [Odyssey 在 AWS Blackwell GPU 上优化实时世界模型推理](<https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/>) · AWS · 基础设施 · 首发 2026-12-08 · 仅原文
+- [Amazon Transcribe 发布同步转写接口](<https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/>) · AWS · 工程实践 · 首发 2026-12-08 · 仅原文
+- [MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%](<https://www.minimax.cn/blog/mflashkv-open>) · MiniMax · 基础设施 · 首发 2026-12-07 · 官方中文版 · [原文](<https://www.minimax.io/blog/mflashkv-open>)
+- [vLLM-Omni 用 MixFusion 合批不同分辨率的扩散请求](<https://vllm.ai/blog/2026-12-07-mixfusion>) · vLLM · 基础设施 · 首发 2026-12-07 · 仅原文
+- [Claude Tag 支持只读访问 GitHub 仓库](<https://claude.com/changelog/claude-tag-read-only-github-access>) · Anthropic · 产品与应用 · 首发 2026-12-07 · 仅原文
+- [Simon Willison 演示 LLM CLI 的推理、接口与 Datasette 集成](<https://simonwillison.net/2026/Dec/7/llm/>) · Simon Willison · 工程实践 · 首发 2026-12-07 · 仅原文
+- [Amazon Frontier Model Research 发布开放权重模型 Ergo](<https://www.aboutamazon.com/amazon-ergo>) · Amazon · 模型与研究 · 首发 2026-12-01 · 仅原文
 
 ## 2026-12-08
 
@@ -167,25 +205,3 @@
 - [OpenAI 分析企业用户对前沿推理模型的需求](<https://openai.com/index/the-demand-for-frontier-intelligence/>) · OpenAI · 模型与研究 · 首发 2026-12-02 · 仅原文
 - [用生产轨迹微调 LangChain 文档智能体的开源模型](<https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces>) · LangChain · 工程实践 · 首发 2026-12-02 · 仅原文
 - [Claude Managed Agents 在 Amazon Bedrock 上开放公测](<https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock>) · Anthropic · 产品与应用 · 首发 2026-12-02 · 仅原文
-
-## 2026-12-02
-
-- [NVIDIA 扩展在轨计算与地理空间智能体平台](<https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/>) · NVIDIA · 基础设施 · 首发 2026-12-01 · 仅原文
-- [Azure Developer CLI 11 月更新带来正式可用的 Foundry 扩展](<https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/>) · Microsoft · 产品与应用 · 首发 2026-12-01 · 仅原文
-- [用 Groq 3 LPX 降低智能体安全检查的决策延迟](<https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/>) · NVIDIA · 基础设施 · 首发 2026-12-01 · 仅原文
-- [Voxtral Transcribe 3 的多语种转写与说话人区分](<https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/>) · Mistral AI · 模型与研究 · 首发 2026-12-01 · 仅原文
-- [用 Google Antigravity 整理论文数据与核对引文](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>) · Google DeepMind · 模型与研究 · 首发 2026-12-01 · 仅原文
-- [用编码智能体开发 SharePoint Embedded 应用](<https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents/>) · Microsoft · 工程实践 · 首发 2026-12-01 · 仅原文
-- [用 Agent Framework 和 Foundry 构建 .NET 决策智能体](<https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/>) · Microsoft · 工程实践 · 首发 2026-12-01 · 仅原文
-- [Inferact 与 Red Hat 为 Kimi K3.1 Pro 和 Muse Spark Open 提供推测解码](<https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding>) · vLLM · 基础设施 · 首发 2026-12-01 · 仅原文
-- [Ai2 发布用多种模拟环境训练的 DR Tulu 2](<https://huggingface.co/blog/allenai/dr-tulu2>) · Allen Institute for AI · 模型与研究 · 首发 2026-12-01 · 仅原文
-- [AWS 在 re:Invent 发布 Amazon Ergo 与智能体治理更新](<https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/>) · AWS · 产品与应用 · 首发 2026-12-01 · 仅原文
-- [AWS 在 re:Invent 公布持续安全检查与合规工具更新](<https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/>) · AWS · 评测与安全 · 首发 2026-12-01 · 仅原文
-- [T-Tech 发布面向俄语和英语决策任务的 T-Decision-1](<https://huggingface.co/blog/t-tech/t-decision-1>) · T-Tech · 模型与研究 · 首发 2026-12-01 · 仅原文
-- [OpenAI 在 re:Invent 宣布扩大与 AWS 的合作](<https://openai.com/index/openai-aws-reinvent-2026/>) · OpenAI · 产品与应用 · 首发 2026-12-01 · 仅原文
-- [vLLM 在 Amazon Ergo 发布当天提供推理支持](<https://vllm.ai/blog/2026-12-01-amazon-ergo>) · vLLM · 基础设施 · 首发 2026-12-01 · 仅原文
-- [Cloudflare 评估格密码新研究的实际影响](<https://blog.cloudflare.com/pq-is-still-safe/>) · Cloudflare · 评测与安全 · 首发 2026-12-01 · 仅原文
-- [NVIDIA 为智能体工作负载提供数据处理参考架构](<https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/>) · NVIDIA · 基础设施 · 首发 2026-12-01 · 仅原文
-- [IBM Research 如何用配置改进 CUGA 智能体的运行框架](<https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra>) · IBM Research · 工程实践 · 首发 2026-12-01 · 仅原文
-- [AWS 为编码智能体更新团队协作与应用部署工具](<https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/>) · AWS · 工程实践 · 首发 2026-11-30 · 仅原文
-- [Granite Embedding Vision R2 面向可视文档检索](<https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2>) · IBM · 模型与研究 · 首发 2026-11-30 · 仅原文

@@ -235,6 +235,27 @@
     "chinese_url": "https://openai.com/zh-Hans-CN/index/scaling-git-at-openai/"
   },
   {
+    "article_id": "0535feeffd64a3f0",
+    "company": "AWS",
+    "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+    "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Amazon Transcribe 发布同步转写接口",
+    "original_language": "en",
+    "description": "比较同步、批量和流式转写的适用场景，以及同步调用支持的音频范围和限制。",
+    "author": [
+      "Mallik Panchumarthy",
+      "Avanthikaa Ravichandran",
+      "Deepthi Devanira",
+      "Mo Phiphobmongkol",
+      "Veerdhawal (Veer) Pande",
+      "Omid Sadjadi",
+      "Srikanth Vishnubhotla"
+    ],
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "061758f00ce99dca",
     "company": "Microsoft",
     "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
@@ -319,6 +340,24 @@
       "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership"
     ],
     "chinese_archived": true
+  },
+  {
+    "article_id": "086798cdbde21af7",
+    "company": "AWS",
+    "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+    "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "Odyssey 在 AWS Blackwell GPU 上优化实时世界模型推理",
+    "original_language": "en",
+    "description": "以交互式视频生成为例，说明团队怎样测量注意力和编译瓶颈，并调整推理执行路径。",
+    "author": [
+      "Fabian Güra",
+      "Jeff Hawke",
+      "Pierre Lienhart",
+      "Saubia Khan"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "08b4ef745fc96504",
@@ -585,6 +624,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "0cc8ad6c16bce674",
+    "company": "Amazon",
+    "title": "Introducing Amazon Ergo",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "date": "2026-12-01",
+    "topic": "research",
+    "title_zh": "Amazon Frontier Model Research 发布开放权重模型 Ergo",
+    "original_language": "en",
+    "description": "了解模型面向编程和长上下文工作负载的设计、评测口径与授权方式。",
+    "author": "Amazon Frontier Model Research (FMR)",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "0cf42dc96d8ba519",
     "company": "DeepSeek",
     "title": "如何看待 DeepSeek Harness 加入 Claude Code Mods 兼容？",
@@ -742,6 +794,18 @@
     "original_language": "en",
     "description": "阅读 Anthropic 赞助的 IDC 调研，了解受访企业从耗时、交付和代码现代化等角度衡量变化的方法。",
     "added_on": "2026-12-04"
+  },
+  {
+    "article_id": "0f2d1c782b0ce8d4",
+    "company": "Anthropic",
+    "title": "A new dwarf planet, hidden in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "用编码智能体从公开天文档案中寻找矮行星候选体",
+    "original_language": "en",
+    "description": "记录研究者如何借助 Claude 搜寻跨年份的观测记录，以及两个团队如何独立核对同一个天体。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "0f5ec30b7c5fb57a",
@@ -1183,6 +1247,22 @@
     "author": "Qwen Team",
     "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/",
     "added_on": "2026-12-06"
+  },
+  {
+    "article_id": "16eff82eabb1ebec",
+    "company": "Google",
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "为 Gemini Enterprise 智能体配置机器间访问权限",
+    "original_language": "en",
+    "description": "比较机器身份的认证方式，并说明平台与后端如何分别执行最小权限约束。",
+    "author": [
+      "Madhav Sood",
+      "Neeraj Agrawal"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "17af56100ac622bb",
@@ -1639,6 +1719,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "21baa3a3dd6fd4ff",
+    "company": "Hugging Face",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "Hugging Face Hub 启用抗量子 SSH 密钥交换",
+    "original_language": "en",
+    "description": "介绍平台如何推出混合密钥交换、评估兼容性，并让现有 SSH 客户端逐步迁移。",
+    "author": "Adrien",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "21c1ce1eda763bf0",
     "company": "Anthropic",
     "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
@@ -1795,6 +1888,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "251df6881f88e604",
+    "company": "独立作者",
+    "title": "Earshot: speech to text that stays on your device",
+    "url": "https://robert.wittams.com/posts/earshot/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Earshot 在浏览器里完成本地语音转写",
+    "original_language": "en",
+    "description": "记录 Robert Wittams 怎样量化并移植 Cohere Transcribe 2 Nano，在桌面与移动端浏览器上试用实时转写。",
+    "author": "Robert Wittams",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "25420b1cbb81642e",
     "company": "Anthropic",
     "title": "Announcing the Anthropic Economic Index Survey",
@@ -1833,6 +1939,22 @@
     "topic": "evaluation",
     "title_zh": "Anthropic 正式开设东京办公室，与日本 AI 安全研究所签署合作备忘录",
     "chinese_archived": true
+  },
+  {
+    "article_id": "27ce1697ffd873f2",
+    "company": "Google DeepMind",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "Nano Banana 3 提升图像局部编辑的控制精度",
+    "original_language": "en",
+    "description": "通过物体级编辑、透明度和创作案例，查看新版模型怎样改变图像生成和修图流程。",
+    "author": "Bea Alessio",
+    "aliases": [
+      "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "27d7361c784072cf",
@@ -1929,6 +2051,18 @@
     "topic": "research",
     "title_zh": "宪法式 AI 的具体原则与通用原则",
     "chinese_archived": true
+  },
+  {
+    "article_id": "2a5d4d2662eaeb39",
+    "company": "OpenAI",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai/",
+    "date": "2026-12-08",
+    "topic": "evaluation",
+    "title_zh": "OpenAI 探讨如何协调关键漏洞的通报与修复",
+    "original_language": "en",
+    "description": "介绍防守方如何判断影响范围、安排修复并协调受影响的下游项目。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "2a783f6259dc0b2d",
@@ -2823,6 +2957,31 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3c8e42a7c31f40c7",
+    "company": "独立作者",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 演示 LLM CLI 的推理、接口与 Datasette 集成",
+    "original_language": "en",
+    "description": "通过录屏了解怎样从命令行调用模型、使用推理选项，再与 Datasette 的数据查看流程连接。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-09"
+  },
+  {
+    "article_id": "3c9cb5abeff969ad",
+    "company": "Anthropic",
+    "title": "Claude Tag is now generally available in Slack",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "date": "2026-12-08",
+    "topic": "products",
+    "title_zh": "Claude Tag 在 Slack 正式上线",
+    "original_language": "en",
+    "description": "介绍在讨论串中交给 Claude 的协作任务，以及团队如何控制接入范围和查看活动。",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "3d08c3e2cf07a50c",
     "company": "OpenAI",
     "title": "Meta-Learning: Learning to Learn Fast",
@@ -3007,6 +3166,18 @@
     "topic": "archive",
     "title_zh": "在 Amazon Bedrock 中微调 Claude 3 Haiku",
     "chinese_archived": true
+  },
+  {
+    "article_id": "407ecc61b0307a0a",
+    "company": "Anthropic",
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Workload Authorization Grant 为智能体访问提供开放授权标准",
+    "original_language": "en",
+    "description": "介绍如何区分用户授权与智能体工作负载的身份，以及跨服务授权时怎样限制权限。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "40b973fa5524d841",
@@ -3461,6 +3632,19 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "4816f202c85eefc0",
+    "company": "Allen Institute for AI",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "SPECTER3 为科学文献和专利检索提供嵌入模型",
+    "original_language": "en",
+    "description": "介绍模型的训练数据与检索评测，以及如何查询跨学科论文和专利。",
+    "author": "Kyle Wiggers",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "482b7139a29a7e0d",
     "company": "Anthropic",
     "title": "Building AI for cyber defenders",
@@ -3893,6 +4077,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "52c6ac1f3c5a3558",
+    "company": "Anthropic",
+    "title": "Unhobbling agent harnesses",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "模型升级后如何精简智能体运行框架",
+    "original_language": "en",
+    "description": "以验证流程、重复审查和推理提示为例，说明团队如何用评测判断哪些旧规则仍有价值。",
+    "author": "Lance Martin",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "52ebd8bc99c372db",
     "company": "Anthropic",
     "title": "Anthropic partners with the University of Chicago’s Becker Friedman Institute on AI economic research",
@@ -4111,6 +4308,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "55e722e55e0c4981",
+    "company": "Microsoft",
+    "title": "A2A Agent for .NET Reaches Release Candidate",
+    "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": ".NET 的 A2A 智能体组件进入候选发布阶段",
+    "original_language": "en",
+    "description": "了解 .NET 应用如何连接其他框架实现的远程智能体，以及候选版本覆盖的交互能力。",
+    "author": "Sergey Menshykh",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "5653f7b5490c7b84",
     "company": "OpenAI",
     "title": "Automating repetitive work at OpenAI with Codex",
@@ -4122,6 +4332,22 @@
     "description": "用 Runme 和 WebMCP 把重复操作沉淀为可复用工作流。",
     "author": "Jeremy Lewi",
     "chinese_archived": true
+  },
+  {
+    "article_id": "5683b32d4c7afcb9",
+    "company": "NVIDIA",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "NVIDIA 如何检查分布式训练集群的 GPU 节点健康",
+    "original_language": "en",
+    "description": "介绍节点入池和维修后的验证流程，包括设备、互联和多节点运行检查。",
+    "author": [
+      "Kushal Shankar",
+      "Wesley Graybill"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "570615e019d1cc74",
@@ -5001,6 +5227,19 @@
     "added_on": "2026-11-26"
   },
   {
+    "article_id": "65af496f60cfb736",
+    "company": "LangChain",
+    "title": "Building Persistent Agents",
+    "url": "https://www.langchain.com/blog/building-persistent-agents",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "LangChain 如何构建持续运行的智能体",
+    "original_language": "en",
+    "description": "结合实际场景说明如何用持续目标、长期状态与触发机制，让智能体跨多次会话推进工作。",
+    "author": "LangChain Accounts",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "65d3a3117f935ac3",
     "company": "Google",
     "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
@@ -5604,6 +5843,18 @@
     "original_language": "en",
     "description": "讨论如何针对运行框架调整模型行为，再比较工具调用、任务表现和成本。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "70b5f85577803d02",
+    "company": "Cloudflare",
+    "title": "Making sites using Cloudflare easier to find",
+    "url": "https://blog.cloudflare.com/ai-discovery/",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "Cloudflare 更新网站内容的 AI 发现入口",
+    "original_language": "en",
+    "description": "说明平台向搜索与 AI 产品提供哪些发现信息，以及网站管理员的访问策略如何生效。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "70c82430c7b2a8f8",
@@ -6371,6 +6622,19 @@
     "added_on": "2026-11-23"
   },
   {
+    "article_id": "7c8c53d32ddda2ba",
+    "company": "Microsoft",
+    "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+    "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Microsoft Agent Framework 收紧声明式工作流的出站请求",
+    "original_language": "en",
+    "description": "梳理 .NET 和 Python 新版对允许的主机、身份认证处理与 MCP 调用的要求。",
+    "author": "Vincent Biret",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "7d5c43e3274406d0",
     "company": "GitHub",
     "title": "How to choose the next safe step in application modernization",
@@ -6977,6 +7241,25 @@
     "added_on": "2026-12-02"
   },
   {
+    "article_id": "8882e17e5281daf1",
+    "company": "AWS",
+    "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "用 Strands Box 为 AgentCore 智能体设置分层隔离",
+    "original_language": "en",
+    "description": "介绍如何在运行时、网络和工具调用等层级设置边界，并核对权限约束是否按预期生效。",
+    "author": [
+      "Brent Rabowsky",
+      "Mahesh Cherukumilli",
+      "Abhilash Panigrahi",
+      "Rui Cardoso",
+      "Varun Gunda"
+    ],
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "88b66ab4804ec5f0",
     "company": "Microsoft",
     "title": "Announcing Azure AI Speech LLM 09-2026: Broader locale support",
@@ -7468,6 +7751,22 @@
     "description": "介绍 ChatGPT 中存放和管理支付方式的功能与边界。",
     "chinese_url": "https://openai.com/zh-Hans-CN/index/introducing-chatgpt-wallet/",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "91317ef90933b574",
+    "company": "Google",
+    "title": "On-device structured decisions in Google AI Edge Gallery",
+    "url": "https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Google AI Edge 在本地运行结构化判断",
+    "original_language": "en",
+    "description": "用游戏控制和取景器示例，介绍设备端模型如何直接给出布尔值、选项或分数。",
+    "author": [
+      "Google AI Edge Team",
+      "Android ML Team"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "9132274d1e438bd7",
@@ -8457,6 +8756,19 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "a193d71ff138ef38",
+    "company": "Microsoft",
+    "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+    "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Microsoft Foundry 支持托管 OpenCode 和 Pi 等编程框架",
+    "original_language": "en",
+    "description": "介绍怎样把已有编程运行框架部署到托管智能体服务，以及运行环境如何与开发工具配合。",
+    "author": "Muzz Imam",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "a1fd5c150ff0e59c",
     "company": "Anthropic",
     "title": "Claude 3 Haiku: our fastest model yet",
@@ -8860,6 +9172,18 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "a7c97bff0f23860a",
+    "company": "Anthropic",
+    "title": "Claude Tag now supports read-only GitHub access",
+    "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+    "date": "2026-12-07",
+    "topic": "products",
+    "title_zh": "Claude Tag 支持只读访问 GitHub 仓库",
+    "original_language": "en",
+    "description": "说明管理员如何给 Slack 里的 Claude 开放仓库查询权限，同时保留修改权限边界。",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "a87d7531ca3f2641",
     "company": "Apple",
     "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
@@ -9005,6 +9329,18 @@
     "topic": "research",
     "title_zh": "降低浏览器使用中的提示注入风险",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ab9cd625da72c115",
+    "company": "Anthropic",
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "date": "2026-12-08",
+    "topic": "products",
+    "title_zh": "Claude 接入 Intuit QuickBooks 财务平台",
+    "original_language": "en",
+    "description": "梳理连接后可读取的业务数据和执行的工作流，以及用户确认和账户权限怎样参与。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "abf42666bd066bec",
@@ -9516,6 +9852,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "b324e2c6100a62e0",
+    "company": "vLLM",
+    "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
+    "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "vLLM-Omni 用 MixFusion 合批不同分辨率的扩散请求",
+    "original_language": "en",
+    "description": "解释如何把异尺寸样本组织到同一次去噪前向处理中，并评估吞吐和延迟。",
+    "author": "vLLM Team",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "b33c817b59b1b559",
     "company": "Microsoft",
     "title": "Copilot Code Reviews for Azure Repos is generally available",
@@ -9688,6 +10037,26 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "b52cc9c542af7bcb",
+    "company": "Google",
+    "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+    "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "用 JAX 和 XLA 优化 Ironwood TPU 上的 Splash Attention",
+    "original_language": "en",
+    "description": "分析分块、编译和内存访问设计对稀疏注意力核性能的影响。",
+    "author": [
+      "Ignacio Cano",
+      "Farzin Houshmand",
+      "Kumud Bhandari",
+      "Emma Sevastian",
+      "Karthik S. Murthy",
+      "Amit Sabne"
+    ],
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "b53558d620676ec2",
     "company": "Anthropic",
     "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
@@ -9793,6 +10162,23 @@
     "description": "观察面向 Agent 工作负载的模型如何取舍响应速度、任务表现和使用成本。",
     "chinese_url": "https://www.minimax.cn/blog/minimax-m31f",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "b9b8fce3ddbeffb0",
+    "company": "NVIDIA",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+    "date": "2026-12-08",
+    "topic": "infrastructure",
+    "title_zh": "在 NVIDIA Rubin 与 Blackwell 上部署 Amazon Ergo",
+    "original_language": "en",
+    "description": "查看长上下文解码的优化与推理基准，以及并发编程智能体的吞吐和响应速度取舍。",
+    "author": [
+      "Amr Elmeleegy",
+      "Maryam Motamedi",
+      "Scott Suchyta"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "ba2481e5e2dcdf31",
@@ -9901,6 +10287,18 @@
     "description": "综述 Agent 运行框架、上下文优化、自我改进和模型联合优化。",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "bca5bf63b0e2abb5",
+    "company": "Anthropic",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "date": "2026-12-08",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 更新密码分析相关的使用政策与防护",
+    "original_language": "en",
+    "description": "梳理针对广泛使用的密码系统的新规则，以及受支持的防御性研究范围。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "bce43ddf858fc30e",
@@ -10769,6 +11167,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "ca5273349a795b8e",
+    "company": "Google",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "Google 与 WMO 在不同流域试点洪水预报",
+    "original_language": "en",
+    "description": "比较接入本地水文站数据前后的预报表现，也记录本地业务模型更准确的情况。",
+    "author": [
+      "Grey Nearing",
+      "Stephanie Rees"
+    ],
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "ca5be40ee3c10c03",
     "company": "OpenAI",
     "title": "2025 LLM Year in Review",
@@ -10926,6 +11340,18 @@
     "topic": "research",
     "title_zh": "实践中的可信智能体",
     "chinese_archived": true
+  },
+  {
+    "article_id": "cf204bbdd2238acc",
+    "company": "OpenAI",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Perplexity 如何在搜索产品的开发流程中使用 Codex",
+    "original_language": "en",
+    "description": "通过企业案例了解它怎样把多个模型用于长任务，并把代码编写、测试和审查纳入同一流程。",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "cf2879a4f8bc2f9c",
@@ -11181,6 +11607,23 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "d46568efd6912170",
+    "company": "Google",
+    "title": "Bringing Health AI to the Edge with MedGemma 2",
+    "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "在 Google AI Edge 上运行 MedGemma 2",
+    "original_language": "en",
+    "description": "介绍端侧部署、接入本地参考文档和基于 LiteRT-LM 试用定制模型的流程。",
+    "author": [
+      "Ander Dobo",
+      "Alice Zheng",
+      "Salil Tambe"
+    ],
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "d46886757902f8d6",
     "company": "Hugging Face",
     "title": "Harness Adapters for All, Now!",
@@ -11255,6 +11698,23 @@
     },
     "qa": "passed",
     "translation_model": "kimi-code/k3-256k"
+  },
+  {
+    "article_id": "d597b0ae3437f07e",
+    "company": "AWS",
+    "title": "How CentralSquare builds and tests software with AI-driven development",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "CentralSquare 如何用 AI 协助开发与测试",
+    "original_language": "en",
+    "description": "介绍团队如何把工单、代码库和测试系统接到开发流程中，并把有效做法沉淀为可复用的技能。",
+    "author": [
+      "Bill Screen",
+      "Josh Famestad",
+      "Stuart Bain"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "d5a641533b4cdebe",
@@ -12428,6 +12888,19 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "eb37794dd63cc888",
+    "company": "Anthropic",
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+    "date": "2026-12-08",
+    "topic": "engineering",
+    "title_zh": "Anthropic 如何让代码审查跟上 PR 增长",
+    "original_language": "en",
+    "description": "介绍团队怎样按变更风险调整审批要求、用实际结果找出可自动检查的变更，并测量回滚率。",
+    "author": "Mohamed Hegazy",
+    "added_on": "2026-12-09"
+  },
+  {
     "article_id": "eb47212b9da744e3",
     "company": "Kimi",
     "title": "一行代码将 arXiv 论文翻译成中文版",
@@ -12543,6 +13016,20 @@
     "description": "用自建媒体库的例子串起 PDF 文本提取、视觉模型、带页码的分块与语义检索。",
     "author": "Luis Quintanilla",
     "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "ec91f2dd3ed1c7a4",
+    "company": "MiniMax",
+    "title": "MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%",
+    "url": "https://www.minimax.io/blog/mflashkv-open",
+    "date": "2026-12-07",
+    "topic": "infrastructure",
+    "title_zh": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+    "original_language": "en",
+    "description": "介绍如何把冷 KV 缓存放到远端 NVMe SSD 并异步读取，以及作者测试中的显存、吞吐与成本变化。",
+    "author": "MiniMax",
+    "chinese_url": "https://www.minimax.cn/blog/mflashkv-open",
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "ecc7e6dac4e20186",
@@ -12683,6 +13170,25 @@
     "topic": "archive",
     "title_zh": "Claude 发现一种带有类 CRISPR 重复序列的新型酶系统",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ef43fb9c865d0336",
+    "company": "NVIDIA",
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "NVIDIA 用 STRATA 加速公里尺度的天气模拟",
+    "original_language": "en",
+    "description": "说明三维大气模拟代理怎样把内存受限的计算转成适合 GPU 的工作负载，并比较模拟成本。",
+    "author": [
+      "Zeyuan Hu",
+      "Noah Brenowitz",
+      "Akshay Subramaniam",
+      "Peter Caldwell",
+      "Mike Pritchard"
+    ],
+    "added_on": "2026-12-09"
   },
   {
     "article_id": "ef4497dcc2f95d72",

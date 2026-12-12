@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1154 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1213 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -31,6 +31,7 @@
 
 #### Anthropic
 
+- [Anthropic 研究 AI 能力加速的可能原因](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>) · 2026-12-10 · 仅原文
 - [Anthropic 研究多智能体治理中的集体行动问题](<https://www.anthropic.com/research/multi-agent-governance>) · 2026-12-09 · 仅原文
 - [用编码智能体从公开天文档案中寻找矮行星候选体](<https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data>) · 2026-12-08 · 仅原文
 - [编码智能体能否加快社会科学研究](<https://www.anthropic.com/research/social-science-rct>) · 2026-12-07 · 仅原文
@@ -210,6 +211,9 @@
 
 #### Apple
 
+- [Knack 让小模型在固定选项和排序任务中边用边学](<https://machinelearning.apple.com/research/knack-sample-efficient-learning>) · 2026-12-10 · 仅原文
+- [Apple 为依赖样本的事件概率估计提出统一框架](<https://machinelearning.apple.com/research/unified-framework-probability-estimation>) · 2026-12-10 · 仅原文
+- [Apple 讨论智能体如何保持对过去互动的持续感知](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>) · 2026-12-09 · 仅原文
 - [Apple 用评分准则帮助模型自蒸馏开放式答案](<https://machinelearning.apple.com/research/rubrics-privileged-information>) · 2026-12-07 · 仅原文
 - [HyperTransport 为文生图模型提供可复用的条件控制](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) · 2026-12 · 仅原文
 - [FastFrames 面向交互式低延迟视频生成](<https://machinelearning.apple.com/research/fastframes-video-generation>) · 2026-12 · 仅原文
@@ -237,6 +241,10 @@
 - [DSpark：置信度调度投机解码与半自回归生成](<https://arxiv.org/abs/2607.05147>) · 2026-07-06 · 已有中文全文（本库未公开）
 - [DeepSeek-V3 洞察：扩展挑战与 AI 硬件架构思考](<https://arxiv.org/abs/2505.09343>) · 2025-05-14 · 已有中文全文（本库未公开）
 
+#### FINAL-Bench
+
+- [作者测试在 CPU 上运行量化后的 35B 推理模型](<https://huggingface.co/blog/FINAL-Bench/a-35b-reasoning-model-that-answers-on-a-plain-cpu>) · 2026-12-10 · 仅原文
+
 #### FineEnvs
 
 - [FineProofEnvs 用强化学习改善小模型的数学证明](<https://huggingface.co/blog/FineEnvs/fineproofenvs-rl-2b-prover>) · 2026-11-24 · 仅原文
@@ -248,6 +256,7 @@
 
 #### Google
 
+- [Google 回顾从研究论文到眼底筛查部署的十年](<https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>) · 2026-12-11 · 仅原文
 - [Google 与 WMO 在不同流域试点洪水预报](<https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/>) · 2026-12-08 · 仅原文
 - [用 Commitment Tuning 训练推理模型](<https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/>) · 2026-12-04 · 仅原文
 - [Google 发布医疗多模态模型 MedGemma 2](<https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/>) · 2026-12-03 · 仅原文
@@ -262,6 +271,8 @@
 
 #### Google DeepMind
 
+- [Google DeepMind 用 AI 辅助缓解电网拥塞](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>) · 2026-12-11 · 仅原文
+- [Google 发布 Gemini Transcribe 1 与实时转写模型](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>) · 2026-12-10 · 仅原文
 - [Nano Banana 3 提升图像局部编辑的控制精度](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/>) · 2026-12-08 · 仅原文
 - [用 Google Antigravity 整理论文数据与核对引文](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>) · 2026-12-01 · 仅原文
 - [用 Agent 和形式化验证寻找更快的量子算法](<https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/>) · 2026-11-23 · 仅原文
@@ -270,6 +281,8 @@
 
 #### Hugging Face
 
+- [从单智能体到群体协作，什么时候值得让智能体互相沟通](<https://huggingface.co/blog/training-swarms-part-2>) · 2026-12-11 · 仅原文
+- [端侧语音合成模型 Phonon 支持 15 种语言](<https://huggingface.co/blog/phonon-15-languages>) · 2026-12-10 · 仅原文
 - [Hugging Face 训练适配不同智能体运行框架的模型](<https://huggingface.co/blog/harness-adapters-for-all>) · 2026-12-07 · 仅原文
 - [Hugging Face 介绍 Qwen4-35B-A3B 与首日推理支持](<https://huggingface.co/blog/qwen4>) · 2026-12-04 · 仅原文
 - [Hugging Face 2026 年秋季开源生态报告](<https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>) · 2026-11-30 · 仅原文
@@ -301,8 +314,13 @@
 
 - [Ayb：面向亚美尼亚语的语言模型](<https://huggingface.co/blog/Metric-AI/ayb-05-intro>) · 2026-11-20 · 仅原文
 
+#### Microsoft
+
+- [Freehand 实验让模型管理自己的上下文](<https://devblogs.microsoft.com/agent-framework/freehand-with-maf/>) · 2026-12-10 · 仅原文
+
 #### Microsoft Research
 
+- [Microsoft Research 梳理 NeurIPS 2026 的研究工作](<https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/>) · 2026-12-10 · 仅原文
 - [TokenEconomizer：用历史经验降低编码 Agent 的开销](<https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/>) · 2026-11-16 · 仅原文
 - [用模拟学生学习改进 AI 辅导](<https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/>) · 2026-10-12 · 仅原文
 
@@ -327,10 +345,12 @@
 
 #### NVIDIA
 
+- [NVIDIA 公开 Nemotron 模型各训练阶段的数据](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>) · 2026-12-10 · 仅原文
 - [NVIDIA 用 STRATA 加速公里尺度的天气模拟](<https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/>) · 2026-12-08 · 仅原文
 
 #### OpenAI
 
+- [OpenAI 发布 GPT-6.3 Astra](<https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/>) · 2026-12-11 · 官方中文版 · [原文](<https://openai.com/index/introducing-gpt-6-3-astra/>)
 - [OpenAI 分析企业用户对前沿推理模型的需求](<https://openai.com/index/the-demand-for-frontier-intelligence/>) · 2026-12-02 · 仅原文
 - [用 Astra 在公开望远镜数据中寻找系外行星](<https://openai.com/index/searching-for-distant-planets-with-astra/>) · 2026-11-24 · 仅原文
 - [用 OpenAI 模型推进芯片设计](<https://openai.com/index/advancing-chip-design-with-our-models/>) · 2026-11-18 · 仅原文
@@ -387,8 +407,13 @@
 
 - [T-Tech 发布面向俄语和英语决策任务的 T-Decision-1](<https://huggingface.co/blog/t-tech/t-decision-1>) · 2026-12-01 · 仅原文
 
+#### Tether AI Research
+
+- [QVAC 发布多语种语音识别模型 TranscribePsy2](<https://huggingface.co/blog/qvac/transcribepsy2>) · 2026-12-10 · 仅原文
+
 #### Thinking Machines Lab
 
+- [Thinking Machines Lab 发布 Inkling 2 Mini 基座模型](<https://thinkingmachines.ai/news/inkling-2-mini-base/>) · 2026-12-11 · 仅原文
 - [Mantic 如何用 Tinker 训练可扩展的预测 Agent](<https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/>) · 2026-11-24 · 仅原文
 - [端到端的 4 位训练](<https://thinkingmachines.ai/blog/end-to-end-4-bit-training/>) · 2026-11-13 · 仅原文
 
@@ -400,12 +425,17 @@
 
 - [循环语言模型在哪些任务上受益于更多迭代](<https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i>) · 2026-11-24 · 仅原文
 
+#### Zyphra
+
+- [Zyphra 发布面向智能体任务的 ZAYA1.5-8B-Diffusion](<https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>) · 2026-12-10 · 仅原文
+
 #### 智谱 Z.ai
 
 - [GLM-5.4 如何用 Loop Transformer 改善通用编码](<https://z.ai/blog/glm-5.4>) · 2026-11-23 · 仅原文
 
 #### 苏剑林
 
+- [如何让GDN2更稳定一些？（三）](<https://kexue.fm/archives/12045>) · 2026-12-10 · 中文原文
 - [最优截断阈值的Scaling Law](<https://kexue.fm/archives/12042>) · 2026-12-07 · 中文原文
 - [从子串到词：无监督分词的边界校准](<https://kexue.fm/archives/12036>) · 2026-12-04 · 中文原文
 - [如何让GDN2更稳定一些？（二）](<https://kexue.fm/archives/12029>) · 2026-12-02 · 中文原文
@@ -426,12 +456,14 @@
 
 #### Anthropic
 
+- [Claude 状态页改以请求成功率衡量可用性](<https://claude.com/changelog/status-page-uptime-from-requests>) · 2026-12-11 · 仅原文
 - [Claude Managed Agents 支持异步工具调用](<https://claude.com/resources/articles/async-tools>) · 2026-12-09 · 仅原文
 - [Anthropic 如何让代码审查跟上 PR 增长](<https://claude.dev/blog/our-prs-doubled-every-45-days/>) · 2026-12-08 · 仅原文
 - [模型升级后如何精简智能体运行框架](<https://claude.dev/blog/unhobbling-agent-harnesses/>) · 2026-12-08 · 仅原文
 - [Workload Authorization Grant 为智能体访问提供开放授权标准](<https://claude.com/resources/articles/workload-authorization-grant>) · 2026-12-08 · 仅原文
 - [Anthropic 工程师如何把想法做成可上线的智能体](<https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents>) · 2026-12-07 · 仅原文
 - [用 Terraform 管理 Claude Platform 资源](<https://claude.com/changelog/manage-claude-platform-with-terraform>) · 2026-12-03 · 仅原文
+- [Claude Code 的本地代码审查读取仓库 REVIEW.md](<https://claude.com/changelog/code-review-follows-review-md>) · 2026-11-30 · 仅原文
 - [Anthropic 如何验证 Messages API 的 Rust 迁移](<https://www.anthropic.com/research/migrating-api-to-rust>) · 2026-11-25 · 仅原文
 - [Claude 的 MCP 支持分发技能和运行任务](<https://claude.com/resources/articles/skills-over-mcp-tasks-and-more>) · 2026-11-24 · 仅原文
 - [开出 PR 后如何用 Claude Code 跟进](<https://claude.dev/blog/the-work-after-you-open-a-pr/>) · 2026-11-24 · 仅原文
@@ -480,6 +512,9 @@
 
 #### AWS
 
+- [用 Amazon IVS 和 WebRTC 构建实时语音智能体](<https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/>) · 2026-12-10 · 仅原文
+- [Jamf 用 Amazon Bedrock AgentCore 构建面向企业的 AI 助手](<https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/>) · 2026-12-10 · 仅原文
+- [Databox 用 AgentCore Memory 为 Genie 提供个性化分析](<https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/>) · 2026-12-10 · 仅原文
 - [用 Amazon Bedrock AgentCore 管理智能体支付授权](<https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/>) · 2026-12-09 · 仅原文
 - [CentralSquare 如何用 AI 协助开发与测试](<https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/>) · 2026-12-08 · 仅原文
 - [用 Strands Box 为 AgentCore 智能体设置分层隔离](<https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/>) · 2026-12-08 · 仅原文
@@ -534,6 +569,7 @@
 
 #### Google
 
+- [用 AX 让同一智能体工作负载从本机运行到 Kubernetes](<https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/>) · 2026-12-10 · 仅原文
 - [Kotlin ADK 2.0 支持在 JVM 上编排图工作流](<https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/>) · 2026-12-09 · 仅原文
 - [在 Google AI Edge 上运行 MedGemma 2](<https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/>) · 2026-12-08 · 仅原文
 - [Google AI Edge 在本地运行结构化判断](<https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/>) · 2026-12-08 · 仅原文
@@ -551,6 +587,7 @@
 
 #### Hugging Face
 
+- [Color 用开放模型搭建实时语音交互](<https://huggingface.co/blog/color-speech>) · 2026-12-10 · 仅原文
 - [Harness Adapter：让模型更适配 Agent 的运行框架](<https://huggingface.co/blog/harness-adapters-at-scale>) · 2026-11-20 · 仅原文
 - [llama.cpp v1.0.0：为本地 AI 生态打基础](<https://huggingface.co/blog/ggml-org/llama-cpp-v1>) · 2026-11-13 · 仅原文
 - [Hugging Face 中的决策模型](content/Hugging%20Face/%E5%AE%98%E6%96%B9/2026-11-10_Hugging%20Face%20%E4%B8%AD%E7%9A%84%E5%86%B3%E7%AD%96%E6%A8%A1%E5%9E%8B.%E4%B8%AD%E6%96%87.md) · 2026-11-10 · 中文译文 · [原文](<https://huggingface.co/blog/decision>)
@@ -595,6 +632,7 @@
 
 #### Microsoft
 
+- [Azure 更新面向智能体的文档解析与内容理解](<https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/>) · 2026-12-11 · 仅原文
 - [用 vLLM、.NET 和 Aspire 部署开放模型](<https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/>) · 2026-12-09 · 仅原文
 - [Microsoft Foundry 支持托管 OpenCode 和 Pi 等编程框架](<https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/>) · 2026-12-08 · 仅原文
 - [Microsoft Agent Framework 收紧声明式工作流的出站请求](<https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/>) · 2026-12-08 · 仅原文
@@ -676,6 +714,8 @@
 
 #### Simon Willison
 
+- [Simon Willison 演示用 GraphQL 查询 Datasette 数据](<https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/>) · 2026-12-11 · 仅原文
+- [用 sqlite-utils 管理可重复的 SQLite 结构迁移](<https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/>) · 2026-12-10 · 仅原文
 - [Simon Willison 解析 dbshare.town 如何分享 SQLite 数据库](<https://simonwillison.net/2026/Dec/9/dbshare-town/>) · 2026-12-09 · 仅原文
 - [Simon Willison 演示 Datasette JSON API](<https://simonwillison.net/2026/Dec/8/the-datasette-json-api/>) · 2026-12-08 · 仅原文
 - [Simon Willison 用 Cohere Transcribe 2 做实时转写网页](<https://simonwillison.net/2026/Dec/7/transcribe-2/>) · 2026-12-07 · 仅原文
@@ -693,6 +733,10 @@
 
 ### 基础设施
 
+#### Allen Institute for AI
+
+- [Ai2 介绍在 Google Cloud TPU 上训练下一代 Olmo](<https://huggingface.co/blog/allenai/google-cloud-neurips>) · 2026-12-10 · 仅原文
+
 #### Anthropic
 
 - [通过 AWS AI Factories 在自己的数据中心运行 Claude](<https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories>) · 2026-12-02 · 仅原文
@@ -704,6 +748,9 @@
 
 #### AWS
 
+- [在 Amazon Bedrock 上预览部署 Claude Managed Agents](<https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/>) · 2026-12-11 · 仅原文
+- [SageMaker AI 接入 AWS Glue Data Catalog 和 AWS Context](<https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/>) · 2026-12-10 · 仅原文
+- [用 SageMaker AI 优化器加速训练数据准备](<https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/>) · 2026-12-10 · 仅原文
 - [Odyssey 在 AWS Blackwell GPU 上优化实时世界模型推理](<https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/>) · 2026-12-08 · 仅原文
 - [在 SageMaker AI 上使用大模型提示词缓存](<https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/>) · 2026-12-07 · 仅原文
 - [SageMaker Studio 接入 HyperPod EKS 的训练、部署和观测](<https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/>) · 2026-12-07 · 仅原文
@@ -726,6 +773,7 @@
 
 #### Cloudflare
 
+- [Cloudflare 开源 Rust 推理引擎 Infire](<https://blog.cloudflare.com/open-sourcing-infire/>) · 2026-12-11 · 仅原文
 - [Cloudflare 更新网站内容的 AI 发现入口](<https://blog.cloudflare.com/ai-discovery/>) · 2026-12-08 · 仅原文
 - [Cloudflare 如何把推理账单降低 68%](<https://blog.cloudflare.com/obsessive-inference-optimization/>) · 2026-10-19 · 仅原文
 
@@ -762,6 +810,7 @@
 
 #### Hugging Face
 
+- [从 Amazon S3 向 Hugging Face Buckets 流式迁移大规模数据](<https://huggingface.co/blog/hf-s3ream>) · 2026-12-11 · 仅原文
 - [Hugging Face Hub 启用抗量子 SSH 密钥交换](<https://huggingface.co/blog/ssh-post-quantum>) · 2026-12-08 · 仅原文
 - [在 AWS Trainium3 上用 LTX-2.5 生成有声视频](<https://huggingface.co/blog/video-trainium3>) · 2026-11-27 · 仅原文
 - [用单张 RTX PRO 6000 优化 Inkling 2 Mini 推理](<https://huggingface.co/blog/inkling-2-mini-inference-hillclimb>) · 2026-11-25 · 仅原文
@@ -783,6 +832,7 @@
 
 #### NVIDIA
 
+- [NVIDIA 用零售助手基准测量 Nemotron 推理成本与并发](<https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/>) · 2026-12-11 · 仅原文
 - [用 NCCL 运行时诊断排查 GPU 通信问题](<https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/>) · 2026-12-09 · 仅原文
 - [在 NVIDIA Rubin 与 Blackwell 上部署 Amazon Ergo](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>) · 2026-12-08 · 仅原文
 - [NVIDIA 如何检查分布式训练集群的 GPU 节点健康](<https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/>) · 2026-12-08 · 仅原文
@@ -812,6 +862,8 @@
 
 #### vLLM
 
+- [vLLM 为 ZAYA1.5-8B-Diffusion 实现单次前向的生成与验证](<https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion>) · 2026-12-10 · 仅原文
+- [vLLM 优化 Kimi K3.1 Pro 在 NVIDIA Vera Rubin 上的推理](<https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin>) · 2026-12-10 · 仅原文
 - [NVIDIA NIM 如何用 vLLM 打包开放模型推理配置](<https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference>) · 2026-12-09 · 仅原文
 - [vLLM v0.35.0 扩展模型与硬件推理支持](<https://github.com/vllm-project/vllm/releases/tag/v0.35.0>) · 2026-12-08 · 仅原文
 - [vLLM-Omni 用 MixFusion 合批不同分辨率的扩散请求](<https://vllm.ai/blog/2026-12-07-mixfusion>) · 2026-12-07 · 仅原文
@@ -837,6 +889,8 @@
 
 #### Anthropic
 
+- [Anthropic 讨论 AI 时代如何提升组织的防御能力](<https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition>) · 2026-12-11 · 仅原文
+- [Anthropic 更新对模型对齐与 AI 研发能力的风险评估](<https://www.anthropic.com/news/risk-report-updates>) · 2026-12-10 · 仅原文
 - [Claude Enterprise 支持 Microsoft Purview 敏感度标签](<https://claude.com/resources/articles/microsoft-purview-sensitivity-labels>) · 2026-12-09 · 仅原文
 - [Anthropic 更新密码分析相关的使用政策与防护](<https://claude.com/changelog/cyber-safeguards-cryptanalysis>) · 2026-12-08 · 仅原文
 - [Anthropic 公开预训练损失数据并讨论如何追踪前沿模型进展](<https://www.anthropic.com/research/measuring-capabilities-pacing-frontier>) · 2026-12-04 · 仅原文
@@ -906,11 +960,14 @@
 
 #### Apple
 
+- [ASTRA-bench 评测智能体如何用个人上下文规划与操作](<https://machinelearning.apple.com/research/astra-bench>) · 2026-12-10 · 仅原文
 - [语言模型对齐的理论界限](<https://machinelearning.apple.com/research/theoretical-limits-alignment>) · 2026-11-12 · 仅原文
 - [评估评估者：用 LLM 裁判衡量个性化写作风格](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) · 2026-11-10 · 仅原文
 
 #### AWS
 
+- [Hyland 与 AWS 如何把智能体审批转化为运行时约束](<https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/>) · 2026-12-10 · 仅原文
+- [用 AgentCore 的持续分析追踪智能体故障](<https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/>) · 2026-12-10 · 仅原文
 - [用 Bedrock Automated Reasoning 核对从政策文档生成的规则](<https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/>) · 2026-12-07 · 仅原文
 - [为大规模文档抽取建立自动评测流程](<https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
 - [在 AgentCore 工具网关实施内容安全规则](<https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/>) · 2026-12-07 · 仅原文
@@ -946,6 +1003,7 @@
 
 #### Google
 
+- [SynthID Detector 增加对 C2PA 内容凭证的检查](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/>) · 2026-12-10 · 仅原文
 - [Google 用长期模拟评测健康智能体](<https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/>) · 2026-12-07 · 仅原文
 - [用 Agent Anomaly Detection 识别异常 Token 消耗](<https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/>) · 2026-12-03 · 仅原文
 - [用可验证任务评估大语言模型的社交推理](<https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/>) · 2026-11-25 · 仅原文
@@ -958,6 +1016,7 @@
 
 #### Hugging Face
 
+- [为欧盟 AI 办公室的有害操纵评测提供标准化报告](<https://huggingface.co/blog/evaleval-eu-ai-office>) · 2026-12-10 · 仅原文
 - [recall-eval 评测智能体能否从历史对话找回答案](<https://huggingface.co/blog/recall-eval>) · 2026-12-09 · 仅原文
 - [Voice Code Bench 纳入开放语音识别榜单](<https://huggingface.co/blog/voice-code-bench>) · 2026-12-02 · 仅原文
 - [在 Hugging Face Hub 上运行长任务智能体评测](<https://huggingface.co/blog/agent-evals-on-the-hub>) · 2026-11-28 · 仅原文
@@ -969,6 +1028,10 @@
 - [为什么 Agent 治理要从可观测性开始](<https://www.langchain.com/blog/agent-governance-observability>) · 2026-11-19 · 仅原文
 - [LangSmith：按任务结果统计编码 Agent 的开销](<https://www.langchain.com/blog/langsmith-coding-agents-roi>) · 2026-11-18 · 仅原文
 - [用 LangSmith 的数据控制保护追踪中的敏感信息](<https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith>) · 2026-11-17 · 仅原文
+
+#### LeagueLabs
+
+- [在 NeurIPS 嘈杂环境中测试 Cohere Transcribe 2](<https://huggingface.co/blog/LeagueLabs/stress-testing-cohere-transcribe-2-neurips>) · 2026-12-10 · 仅原文
 
 #### Microsoft
 
@@ -990,11 +1053,13 @@
 
 #### NVIDIA
 
+- [如何使用 NVIDIA Halos SAFE 评估智能汽车行为和安全性能](<https://developer.nvidia.cn/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/>) · 2026-12-10 · 官方中文版 · [原文](<https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/>)
 - [AutoFA 如何从评测结果中归纳模型失败模式](<https://huggingface.co/blog/nvidia/autofa>) · 2026-11-30 · 仅原文
 - [NVIDIA Vera Rubin NVL72 的 MLPerf Agent 推理测试](<https://developer.nvidia.cn/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/>) · 2026-11-16 · 官方中文版 · [原文](<https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/>)
 
 #### OpenAI
 
+- [OpenAI 用 Audio Understanding 评测和调校 GPT-Live 对话](<https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding>) · 2026-12-11 · 仅原文
 - [OpenAI 与 Moonshot 合作改进早期暴力风险干预](<https://openai.com/index/violence-interventions-in-chatgpt/>) · 2026-12-09 · 仅原文
 - [OpenAI 公布 AI 用水与用电的测算方法](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>) · 2026-12-09 · 仅原文
 - [OpenAI 探讨如何协调关键漏洞的通报与修复](<https://openai.com/index/vulnerability-response-with-ai/>) · 2026-12-08 · 仅原文
@@ -1028,19 +1093,24 @@
 
 #### Anthropic
 
+- [Claude Enterprise 公测项目标签管理 API](<https://claude.com/changelog/project-tags-admin-api-beta>) · 2026-12-10 · 仅原文
+- [Claude Duet 结束研究预览并扩大开放](<https://claude.com/resources/articles/claude-duet-waitlist-lifted>) · 2026-12-10 · 仅原文
 - [Claude Enterprise 正式开放 Security Center](<https://claude.com/changelog/security-center-is-generally-available>) · 2026-12-09 · 仅原文
+- [Claude Admin API 支持管理企业连接器申请](<https://claude.com/changelog/admins-can-now-audit-connectors>) · 2026-12-09 · 仅原文
 - [统一版 Claude 支持客户自管加密密钥](<https://claude.com/changelog/unified-claude-works-with-cmek>) · 2026-12-09 · 仅原文
 - [Claude Admin API 公测 IP 允许列表管理](<https://claude.com/changelog/ip-allowlist-api-beta>) · 2026-12-09 · 仅原文
 - [Claude 调整旧版 Microsoft 365 连接器的写入默认设置](<https://claude.com/changelog/microsoft-365-write-tools-turning-on>) · 2026-12-09 · 仅原文
 - [Claude Explore 让团队发现和复用同事共享的 Artifacts](<https://claude.com/resources/articles/explore-artifacts>) · 2026-12-09 · 仅原文
 - [Claude 接入 Intuit QuickBooks 财务平台](<https://claude.com/resources/articles/intuit-quickbooks-in-claude>) · 2026-12-08 · 仅原文
 - [Claude Tag 在 Slack 正式上线](<https://claude.com/resources/articles/claude-tag-generally-available-in-slack>) · 2026-12-08 · 仅原文
+- [Claude Cowork 的定时运行纳入自定义数据留存设置](<https://claude.com/changelog/retention-covers-scheduled-task-runs>) · 2026-12-08 · 仅原文
 - [Claude 的集中管理正式支持多个身份提供方](<https://claude.com/changelog/centralized-management-is-generally-available>) · 2026-12-08 · 仅原文
 - [Claude Tag 支持只读访问 GitHub 仓库](<https://claude.com/changelog/claude-tag-read-only-github-access>) · 2026-12-07 · 仅原文
 - [Claude Managed Agents 在 Amazon Bedrock 上开放公测](<https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock>) · 2026-12-02 · 仅原文
 - [Claude 支持 Apple Watch](<https://claude.com/changelog/claude-comes-to-apple-watch>) · 2026-12-01 · 仅原文
 - [Claude Design 并入 Claude](<https://claude.com/changelog/claude-design-has-moved-into-claude>) · 2026-12-01 · 仅原文
 - [Claude 项目向 Team 和 Enterprise 计划开放测试](<https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise>) · 2026-11-30 · 仅原文
+- [Claude Code 云会话开始试点使用本地工具](<https://claude.com/changelog/local-folders-in-cloud-sessions>) · 2026-11-30 · 仅原文
 - [将 Claude Artifacts 安装为 Mac 和 Windows 应用](<https://claude.com/resources/articles/install-as-app>) · 2026-11-24 · 仅原文
 - [推出 Claude Ship](<https://claude.com/resources/articles/introducing-claude-ship>) · 2026-11-23 · 仅原文
 - [KPMG 如何在使用 AI 时保护客户数据](<https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data>) · 2026-11-23 · 仅原文
@@ -1108,6 +1178,7 @@
 
 #### AWS
 
+- [GUESS 用 Amazon Bedrock 构建可购物的穿搭建议](<https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/>) · 2026-12-10 · 仅原文
 - [AWS 在 re:Invent 发布 Amazon Ergo 与智能体治理更新](<https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/>) · 2026-12-01 · 仅原文
 - [Amazon Bedrock 推出 Trusted Access API](<https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/>) · 2026-11-23 · 仅原文
 - [AWS Quick 接入 Meta 广告](<https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/>) · 2026-11-21 · 仅原文
@@ -1142,6 +1213,7 @@
 
 #### Google
 
+- [Google Search Live 在语音对话中加入可视化回答](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/>) · 2026-12-10 · 仅原文
 - [Google 与南非合作试点面向政策研究的 AI 助手](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>) · 2026-12-09 · 仅原文
 - [Google AI Ultra 可用于部分第三方编程智能体](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>) · 2026-12-09 · 仅原文
 - [Google Antigravity 接入 Eclipse IDE](<https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/>) · 2026-12-03 · 仅原文
@@ -1162,6 +1234,8 @@
 
 #### Kimi
 
+- [Kimi Code CLI 2.10.0 更新会话索引](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0>) · 2026-12-10 · 仅原文
+- [Kimi Code Desktop 1.7.0 增加会话历史导航](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0>) · 2026-12-10 · 仅原文
 - [Kimi Code CLI 2.9.1 修复工具调用与服务端兼容性问题](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.1>) · 2026-12-07 · 仅原文
 - [Kimi Code Desktop 1.6.0 支持切换个人与企业工作区](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0>) · 2026-12-03 · 仅原文
 - [Kimi Code CLI 2.9.0 新增工作区切换与会话恢复提示](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.0>) · 2026-12-03 · 仅原文
@@ -1235,6 +1309,8 @@
 
 #### Qwen
 
+- [Qwen Code 周报：定时任务一次发到多个频道，PR 状态一眼看清，扩展按工作区用不同版本](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-10/>) · 2026-12-10 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-10/>)
+- [Qwen Code v0.29.9 新增磁盘空间提示并调整会话排序](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9>) · 2026-12-10 · 仅原文
 - [Qwen Code v0.29.8 改进 PR 跟进与工作区版本管理](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8>) · 2026-12-09 · 仅原文
 - [Qwen Code v0.29.7 更新 ACP 接口与托管 Hook](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7>) · 2026-12-08 · 仅原文
 - [Qwen Code v0.29.6 改善托管会话与子智能体轮次限制](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6>) · 2026-12-07 · 仅原文
@@ -1293,6 +1369,7 @@
 
 #### Drew Breunig
 
+- [Drew Breunig 讨论 AI 进步中变化较慢的部分](<https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html>) · 2026-12-10 · 仅原文
 - [AI 产品的开发者为何开始成为公司的公共面孔](<https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html>) · 2026-12-02 · 仅原文
 - [为什么 AI 的主动操作会被解读为破坏](<https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html>) · 2026-11-27 · 仅原文
 - [使用 AI 时如何保留人的创造力](<https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html>) · 2026-11-24 · 仅原文

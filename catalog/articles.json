@@ -2361,6 +2361,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "2bff7f712b977880",
+    "company": "独立作者",
+    "title": "Partial Credit: open models that tell when a source only partly supports a claim",
+    "url": "https://huggingface.co/blog/Rockerleo/partial-credit",
+    "date": "2026-12-13",
+    "topic": "evaluation",
+    "title_zh": "Partial Credit 评测引文是否只支持主张的一部分",
+    "original_language": "en",
+    "description": "研究如何让模型区分完全支持、部分支持和不支持，并同时返回对应的证据句。",
+    "author": [
+      "Rockerleo",
+      "Ananya Bhattacharya"
+    ],
+    "added_on": "2026-12-14"
+  },
+  {
     "article_id": "2c863d90fb165ef5",
     "company": "OpenAI",
     "title": "What are Diffusion Models?",
@@ -4260,6 +4276,18 @@
       "scalyvladimir"
     ],
     "added_on": "2026-11-28"
+  },
+  {
+    "article_id": "4b5cc37c6aa22414",
+    "company": "Anthropic",
+    "title": "Also shipped this week: December 7–11",
+    "url": "https://claude.com/changelog/also-shipped-december-7-2026",
+    "date": "2026-12-11",
+    "topic": "products",
+    "title_zh": "Claude Code 支持恢复停止的工作流并增强沙箱管理",
+    "original_language": "en",
+    "description": "梳理恢复误清除的会话和停止的工作流，以及管理员能配置的沙箱与第三方云权限。",
+    "added_on": "2026-12-14"
   },
   {
     "article_id": "4ba107b71a0707f9",
@@ -7615,6 +7643,19 @@
     "description": "介绍新的运行框架，比较迁移前后的任务完成情况，并梳理界面中的功能变化。",
     "author": "Dalia Abo Sheasha",
     "added_on": "2026-12-06"
+  },
+  {
+    "article_id": "809d5ea15c65ed5e",
+    "company": "独立作者",
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "date": "2026-12-12",
+    "topic": "engineering",
+    "title_zh": "为 Datasette 接入 Bluesky 登录并配置权限",
+    "original_language": "en",
+    "description": "通过作者演示了解 AT Protocol 登录和 Datasette 权限如何配合。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-14"
   },
   {
     "article_id": "80cba603e0326f26",
@@ -11479,6 +11520,19 @@
     "added_on": "2026-12-07"
   },
   {
+    "article_id": "bdc4caaf08bc9b9b",
+    "company": "独立作者",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "date": "2026-12-09",
+    "topic": "engineering",
+    "title_zh": "在 Datasette 里用本地 Qwen 分析数据并搭建界面",
+    "original_language": "en",
+    "description": "用作者开发的插件运行本地模型，查看如何离线查询数据和生成自定义仪表板。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-14"
+  },
+  {
     "article_id": "bdc7b775ab8d2106",
     "company": "Anthropic",
     "title": "Donating Agent Skills to the Agentic AI Foundation",
@@ -14009,6 +14063,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "e778e8e8502a35e8",
+    "company": "独立作者",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "date": "2026-12-13",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 实测 GPT-6.3 Astra 制作动画和 3D 模型",
+    "original_language": "en",
+    "description": "通过作者的实际生成样例了解模型如何用代码制作动画、游戏原型和 Blender 场景。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-14"
+  },
+  {
     "article_id": "e7adf90ab336d579",
     "company": "OpenAI",
     "title": "Some Math behind Neural Tangent Kernel",
@@ -14209,6 +14276,18 @@
     "topic": "products",
     "title_zh": "隆重推出 Claude Haiku 4.5",
     "chinese_archived": true
+  },
+  {
+    "article_id": "e9ae2e114f93c366",
+    "company": "Qwen",
+    "title": "Release v0.30.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+    "date": "2026-12-13",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.30.0 更新会话并发和工作树隔离",
+    "original_language": "en",
+    "description": "查看多 ACP 进程分担会话、Web Shell 流式搜索、钩子恢复和子会话工作树支持。",
+    "added_on": "2026-12-14"
   },
   {
     "article_id": "ea2c82fd05e2cab5",

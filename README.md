@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1227 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1233 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -728,8 +728,11 @@
 
 #### Simon Willison
 
+- [Simon Willison 实测 GPT-6.3 Astra 制作动画和 3D 模型](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>) · 2026-12-13 · 仅原文
+- [为 Datasette 接入 Bluesky 登录并配置权限](<https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/>) · 2026-12-12 · 仅原文
 - [Simon Willison 演示用 GraphQL 查询 Datasette 数据](<https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/>) · 2026-12-11 · 仅原文
 - [用 sqlite-utils 管理可重复的 SQLite 结构迁移](<https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/>) · 2026-12-10 · 仅原文
+- [在 Datasette 里用本地 Qwen 分析数据并搭建界面](<https://simonwillison.net/2026/Dec/9/running-local-llms/>) · 2026-12-09 · 仅原文
 - [Simon Willison 解析 dbshare.town 如何分享 SQLite 数据库](<https://simonwillison.net/2026/Dec/9/dbshare-town/>) · 2026-12-09 · 仅原文
 - [Simon Willison 演示 Datasette JSON API](<https://simonwillison.net/2026/Dec/8/the-datasette-json-api/>) · 2026-12-08 · 仅原文
 - [Simon Willison 用 Cohere Transcribe 2 做实时转写网页](<https://simonwillison.net/2026/Dec/7/transcribe-2/>) · 2026-12-07 · 仅原文
@@ -1104,6 +1107,10 @@
 - [保护前沿模型训练环境](content/OpenAI/%E5%AE%98%E6%96%B9/2026-10-23_%E4%BF%9D%E6%8A%A4%E5%89%8D%E6%B2%BF%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E7%8E%AF%E5%A2%83.%E4%B8%AD%E6%96%87.md) · 2026-10-23 · 中文译文 · [原文](<https://openai.com/index/securing-our-frontier-model-training-environment/>)
 - [Patch the Planet：协调应对 Agent 发现的重大漏洞](content/OpenAI/%E5%AE%98%E6%96%B9/2026-10-21_Patch%20the%20Planet%EF%BC%9A%E5%8D%8F%E8%B0%83%E5%BA%94%E5%AF%B9%20Agent%20%E5%8F%91%E7%8E%B0%E7%9A%84%E9%87%8D%E5%A4%A7%E6%BC%8F%E6%B4%9E.%E4%B8%AD%E6%96%87.md) · 2026-10-21 · 中文译文 · [原文](<https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/>)
 
+#### Rockerleo、Ananya Bhattacharya
+
+- [Partial Credit 评测引文是否只支持主张的一部分](<https://huggingface.co/blog/Rockerleo/partial-credit>) · 2026-12-13 · 仅原文
+
 #### ServiceNow AI
 
 - [EVA-Bench 扩展到多语言语音智能体评测](<https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual>) · 2026-12-02 · 仅原文
@@ -1112,6 +1119,7 @@
 
 #### Anthropic
 
+- [Claude Code 支持恢复停止的工作流并增强沙箱管理](<https://claude.com/changelog/also-shipped-december-7-2026>) · 2026-12-11 · 仅原文
 - [Claude Cowork 的 Dispatch 功能退役](<https://claude.com/changelog/dispatch-is-now-retired>) · 2026-12-11 · 仅原文
 - [Claude Enterprise 公测项目标签管理 API](<https://claude.com/changelog/project-tags-admin-api-beta>) · 2026-12-10 · 仅原文
 - [Claude Duet 结束研究预览并扩大开放](<https://claude.com/resources/articles/claude-duet-waitlist-lifted>) · 2026-12-10 · 仅原文
@@ -1331,6 +1339,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.30.0 更新会话并发和工作树隔离](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0>) · 2026-12-13 · 仅原文
 - [Qwen Code v0.29.10 优先展示活跃 PR 并支持置顶提示词](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10>) · 2026-12-12 · 仅原文
 - [Qwen Code 周报：定时任务一次发到多个频道，PR 状态一眼看清，扩展按工作区用不同版本](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-10/>) · 2026-12-10 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-10/>)
 - [Qwen Code v0.29.9 新增磁盘空间提示并调整会话排序](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9>) · 2026-12-10 · 仅原文

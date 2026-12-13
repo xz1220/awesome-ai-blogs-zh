@@ -926,6 +926,22 @@
     "chinese_url": "https://openai.com/zh-Hans-CN/index/unlocking-the-codex-harness/"
   },
   {
+    "article_id": "1042ab6f57c0753e",
+    "company": "TurinTech",
+    "title": "Artemis-Decision-9B: Picking the Best Decision Model for Software Optimization",
+    "url": "https://huggingface.co/blog/turintech/artemis-decision",
+    "date": "2026-12-09",
+    "topic": "research",
+    "title_zh": "Artemis-Decision-9B 为软件性能优化选择方案",
+    "original_language": "en",
+    "description": "介绍团队如何定义和评测优化决策，并训练小模型来选择候选方案。",
+    "author": [
+      "Paul Brookes",
+      "Dorian Donaj Magasic"
+    ],
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "10d2162787d225eb",
     "company": "Hugging Face",
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -1124,6 +1140,25 @@
     "author": "Qwen Team",
     "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-05/",
     "added_on": "2026-11-28"
+  },
+  {
+    "article_id": "14b794ddb8327f94",
+    "company": "LangChain",
+    "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
+    "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+    "date": "2026-12-11",
+    "topic": "evaluation",
+    "title_zh": "Expedia Group 如何用 LangSmith 评测智能体产品",
+    "original_language": "en",
+    "description": "介绍如何为旅行规划、预订支持等任务定义评测，并把测试接到产品迭代过程。",
+    "author": [
+      "Mani Najmabadi",
+      "Niloofar Safi Samghabadi",
+      "Danny Godbout",
+      "Rajesh Kumar Gupta",
+      "Lakshminarayan Gupta"
+    ],
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "14dfeb9efb8e1015",
@@ -1407,6 +1442,18 @@
     "topic": "research",
     "title_zh": "AI 模型在仿真网络靶场上展现出更强的漏洞发现与利用能力",
     "chinese_archived": true
+  },
+  {
+    "article_id": "19ccfa41d6beaa0a",
+    "company": "Anthropic",
+    "title": "Dispatch in Claude Cowork is now retired",
+    "url": "https://claude.com/changelog/dispatch-is-now-retired",
+    "date": "2026-12-11",
+    "topic": "products",
+    "title_zh": "Claude Cowork 的 Dispatch 功能退役",
+    "original_language": "en",
+    "description": "说明受影响的功能和从 Claude Desktop 保存已有 Dispatch 数据的入口。",
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "19f28f0c0d925ff4",
@@ -3667,6 +3714,22 @@
     "added_on": "2026-12-06"
   },
   {
+    "article_id": "422aa625d2d27278",
+    "company": "Google",
+    "title": "From prompt to app: Build with Google Maps in AI Studio",
+    "url": "https://developers.googleblog.com/en/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
+    "date": "2026-11-09",
+    "topic": "engineering",
+    "title_zh": "用 Google AI Studio 为应用接入 Google Maps",
+    "original_language": "en",
+    "description": "介绍生成带地图的应用时如何组合地理位置数据、地图交互与其他应用功能。",
+    "author": [
+      "Abinaya Selvam",
+      "Mike Taylor-Cai"
+    ],
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "42468eb1c49ef4da",
     "company": "Anthropic",
     "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
@@ -4405,6 +4468,19 @@
     "topic": "archive",
     "title_zh": "金门大桥 Claude",
     "chinese_archived": true
+  },
+  {
+    "article_id": "50130f6190116ee7",
+    "company": "FINAL-Bench",
+    "title": "Darwin-35B-ZTC-ColdWeight: A 3B-Active Model That Knows When to Think Harder",
+    "url": "https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight",
+    "date": "2026-12-09",
+    "topic": "research",
+    "title_zh": "Darwin-35B-ZTC-ColdWeight 试验按置信度分配推理计算",
+    "original_language": "en",
+    "description": "介绍发布方如何用置信信号区分难易问题，并用测试比较不同计算预算下的结果。",
+    "author": "VIDRAFT_LAB",
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "5019b9256d83a04c",
@@ -5317,6 +5393,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "5e5811788185be42",
+    "company": "Anthropic",
+    "title": "Auto mode for custom tools in Claude Managed Agents",
+    "url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+    "date": "2026-12-09",
+    "topic": "products",
+    "title_zh": "Claude Managed Agents 为自定义工具公测自动权限模式",
+    "original_language": "en",
+    "description": "了解自定义工具如何使用权限策略，以及团队可以如何控制工具执行。",
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "5eb893081b000593",
     "company": "Anthropic",
     "title": "Apple’s Xcode now supports the Claude Agent SDK",
@@ -6054,6 +6142,18 @@
     "description": "通过消融实验区分额外循环对当前 Token 预测与对后续 Token 所用 KV 缓存的影响。",
     "author": "Xijie Gong",
     "added_on": "2026-11-25"
+  },
+  {
+    "article_id": "697bdb4187ed92c1",
+    "company": "Qwen",
+    "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
+    "url": "https://qwen.ai/blog?id=qwen-svg",
+    "date": "2026-12-09",
+    "topic": "research",
+    "title_zh": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
+    "original_language": "zh",
+    "description": "介绍如何用统一的代码表示组织图像、动作、文字与声音，并在浏览器中呈现生成结果。",
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "69d162e3003a2077",
@@ -7307,6 +7407,23 @@
     "original_language": "en",
     "description": "梳理标签如何用于 Microsoft 365 内容筛选、上传文件审核和 Compliance API。",
     "added_on": "2026-12-10"
+  },
+  {
+    "article_id": "7d06ef404ce7a899",
+    "company": "LangChain",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "date": "2026-12-12",
+    "topic": "engineering",
+    "title_zh": "LangChain 用 Robin 说明怎样把模型能力变成实际工作成果",
+    "original_language": "en",
+    "description": "从业务结果倒推任务和评测，再用运行记录发现智能体需要改进的地方。",
+    "author": [
+      "Sydney Runkle",
+      "Daniel Shea",
+      "Harrison Chase"
+    ],
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "7d5c43e3274406d0",
@@ -12218,6 +12335,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "ca5dd5255ab0b39d",
+    "company": "FINAL-Bench",
+    "title": "The Brain Teaching Challenge: How Would You Teach 1,024 Digital Neurons?",
+    "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+    "date": "2026-12-12",
+    "topic": "research",
+    "title_zh": "在数字神经元模拟中比较不同训练安排",
+    "original_language": "en",
+    "description": "用一个二选一任务检验练习顺序、复习时机和反馈强度对数字电路学习结果的影响。",
+    "author": "VIDRAFT_LAB",
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "cad960d3755d9e18",
     "company": "Apple",
     "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
@@ -13947,6 +14077,18 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "e875e55251a75c1b",
+    "company": "Qwen",
+    "title": "Release v0.29.10",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+    "date": "2026-12-12",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.29.10 优先展示活跃 PR 并支持置顶提示词",
+    "original_language": "en",
+    "description": "查看 Web Shell 的 PR 排序、常用提示词管理，以及工作区扩展默认配置的变化。",
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "e8797e15e047ac2c",
     "company": "AWS",
     "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
@@ -14631,6 +14773,19 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "f1023a2c11d98b72",
+    "company": "独立作者",
+    "title": "Any-Gram：迈向任意阶的统计语言模型",
+    "url": "https://kexue.fm/archives/12048",
+    "date": "2026-12-12",
+    "topic": "research",
+    "title_zh": "Any-Gram：迈向任意阶的统计语言模型",
+    "original_language": "zh",
+    "author": "苏剑林",
+    "description": "介绍一次训练后可按不同阶数使用的统计语言模型工具，并用实验比较它与分词器的关系。",
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "f114df2178f3f896",
     "company": "OpenAI",
     "title": "Expanding AI access for California’s public servants",
@@ -14915,6 +15070,19 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "f77a72c61c5a06ab",
+    "company": "Microsoft",
+    "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
+    "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
+    "date": "2026-11-11",
+    "topic": "engineering",
+    "title_zh": "Azure Content Understanding 如何为不同任务选择 GPT 模型",
+    "original_language": "en",
+    "description": "用文档、语音和视频分析任务说明怎样在模型准确性、延迟及成本之间做取舍。",
+    "author": "Joe Filcik",
+    "added_on": "2026-12-13"
+  },
+  {
     "article_id": "f7ac8eb11ad257e2",
     "company": "独立作者",
     "title": "从参数对称性到有效学习率",
@@ -14977,6 +15145,19 @@
     "original_language": "en",
     "description": "总结多 Agent 协调、信息共享、信任与失效模式。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "f8c453a209020327",
+    "company": "独立作者",
+    "title": "Teaching gpt-oss-20b to run a smart home safely",
+    "url": "https://huggingface.co/blog/rick00767/homeguard",
+    "date": "2026-12-09",
+    "topic": "evaluation",
+    "title_zh": "用模拟住宅评测 gpt-oss-20b 的智能家居操作",
+    "original_language": "en",
+    "description": "介绍如何搭建可复现的模拟环境、编写可检查的任务，并评估模型能否遵循设备操作约束。",
+    "author": "bhowmik",
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "f8c79ba1395ec20e",
@@ -15180,6 +15361,19 @@
     "title_zh": "目标检测入门 Part 2：CNN、DPM 与 Overfeat",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "fd91bcb301af6eeb",
+    "company": "Microsoft",
+    "title": "Frontier Tuning opens to more customers, with new tools for your teams",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/",
+    "date": "2026-11-18",
+    "topic": "products",
+    "title_zh": "Microsoft 扩大 Frontier Tuning 私有预览",
+    "original_language": "en",
+    "description": "用调优流程与客户案例说明团队如何用业务专家的标准优化智能体，并在部署前后评估表现。",
+    "author": "Ranveer Chandra",
+    "added_on": "2026-12-13"
   },
   {
     "article_id": "fd9b87df1fe1b911",

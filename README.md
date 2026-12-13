@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1213 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1227 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -243,7 +243,9 @@
 
 #### FINAL-Bench
 
+- [在数字神经元模拟中比较不同训练安排](<https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1>) · 2026-12-12 · 仅原文
 - [作者测试在 CPU 上运行量化后的 35B 推理模型](<https://huggingface.co/blog/FINAL-Bench/a-35b-reasoning-model-that-answers-on-a-plain-cpu>) · 2026-12-10 · 仅原文
+- [Darwin-35B-ZTC-ColdWeight 试验按置信度分配推理计算](<https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight>) · 2026-12-09 · 仅原文
 
 #### FineEnvs
 
@@ -395,6 +397,10 @@
 
 - [VisionPsy2 面向端侧的十亿参数以下视觉语言模型](<https://huggingface.co/blog/qvac/visionpsy2-blog>) · 2026-12-03 · 仅原文
 
+#### Qwen
+
+- [Qwen-SVG：以纯代码表示统一生成视觉、语言与音频](<https://qwen.ai/blog?id=qwen-svg>) · 2026-12-09 · 中文原文
+
 #### Salesforce
 
 - [Salesforce 发布语音理解与推理模型 SOV-Omni-1-Mini](<https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini>) · 2026-12-03 · 仅原文
@@ -417,6 +423,10 @@
 - [Mantic 如何用 Tinker 训练可扩展的预测 Agent](<https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/>) · 2026-11-24 · 仅原文
 - [端到端的 4 位训练](<https://thinkingmachines.ai/blog/end-to-end-4-bit-training/>) · 2026-11-13 · 仅原文
 
+#### TurinTech
+
+- [Artemis-Decision-9B 为软件性能优化选择方案](<https://huggingface.co/blog/turintech/artemis-decision>) · 2026-12-09 · 仅原文
+
 #### VIDRAFT_LAB
 
 - [ColdWeight 在外部事实库上测试模型问答](<https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a>) · 2026-12-05 · 仅原文
@@ -435,6 +445,7 @@
 
 #### 苏剑林
 
+- [Any-Gram：迈向任意阶的统计语言模型](<https://kexue.fm/archives/12048>) · 2026-12-12 · 中文原文
 - [如何让GDN2更稳定一些？（三）](<https://kexue.fm/archives/12045>) · 2026-12-10 · 中文原文
 - [最优截断阈值的Scaling Law](<https://kexue.fm/archives/12042>) · 2026-12-07 · 中文原文
 - [从子串到词：无监督分词的边界校准](<https://kexue.fm/archives/12036>) · 2026-12-04 · 中文原文
@@ -583,6 +594,7 @@
 - [Gemini API 推出工具检索](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/>) · 2026-11-19 · 仅原文
 - [用 Antigravity 的 /teamwork 功能推进科学与工程](<https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/>) · 2026-11-13 · 仅原文
 - [Google AI Edge Gallery 支持本地语音识别和合成](<https://developers.googleblog.com/en/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/>) · 2026-11-10 · 仅原文
+- [用 Google AI Studio 为应用接入 Google Maps](<https://developers.googleblog.com/en/from-prompt-to-app-build-with-google-maps-in-ai-studio/>) · 2026-11-09 · 仅原文
 - [用 A2UI 和 CopilotKit 构建智能体生成的交互界面](<https://developers.googleblog.com/en/build-generative-ui-apps-with-a2ui-copilotkit-agents/>) · 2026-10-29 · 仅原文
 
 #### Hugging Face
@@ -605,6 +617,7 @@
 
 #### LangChain
 
+- [LangChain 用 Robin 说明怎样把模型能力变成实际工作成果](<https://www.langchain.com/blog/second-frontier-of-intelligence>) · 2026-12-12 · 仅原文
 - [LangChain 如何构建持续运行的智能体](<https://www.langchain.com/blog/building-persistent-agents>) · 2026-12-08 · 仅原文
 - [工单如何帮助人与智能体协作](<https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents>) · 2026-12-06 · 仅原文
 - [用 LangSmith Engine 的 Goals 推进智能体改进](<https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine>) · 2026-12-03 · 仅原文
@@ -653,6 +666,7 @@
 - [Microsoft Foundry 更新企业浏览器自动化工具](<https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/>) · 2026-11-18 · 仅原文
 - [在 Foundry 为多套 Agent 复用工具](<https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/>) · 2026-11-18 · 仅原文
 - [GitHub Copilot 智能体与代码审查接入 Azure DevOps](<https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/>) · 2026-11-17 · 仅原文
+- [Azure Content Understanding 如何为不同任务选择 GPT 模型](<https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/>) · 2026-11-11 · 仅原文
 - [Microsoft Agent Framework for Go 的预配置 Agent](content/Microsoft/%E5%AE%98%E6%96%B9/2026-11-11_Microsoft%20Agent%20Framework%20for%20Go%20%E7%9A%84%E9%A2%84%E9%85%8D%E7%BD%AE%20Agent.%E4%B8%AD%E6%96%87.md) · 2026-11-11 · 中文译文 · [原文](<https://devblogs.microsoft.com/go/preconfigured-agents-with-microsoft-agent-framework-for-go/>)
 - [Visual Studio 将 Copilot Chat 迁移到 Copilot SDK](<https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/>) · 2026-11-10 · 仅原文
 - [何时用 Azure Content Understanding 的智能体模式分析文档](<https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/>) · 2026-11-09 · 仅原文
@@ -977,6 +991,10 @@
 - [渣打银行集团自动化生成式 AI 风险评估的实践](<https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/>) · 2026-11-20 · 仅原文
 - [用 AgentCore Gateway 保护 Agent 工具调用中的敏感数据](<https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway/>) · 2026-11-19 · 仅原文
 
+#### bhowmik
+
+- [用模拟住宅评测 gpt-oss-20b 的智能家居操作](<https://huggingface.co/blog/rick00767/homeguard>) · 2026-12-09 · 仅原文
+
 #### Cloudflare
 
 - [Cloudflare 评估格密码新研究的实际影响](<https://blog.cloudflare.com/pq-is-still-safe/>) · 2026-12-01 · 仅原文
@@ -1024,6 +1042,7 @@
 
 #### LangChain
 
+- [Expedia Group 如何用 LangSmith 评测智能体产品](<https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group>) · 2026-12-11 · 仅原文
 - [LangChain 如何用 LangSmith 支持 ISO/IEC 42001 认证](<https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith>) · 2026-11-24 · 仅原文
 - [为什么 Agent 治理要从可观测性开始](<https://www.langchain.com/blog/agent-governance-observability>) · 2026-11-19 · 仅原文
 - [LangSmith：按任务结果统计编码 Agent 的开销](<https://www.langchain.com/blog/langsmith-coding-agents-roi>) · 2026-11-18 · 仅原文
@@ -1093,12 +1112,14 @@
 
 #### Anthropic
 
+- [Claude Cowork 的 Dispatch 功能退役](<https://claude.com/changelog/dispatch-is-now-retired>) · 2026-12-11 · 仅原文
 - [Claude Enterprise 公测项目标签管理 API](<https://claude.com/changelog/project-tags-admin-api-beta>) · 2026-12-10 · 仅原文
 - [Claude Duet 结束研究预览并扩大开放](<https://claude.com/resources/articles/claude-duet-waitlist-lifted>) · 2026-12-10 · 仅原文
 - [Claude Enterprise 正式开放 Security Center](<https://claude.com/changelog/security-center-is-generally-available>) · 2026-12-09 · 仅原文
 - [Claude Admin API 支持管理企业连接器申请](<https://claude.com/changelog/admins-can-now-audit-connectors>) · 2026-12-09 · 仅原文
 - [统一版 Claude 支持客户自管加密密钥](<https://claude.com/changelog/unified-claude-works-with-cmek>) · 2026-12-09 · 仅原文
 - [Claude Admin API 公测 IP 允许列表管理](<https://claude.com/changelog/ip-allowlist-api-beta>) · 2026-12-09 · 仅原文
+- [Claude Managed Agents 为自定义工具公测自动权限模式](<https://claude.com/changelog/auto-mode-for-custom-tools>) · 2026-12-09 · 仅原文
 - [Claude 调整旧版 Microsoft 365 连接器的写入默认设置](<https://claude.com/changelog/microsoft-365-write-tools-turning-on>) · 2026-12-09 · 仅原文
 - [Claude Explore 让团队发现和复用同事共享的 Artifacts](<https://claude.com/resources/articles/explore-artifacts>) · 2026-12-09 · 仅原文
 - [Claude 接入 Intuit QuickBooks 财务平台](<https://claude.com/resources/articles/intuit-quickbooks-in-claude>) · 2026-12-08 · 仅原文
@@ -1266,6 +1287,7 @@
 - [Visual Studio 11 月更新带来新 Copilot Chat 和评审分组](<https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/>) · 2026-11-24 · 仅原文
 - [Copilot 代码审查在 Azure Repos 正式可用](<https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/>) · 2026-11-20 · 仅原文
 - [GitHub Copilot 应用与 Azure DevOps 集成进入公测](<https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/>) · 2026-11-19 · 仅原文
+- [Microsoft 扩大 Frontier Tuning 私有预览](<https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/>) · 2026-11-18 · 仅原文
 - [Microsoft Foundry Agent Service 的 Ignite 2026 更新](<https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/>) · 2026-11-18 · 仅原文
 - [Visual Studio 正式支持接入自有模型](<https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/>) · 2026-11-11 · 仅原文
 - [Azure AI Speech LLM 扩展语音转写语种](<https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026/>) · 2026-10-26 · 仅原文
@@ -1309,6 +1331,7 @@
 
 #### Qwen
 
+- [Qwen Code v0.29.10 优先展示活跃 PR 并支持置顶提示词](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10>) · 2026-12-12 · 仅原文
 - [Qwen Code 周报：定时任务一次发到多个频道，PR 状态一眼看清，扩展按工作区用不同版本](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-10/>) · 2026-12-10 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-10/>)
 - [Qwen Code v0.29.9 新增磁盘空间提示并调整会话排序](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9>) · 2026-12-10 · 仅原文
 - [Qwen Code v0.29.8 改进 PR 跟进与工作区版本管理](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8>) · 2026-12-09 · 仅原文

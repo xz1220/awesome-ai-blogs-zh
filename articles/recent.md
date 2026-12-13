@@ -1,12 +1,29 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-12 -->
+<!-- recent-as-of: 2026-12-13 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-06 至 2026-12-12（北京时间）** · **新增 198 篇**
+**2026-12-07 至 2026-12-13（北京时间）** · **新增 193 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-13
+
+- [Any-Gram：迈向任意阶的统计语言模型](<https://kexue.fm/archives/12048>) · 苏剑林 · 模型与研究 · 首发 2026-12-12 · 中文原文
+- [Qwen Code v0.29.10 优先展示活跃 PR 并支持置顶提示词](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10>) · Qwen · 产品与应用 · 首发 2026-12-12 · 仅原文
+- [在数字神经元模拟中比较不同训练安排](<https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1>) · FINAL-Bench · 模型与研究 · 首发 2026-12-12 · 仅原文
+- [LangChain 用 Robin 说明怎样把模型能力变成实际工作成果](<https://www.langchain.com/blog/second-frontier-of-intelligence>) · LangChain · 工程实践 · 首发 2026-12-12 · 仅原文
+- [Claude Cowork 的 Dispatch 功能退役](<https://claude.com/changelog/dispatch-is-now-retired>) · Anthropic · 产品与应用 · 首发 2026-12-11 · 仅原文
+- [Expedia Group 如何用 LangSmith 评测智能体产品](<https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group>) · LangChain · 评测与安全 · 首发 2026-12-11 · 仅原文
+- [用模拟住宅评测 gpt-oss-20b 的智能家居操作](<https://huggingface.co/blog/rick00767/homeguard>) · bhowmik · 评测与安全 · 首发 2026-12-09 · 仅原文
+- [Qwen-SVG：以纯代码表示统一生成视觉、语言与音频](<https://qwen.ai/blog?id=qwen-svg>) · Qwen · 模型与研究 · 首发 2026-12-09 · 中文原文
+- [Claude Managed Agents 为自定义工具公测自动权限模式](<https://claude.com/changelog/auto-mode-for-custom-tools>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
+- [Darwin-35B-ZTC-ColdWeight 试验按置信度分配推理计算](<https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight>) · FINAL-Bench · 模型与研究 · 首发 2026-12-09 · 仅原文
+- [Artemis-Decision-9B 为软件性能优化选择方案](<https://huggingface.co/blog/turintech/artemis-decision>) · TurinTech · 模型与研究 · 首发 2026-12-09 · 仅原文
+- [Microsoft 扩大 Frontier Tuning 私有预览](<https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/>) · Microsoft · 产品与应用 · 首发 2026-11-18 · 仅原文
+- [Azure Content Understanding 如何为不同任务选择 GPT 模型](<https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/>) · Microsoft · 工程实践 · 首发 2026-11-11 · 仅原文
+- [用 Google AI Studio 为应用接入 Google Maps](<https://developers.googleblog.com/en/from-prompt-to-app-build-with-google-maps-in-ai-studio/>) · Google · 工程实践 · 首发 2026-11-09 · 仅原文
 
 ## 2026-12-12
 
@@ -201,25 +218,3 @@
 - [用 A2UI 和 CopilotKit 构建智能体生成的交互界面](<https://developers.googleblog.com/en/build-generative-ui-apps-with-a2ui-copilotkit-agents/>) · Google · 工程实践 · 首发 2026-10-29 · 仅原文
 - [用 Agents CLI 跟踪智能体评测的变化](<https://developers.googleblog.com/en/hill-climbing-agent-quality-with-agents-cli-evaluation/>) · Google · 评测与安全 · 首发 2026-10-28 · 仅原文
 - [Google Play 服务的 LiteRT 支持 GPU 推理](<https://developers.googleblog.com/en/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/>) · Google · 基础设施 · 首发 2026-10-28 · 仅原文
-
-## 2026-12-06
-
-- [ColdWeight 在外部事实库上测试模型问答](<https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a>) · VIDRAFT_LAB · 模型与研究 · 首发 2026-12-05 · 仅原文
-- [MiniMax Research：Finance Last Exam —— 当金融 AI 面对真实的 MD 终审](<https://minimax.cn/blog/finance-last-exam>) · MiniMax · 评测与安全 · 首发 2026-12-05 · 官方中文版 · [原文](<https://www.minimax.io/blog/finance-last-exam>)
-- [OpenAI 与 Anthropic 就近期密码学发现发表联合声明](<https://openai.com/index/joint-statement-recent-advances-cryptography/>) · OpenAI · 评测与安全 · 首发 2026-12-05 · 仅原文
-- [用 Datasette Agent 探索 SQLite 数据并给图表添加说明](<https://simonwillison.net/2026/Dec/5/datasette-agent/>) · Simon Willison · 工程实践 · 首发 2026-12-05 · 仅原文
-- [PaddleOCR-VL-1.8 改进文档解析和多语种识别](<https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b>) · PaddlePaddle · 模型与研究 · 首发 2026-12-04 · 仅原文
-- [用 Terraform 管理 Claude Platform 资源](<https://claude.com/changelog/manage-claude-platform-with-terraform>) · Anthropic · 工程实践 · 首发 2026-12-03 · 仅原文
-- [Qwen Code 周报：Qwen 订阅账号可生图、听写，PR 可持续跟进，任务工作树共用项目记忆](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-03/>) · Qwen · 产品与应用 · 首发 2026-12-03 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-03/>)
-- [CoRe 联合学习图文理解与生成的上下文表征](<https://machinelearning.apple.com/research/core-contextual-representations>) · Apple · 模型与研究 · 首发 2026-12 · 仅原文
-- [用 AI 辅助开发重新评估跨平台应用框架](<https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/>) · Microsoft · 工程实践 · 首发 2026-11-20 · 仅原文
-- [跨智能体和模型验证 SPFx 1.24.1 开发技能](<https://devblogs.microsoft.com/microsoft365dev/spfx-dev-skills-for-spfx-1-24-1-tested-across-agents-and-models/>) · Microsoft · 评测与安全 · 首发 2026-11-18 · 仅原文
-- [Microsoft Foundry Dev Pack 提供多种智能体开发入口](<https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/>) · Microsoft · 工程实践 · 首发 2026-11-18 · 仅原文
-- [Microsoft Foundry Agent Service 的 Ignite 2026 更新](<https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/>) · Microsoft · 产品与应用 · 首发 2026-11-18 · 仅原文
-- [Microsoft Foundry 更新企业浏览器自动化工具](<https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/>) · Microsoft · 工程实践 · 首发 2026-11-18 · 仅原文
-- [Visual Studio 正式支持接入自有模型](<https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/>) · Microsoft · 产品与应用 · 首发 2026-11-11 · 仅原文
-- [Visual Studio 将 Copilot Chat 迁移到 Copilot SDK](<https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/>) · Microsoft · 工程实践 · 首发 2026-11-10 · 仅原文
-- [何时用 Azure Content Understanding 的智能体模式分析文档](<https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/>) · Microsoft · 工程实践 · 首发 2026-11-09 · 仅原文
-- [用 Foundry Local 和 Qwen3.8-27B 在本地运行编程智能体](<https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/>) · Microsoft · 工程实践 · 首发 2026-11-05 · 仅原文
-- [通过 NuGet 包分发智能体技能](<https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/>) · Microsoft · 工程实践 · 首发 2026-11-03 · 仅原文
-- [Azure AI Speech LLM 扩展语音转写语种](<https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026/>) · Microsoft · 产品与应用 · 首发 2026-10-26 · 仅原文

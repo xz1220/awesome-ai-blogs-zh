@@ -1,12 +1,55 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-16 -->
+<!-- recent-as-of: 2026-12-17 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-10 至 2026-12-16（北京时间）** · **新增 186 篇**
+**2026-12-11 至 2026-12-17（北京时间）** · **新增 196 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-17
+
+- [LangChain 发布智能体轨迹评测模型 raven-1](<https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories>) · LangChain · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [在 Gemini 平台上用 Harbor 评测沙箱智能体](<https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/>) · Google · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [MiniMax-M4 的 RL 与 MOPD 背后：3T 规模下大道至简的算法配方](<https://www.minimax.cn/blog/m4-rl-mopd>) · MiniMax · 模型与研究 · 首发 2026-12-16 · 官方中文版 · [原文](<https://www.minimax.io/blog/m4-rl-mopd>)
+- [Anthropic 重新审视 Claude Code 的实践建议](<https://claude.dev/blog/rethinking-claude-code-best-practices/>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Anthropic 与 Arm 推进 Model Hardware Standard](<https://www.anthropic.com/news/model-hardware-standard-arm>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Cohere 解释隔离网络中的 AI 部署及其局限](<https://cohere.com/blog/air-gapped-ai>) · Cohere · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Claude for Microsoft 365 更新 Outlook、Word 和 PowerPoint](<https://claude.com/resources/articles/claude-for-microsoft-365-enterprise>) · Anthropic · 产品与应用 · 首发 2026-12-16 · 仅原文
+- [Hugging Face 讨论开放模型与安全政策](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>) · Ian Reynolds、Irene Solaiman、Avijit Ghosh、Brigitte Tousignant · 独立观点 · 首发 2026-12-16 · 仅原文
+- [TikTok 用 vLLM-GR 部署 OneTrans 推荐模型](<https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving>) · vLLM · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Claude Code 团队怎样使用和维护 Artifacts](<https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Cohere 用例外处理衡量自动化后的人工工作量](<https://cohere.com/blog/ai-workflow-exceptions>) · Cohere · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [德国电信用 OpenAI 模型构建实时语音翻译助手](<https://openai.com/business/customer-stories/deutsche-telekom-iaw/>) · OpenAI · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Claude Enterprise 的 MCP 隧道正式开放](<https://claude.com/changelog/mcp-tunnels-is-generally-available>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [GitHub 用实际任务评测改进 Copilot 的表现](<https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/>) · GitHub · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [Claude Platform 正式支持 OpenTelemetry](<https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available>) · Anthropic · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Google 发布 Gemini Live 1 和 Gemini Live Duplex 1](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/>) · Google DeepMind · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [NVIDIA 用可验证的 OCI 包分发智能体技能](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/>) · NVIDIA · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [Claude 插件支持用 Claude 账号注册和连接](<https://claude.com/resources/articles/connect-plugins-with-claude-account>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Claude API 的 Rust SDK 开放公测](<https://claude.com/changelog/rust-sdk-for-claude-api>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [使用第三方云的 Claude Desktop 支持经托管 MCP 传文件](<https://claude.com/changelog/desktop-3p-mcp-file-transfers>) · Anthropic · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Cloudflare Radar 回顾 2026 年互联网流量与 AI 爬虫](<https://blog.cloudflare.com/radar-2026-year-in-review/>) · Cloudflare · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [Prosus 蒸馏面向推送和首页推荐的 9B 电商模型](<https://huggingface.co/blog/ProsusAI/commerce-model-distillation>) · Prosus AI · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [用 vLLM 在 AMD MI355X 上扩展 Kimi K3.1 Pro 推理](<https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x>) · vLLM · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Microsoft 总结让智能体进入团队工作流的 Ignite 技术更新](<https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team/>) · Microsoft · 工程实践 · 首发 2026-12-16 · 仅原文
+- [PhotoPeel 将照片分解为可编辑的图层](<https://machinelearning.apple.com/research/photopeel-layer-decomposition>) · Apple · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [用 AWS Quick 和 Listen Labs 串起客户研究流程](<https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/>) · AWS · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Brex 如何试用 Daybreak，加快安全审查](<https://openai.com/zh-Hans-CN/business/customer-stories/brex-daybreak-security-reviews/>) · OpenAI · 评测与安全 · 首发 2026-12-16 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews/>)
+- [LangChain 如何训练 raven-1 评测百万 token 的智能体轨迹](<https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories>) · LangChain · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [Google Earth AI 探索如何辅助公共卫生预警](<https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/>) · Google · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [Hugging Face Tokenizers 1.0 正式发布](<https://huggingface.co/blog/tokenizers-v1-release>) · Hugging Face · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Cohere Parse 5.1 更新多语种文档解析](<https://cohere.com/blog/parse-5-1>) · Cohere · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [AWS 讨论企业智能体如何落实分层权限控制](<https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/>) · AWS · 评测与安全 · 首发 2026-12-16 · 仅原文
+- [用 NVIDIA Jetson 在端侧运行开放模型](<https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/>) · NVIDIA · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Java ADK 2.0 支持图编排的 JVM 智能体](<https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/>) · Google · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Cloudflare 分析重复抓取造成的开销](<https://blog.cloudflare.com/crawler-waste-freshness/>) · Cloudflare · 基础设施 · 首发 2026-12-16 · 仅原文
+- [Claude Desktop 的第三方云版本正式支持 Design 和 Slides](<https://claude.com/changelog/design-and-slides-desktop-3p-generally-available>) · Anthropic · 产品与应用 · 首发 2026-12-15 · 仅原文
+- [在 NVIDIA GPU 和 Atlas 950 上核对 DeepSeek V4.1 Flash 输出一致性](<https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41>) · vLLM · 基础设施 · 首发 2026-12-15 · 仅原文
+- [用 Fly Sprites 为 Datasette Agent 提供隔离的代码执行环境](<https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/>) · Simon Willison · 工程实践 · 首发 2026-12-15 · 仅原文
+- [Microsoft 更新 Foundry Local 与 ONNX Runtime 仓库组织](<https://devblogs.microsoft.com/foundry/foundry-local-repository-update/>) · Microsoft · 基础设施 · 首发 2026-12-15 · 仅原文
+- [Claude Docs 的部分分享链接可供无账号读者打开](<https://claude.com/changelog/claude-docs-links-open-without-an-account>) · Anthropic · 产品与应用 · 首发 2026-12-14 · 仅原文
 
 ## 2026-12-16
 
@@ -178,36 +221,3 @@
 - [Claude Cowork 的定时运行纳入自定义数据留存设置](<https://claude.com/changelog/retention-covers-scheduled-task-runs>) · Anthropic · 产品与应用 · 首发 2026-12-08 · 仅原文
 - [Claude Code 的本地代码审查读取仓库 REVIEW.md](<https://claude.com/changelog/code-review-follows-review-md>) · Anthropic · 工程实践 · 首发 2026-11-30 · 仅原文
 - [Claude Code 云会话开始试点使用本地工具](<https://claude.com/changelog/local-folders-in-cloud-sessions>) · Anthropic · 产品与应用 · 首发 2026-11-30 · 仅原文
-
-## 2026-12-10
-
-- [Claude Enterprise 正式开放 Security Center](<https://claude.com/changelog/security-center-is-generally-available>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [马自达探索用 Astra 加快汽车设计迭代](<https://openai.com/index/mazda-openai-automotive-design-astra/>) · OpenAI · 工程实践 · 首发 2026-12-09 · 仅原文
-- [用 vLLM、.NET 和 Aspire 部署开放模型](<https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/>) · Microsoft · 工程实践 · 首发 2026-12-09 · 仅原文
-- [统一版 Claude 支持客户自管加密密钥](<https://claude.com/changelog/unified-claude-works-with-cmek>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [LangChain 发布 LangSmith Managed Agents](<https://www.langchain.com/blog/langsmith-managed-agents>) · LangChain · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Qwen Code v0.29.8 改进 PR 跟进与工作区版本管理](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8>) · Qwen · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Claude Admin API 公测 IP 允许列表管理](<https://claude.com/changelog/ip-allowlist-api-beta>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [OpenAI 与 Moonshot 合作改进早期暴力风险干预](<https://openai.com/index/violence-interventions-in-chatgpt/>) · OpenAI · 评测与安全 · 首发 2026-12-09 · 仅原文
-- [OpenAI 公布 AI 用水与用电的测算方法](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>) · OpenAI · 评测与安全 · 首发 2026-12-09 · 仅原文
-- [TensorFlow 2.22 发布并支持 Python 3.14](<https://developers.googleblog.com/whats-new-in-tensorflow-222/>) · Google · 基础设施 · 首发 2026-12-09 · 仅原文
-- [Thinking Machines Lab 公测 Tinker Serving](<https://thinkingmachines.ai/news/tinker-serving/>) · Thinking Machines Lab · 基础设施 · 首发 2026-12-09 · 仅原文
-- [Claude Enterprise 支持 Microsoft Purview 敏感度标签](<https://claude.com/resources/articles/microsoft-purview-sensitivity-labels>) · Anthropic · 评测与安全 · 首发 2026-12-09 · 仅原文
-- [用 Amazon Bedrock AgentCore 管理智能体支付授权](<https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/>) · AWS · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Google 与南非合作试点面向政策研究的 AI 助手](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/>) · Google · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [NVIDIA NIM 如何用 vLLM 打包开放模型推理配置](<https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference>) · vLLM · 基础设施 · 首发 2026-12-09 · 仅原文
-- [IBM CUGA 智能体可以在收到事件后恢复工作](<https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>) · IBM Research · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Anthropic 研究多智能体治理中的集体行动问题](<https://www.anthropic.com/research/multi-agent-governance>) · Anthropic · 模型与研究 · 首发 2026-12-09 · 仅原文
-- [Kotlin ADK 2.0 支持在 JVM 上编排图工作流](<https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/>) · Google · 工程实践 · 首发 2026-12-09 · 仅原文
-- [recall-eval 评测智能体能否从历史对话找回答案](<https://huggingface.co/blog/recall-eval>) · Hugging Face · 评测与安全 · 首发 2026-12-09 · 仅原文
-- [用 NCCL 运行时诊断排查 GPU 通信问题](<https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/>) · NVIDIA · 基础设施 · 首发 2026-12-09 · 仅原文
-- [Claude 调整旧版 Microsoft 365 连接器的写入默认设置](<https://claude.com/changelog/microsoft-365-write-tools-turning-on>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Claude Explore 让团队发现和复用同事共享的 Artifacts](<https://claude.com/resources/articles/explore-artifacts>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Google AI Ultra 可用于部分第三方编程智能体](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>) · Google · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Claude Managed Agents 支持异步工具调用](<https://claude.com/resources/articles/async-tools>) · Anthropic · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Simon Willison 解析 dbshare.town 如何分享 SQLite 数据库](<https://simonwillison.net/2026/Dec/9/dbshare-town/>) · Simon Willison · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Simon Willison 演示 Datasette JSON API](<https://simonwillison.net/2026/Dec/8/the-datasette-json-api/>) · Simon Willison · 工程实践 · 首发 2026-12-08 · 仅原文
-- [Qwen Code v0.29.7 更新 ACP 接口与托管 Hook](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7>) · Qwen · 产品与应用 · 首发 2026-12-08 · 仅原文
-- [vLLM v0.35.0 扩展模型与硬件推理支持](<https://github.com/vllm-project/vllm/releases/tag/v0.35.0>) · vLLM · 基础设施 · 首发 2026-12-08 · 仅原文
-- [Claude 的集中管理正式支持多个身份提供方](<https://claude.com/changelog/centralized-management-is-generally-available>) · Anthropic · 产品与应用 · 首发 2026-12-08 · 仅原文
-- [Qwen Code v0.29.6 改善托管会话与子智能体轮次限制](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6>) · Qwen · 产品与应用 · 首发 2026-12-07 · 仅原文

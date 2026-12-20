@@ -1,12 +1,51 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-19 -->
+<!-- recent-as-of: 2026-12-20 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-13 至 2026-12-19（北京时间）** · **新增 234 篇**
+**2026-12-14 至 2026-12-20（北京时间）** · **新增 256 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-20
+
+- [SIAN 为桌面屏幕理解设计小型视觉编码器](<https://huggingface.co/blog/OSAILABS/simple-image-attention-network>) · OSAILABS · 模型与研究 · 首发 2026-12-19 · 仅原文
+- [LangChain 总结持续运行智能体的设计模式](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>) · LangChain · 工程实践 · 首发 2026-12-19 · 仅原文
+- [作者分享在浏览器中搭建 1996 年香港办公室场景的经验](<https://huggingface.co/blog/ArtelTaleb/prank-agency-hong-kong-96-browser-escape-game>) · Artel3D · 工程实践 · 首发 2026-12-19 · 仅原文
+- [作者检验 Qwen4 能否利用 DeepSeek 的 n-gram 表](<https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram>) · Aggarwal · 模型与研究 · 首发 2026-12-19 · 仅原文
+- [Qwen Code v0.30.8 新增 Java 嵌入式托管智能体支持](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8>) · Qwen · 产品与应用 · 首发 2026-12-19 · 仅原文
+- [作者用机理可解释性方法分析源码可读的聊天程序](<https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is>) · Ambivalence · 模型与研究 · 首发 2026-12-19 · 仅原文
+- [用 NusaStack 和 MLX 在 Apple Silicon 本地运行东南亚语言模型](<https://huggingface.co/blog/ridloabelian/running-indonesian-sea-llms-locally-on-apple-silic>) · Ridlo Abelian · 工程实践 · 首发 2026-12-19 · 仅原文
+- [在 4 KiB 直接 I/O 记录中紧凑存放 KV 前缀缓存](<https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes>) · Pat、Pierre Lamy · 基础设施 · 首发 2026-12-19 · 仅原文
+- [Claude API 能读取 MCP 连接器返回的图像](<https://claude.com/changelog/mcp-tool-images-on-the-messages-api>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
+- [Anthropic 扩大对 AI 研发任务的安全限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) · Anthropic · 评测与安全 · 首发 2026-12-18 · 仅原文
+- [vLLM 比较不同 NVIDIA GPU 上的强化学习输出一致性](<https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41>) · vLLM · 基础设施 · 首发 2026-12-18 · 仅原文
+- [Claude Personal Finance 增加隐私模式](<https://claude.com/changelog/personal-finance-privacy-mode>) · Anthropic · 产品与应用 · 首发 2026-12-18 · 仅原文
+- [比较客服智能体跨会话接续未处理工单的记忆 API](<https://huggingface.co/blog/MemTensor/memory-apis-for-support-bots-picking-up-unresolved>) · MemTensor · 工程实践 · 首发 2026-12-18 · 仅原文
+- [RightNowAI 讨论自托管 vLLM 后的 GPU 算子调优](<https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels>) · RightNowAI · 基础设施 · 首发 2026-12-18 · 仅原文
+- [在 Dell Enterprise Hub 中组合 Nemotron Decision 和 Inkling 2 Mini](<https://huggingface.co/blog/balaatdell/nemotron-decision-inkling-2-mini-with-deh>) · Dell · 工程实践 · 首发 2026-12-18 · 仅原文
+- [作者实验用更紧凑的天城文字符编码减少字节开销](<https://huggingface.co/blog/prabhatkr/devanagari-one-octet-per-letter>) · Prabhat · 模型与研究 · 首发 2026-12-18 · 仅原文
+- [由 MCP 服务器提供的 Claude 技能正式开放](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
+- [一家小型财富管理公司如何用好 ChatGPT、Codex 和 dot](<https://openai.com/zh-Hans-CN/business/customer-stories/abundance-wealth-counselors/>) · OpenAI · 产品与应用 · 首发 2026-12-18 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/abundance-wealth-counselors/>)
+- [Claude 连接器支持传输文件](<https://claude.com/changelog/files-now-work-with-connectors>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
+- [Microsoft Foundry 项目 API 支持关闭预览功能](<https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/>) · Microsoft · 产品与应用 · 首发 2026-12-18 · 仅原文
+- [Microsoft 讨论怎样从 AI 试点走向生产应用](<https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production/>) · Kevin Shatzkamer · 独立观点 · 首发 2026-12-17 · 仅原文
+- [.NET 11 的 AI 开发能力更新](<https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/>) · Microsoft · 工程实践 · 首发 2026-12-17 · 仅原文
+- [Qwen Code 周报：PR 管理与修复更方便，多个会话集中查看](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-17/>) · Qwen · 产品与应用 · 首发 2026-12-17 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-17/>)
+- [Microsoft Web IQ 为模型提供网络检索上下文](<https://devblogs.microsoft.com/webiq/what-is-microsoft-web-iq/>) · Microsoft · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Windows Performance Analyzer 推出 WPA MCP](<https://devblogs.microsoft.com/performance-diagnostics/wpa-mcp/>) · Microsoft · 工程实践 · 首发 2026-12-09 · 仅原文
+- [Microsoft 把 Aspire 开发技能组织为智能体插件](<https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/>) · Microsoft · 工程实践 · 首发 2026-12-09 · 仅原文
+- [Windows Intelligent Terminal 更新智能体、会话与 Shell 体验](<https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/>) · Microsoft · 产品与应用 · 首发 2026-12-02 · 仅原文
+- [Microsoft 评测不一致的文档是否影响编程智能体](<https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/>) · Microsoft · 评测与安全 · 首发 2026-11-25 · 仅原文
+- [Microsoft 评测编程智能体使用非 REST API 的表现](<https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/>) · Microsoft · 评测与安全 · 首发 2026-11-23 · 仅原文
+- [Windows ML 用基于 MLIR 的方案扩展本地推理](<https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/>) · Microsoft · 基础设施 · 首发 2026-11-20 · 仅原文
+- [Azure Cosmos DB 用 Microsoft-Embedding-1 支持向量生成](<https://devblogs.microsoft.com/cosmosdb/microsoft-embedding-one/>) · Microsoft · 工程实践 · 首发 2026-11-17 · 仅原文
+- [Azure Cosmos DB 更新开发和智能体集成工具](<https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/>) · Microsoft · 工程实践 · 首发 2026-11-17 · 仅原文
+- [Microsoft 发布 Aion 1.0 Instruct 本地模型并扩展 GPU 支持](<https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/>) · Microsoft · 模型与研究 · 首发 2026-11-13 · 仅原文
+- [Copilot CLI 为 Microsoft C++ 语言服务器自动配置 MSBuild](<https://devblogs.microsoft.com/cppblog/automatic-msbuild-configuration-for-the-microsoft-c-language-server-in-copilot-cli/>) · Microsoft · 工程实践 · 首发 2026-11-10 · 仅原文
+- [Microsoft 评测编程智能体对语义版本号的理解](<https://developer.microsoft.com/blog/do-ai-coding-agents-care-about-semver/>) · Microsoft · 评测与安全 · 首发 2026-11-09 · 仅原文
+- [从智能体运行轨迹中发现开发者接口的问题](<https://developer.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/>) · Microsoft · 工程实践 · 首发 2026-11-05 · 仅原文
 
 ## 2026-12-19
 
@@ -245,20 +284,3 @@
 - [为 Datasette 接入 Bluesky 登录并配置权限](<https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/>) · Simon Willison · 工程实践 · 首发 2026-12-12 · 仅原文
 - [Claude Code 支持恢复停止的工作流并增强沙箱管理](<https://claude.com/changelog/also-shipped-december-7-2026>) · Anthropic · 产品与应用 · 首发 2026-12-11 · 仅原文
 - [在 Datasette 里用本地 Qwen 分析数据并搭建界面](<https://simonwillison.net/2026/Dec/9/running-local-llms/>) · Simon Willison · 工程实践 · 首发 2026-12-09 · 仅原文
-
-## 2026-12-13
-
-- [Any-Gram：迈向任意阶的统计语言模型](<https://kexue.fm/archives/12048>) · 苏剑林 · 模型与研究 · 首发 2026-12-12 · 中文原文
-- [Qwen Code v0.29.10 优先展示活跃 PR 并支持置顶提示词](<https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10>) · Qwen · 产品与应用 · 首发 2026-12-12 · 仅原文
-- [在数字神经元模拟中比较不同训练安排](<https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1>) · FINAL-Bench · 模型与研究 · 首发 2026-12-12 · 仅原文
-- [LangChain 用 Robin 说明怎样把模型能力变成实际工作成果](<https://www.langchain.com/blog/second-frontier-of-intelligence>) · LangChain · 工程实践 · 首发 2026-12-12 · 仅原文
-- [Claude Cowork 的 Dispatch 功能退役](<https://claude.com/changelog/dispatch-is-now-retired>) · Anthropic · 产品与应用 · 首发 2026-12-11 · 仅原文
-- [Expedia Group 如何用 LangSmith 评测智能体产品](<https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group>) · LangChain · 评测与安全 · 首发 2026-12-11 · 仅原文
-- [用模拟住宅评测 gpt-oss-20b 的智能家居操作](<https://huggingface.co/blog/rick00767/homeguard>) · bhowmik · 评测与安全 · 首发 2026-12-09 · 仅原文
-- [Qwen-SVG：以纯代码表示统一生成视觉、语言与音频](<https://qwen.ai/blog?id=qwen-svg>) · Qwen · 模型与研究 · 首发 2026-12-09 · 中文原文
-- [Claude Managed Agents 为自定义工具公测自动权限模式](<https://claude.com/changelog/auto-mode-for-custom-tools>) · Anthropic · 产品与应用 · 首发 2026-12-09 · 仅原文
-- [Darwin-35B-ZTC-ColdWeight 试验按置信度分配推理计算](<https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight>) · FINAL-Bench · 模型与研究 · 首发 2026-12-09 · 仅原文
-- [Artemis-Decision-9B 为软件性能优化选择方案](<https://huggingface.co/blog/turintech/artemis-decision>) · TurinTech · 模型与研究 · 首发 2026-12-09 · 仅原文
-- [Microsoft 扩大 Frontier Tuning 私有预览](<https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/>) · Microsoft · 产品与应用 · 首发 2026-11-18 · 仅原文
-- [Azure Content Understanding 如何为不同任务选择 GPT 模型](<https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/>) · Microsoft · 工程实践 · 首发 2026-11-11 · 仅原文
-- [用 Google AI Studio 为应用接入 Google Maps](<https://developers.googleblog.com/en/from-prompt-to-app-build-with-google-maps-in-ai-studio/>) · Google · 工程实践 · 首发 2026-11-09 · 仅原文

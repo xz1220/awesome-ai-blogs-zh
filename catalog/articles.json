@@ -55,6 +55,19 @@
     "added_on": "2026-11-26"
   },
   {
+    "article_id": "009a6f3a7f3f28b7",
+    "company": "Microsoft",
+    "title": "Aspire skills are now an agent plugin",
+    "url": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
+    "date": "2026-12-09",
+    "topic": "engineering",
+    "title_zh": "Microsoft 把 Aspire 开发技能组织为智能体插件",
+    "original_language": "en",
+    "description": "介绍怎样将常用 Aspire 开发指导和工具集中提供给编程智能体。",
+    "author": "Ella Hathaway",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "00a064e6720eae62",
     "company": "Google",
     "title": "The Gemini app is now available on lower-memory Android devices.",
@@ -640,6 +653,20 @@
     "chinese_archived": true
   },
   {
+    "article_id": "0bc560c640bc724d",
+    "company": "Qwen",
+    "title": "Qwen Code Weekly: Manage and Fix PRs More Easily, View Multiple Sessions in One Place",
+    "url": "https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-17/",
+    "date": "2026-12-17",
+    "topic": "products",
+    "title_zh": "Qwen Code 周报：PR 管理与修复更方便，多个会话集中查看",
+    "original_language": "en",
+    "description": "梳理 Web Shell 的 PR 创建与跟进、多会话监控和集中处理消息的变化。",
+    "author": "Qwen Team",
+    "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-17/",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "0bd92d5ec1998d78",
     "company": "Anthropic",
     "title": "Evidence from scaling agents at Anthropic",
@@ -1031,6 +1058,19 @@
     "added_on": "2026-12-13"
   },
   {
+    "article_id": "10481e7bd58c5ecc",
+    "company": "Microsoft",
+    "title": "Disable Preview Features on the Foundry Project API",
+    "url": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/",
+    "date": "2026-12-18",
+    "topic": "products",
+    "title_zh": "Microsoft Foundry 项目 API 支持关闭预览功能",
+    "original_language": "en",
+    "description": "了解组织如何控制项目可使用的功能范围和配置变更。",
+    "author": "Dan Taylor",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "10d2162787d225eb",
     "company": "Hugging Face",
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -1381,6 +1421,19 @@
     "topic": "research",
     "title_zh": "分布式表示：组合与叠加",
     "chinese_archived": true
+  },
+  {
+    "article_id": "162368cbd71ab177",
+    "company": "Microsoft",
+    "title": "Accelerate development and AI agent integration with Azure Cosmos DB",
+    "url": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/",
+    "date": "2026-11-17",
+    "topic": "engineering",
+    "title_zh": "Azure Cosmos DB 更新开发和智能体集成工具",
+    "original_language": "en",
+    "description": "梳理开发者怎样在编辑器、终端和 AI 客户端中处理数据模型与连接。",
+    "author": "Sajeetharan Sinnathurai",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "163513722d5dd6ce",
@@ -2284,6 +2337,18 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "2324cad272300665",
+    "company": "Anthropic",
+    "title": "Transfer files with connectors",
+    "url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "Claude 连接器支持传输文件",
+    "original_language": "en",
+    "description": "介绍怎样通过受支持的连接器将文件交给工具，并接收返回的文件。",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "235d5b85cc20963c",
     "company": "Tazo Labs",
     "title": "Introducing tazo-decision-v1: an open audio decision model for voice agents",
@@ -2910,6 +2975,22 @@
     "added_on": "2026-12-14"
   },
   {
+    "article_id": "2c405db9d8c24d39",
+    "company": "Microsoft",
+    "title": "Do AI coding agents care about SemVer?",
+    "url": "https://developer.microsoft.com/blog/do-ai-coding-agents-care-about-semver/",
+    "date": "2026-11-09",
+    "topic": "evaluation",
+    "title_zh": "Microsoft 评测编程智能体对语义版本号的理解",
+    "original_language": "en",
+    "description": "通过作者设计的任务观察模型是否能按版本变化正确使用依赖。",
+    "author": "Waldek Mastykarz",
+    "aliases": [
+      "https://devblogs.microsoft.com/blog/do-ai-coding-agents-care-about-semver/"
+    ],
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "2c863d90fb165ef5",
     "company": "OpenAI",
     "title": "What are Diffusion Models?",
@@ -3000,6 +3081,19 @@
       "Uche Okonkwo"
     ],
     "added_on": "2026-11-22"
+  },
+  {
+    "article_id": "2e169be47b0622db",
+    "company": "Microsoft",
+    "title": "Microsoft Aion 1.0 Instruct: Advancing local AI on Windows and expanding to GPU",
+    "url": "https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/",
+    "date": "2026-11-13",
+    "topic": "research",
+    "title_zh": "Microsoft 发布 Aion 1.0 Instruct 本地模型并扩展 GPU 支持",
+    "original_language": "en",
+    "description": "了解 Windows 本地模型的硬件覆盖、推理入口与适用任务。",
+    "author": "Connor Al-Joundi",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "2e27d6ad349b22c1",
@@ -3336,6 +3430,19 @@
     "description": "用观鸟记录演示如何在 Datasette 的沙箱中运行 HTML 和 JavaScript 界面，以受控权限访问数据。",
     "author": "Simon Willison",
     "added_on": "2026-12-07"
+  },
+  {
+    "article_id": "31781f41d62b0824",
+    "company": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
+    "date": "2026-12-18",
+    "topic": "products",
+    "title_zh": "一家小型财富管理公司如何用好 ChatGPT、Codex 和 dot",
+    "original_language": "en",
+    "description": "通过企业案例了解小型财富管理团队如何处理文书、日程和内部工具开发。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/abundance-wealth-counselors/",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "3179c22625b2246b",
@@ -5231,6 +5338,22 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "4a0d6e38e2e92851",
+    "company": "独立作者",
+    "title": "Packing small KV prefix-cache planes at 256 bytes inside 4 KiB direct-I/O records",
+    "url": "https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes",
+    "date": "2026-12-19",
+    "topic": "infrastructure",
+    "title_zh": "在 4 KiB 直接 I/O 记录中紧凑存放 KV 前缀缓存",
+    "original_language": "en",
+    "description": "梳理设备内存对齐与文件记录对齐的区别，以及作者测得的空间开销和局限。",
+    "author": [
+      "Pat",
+      "Pierre Lamy"
+    ],
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "4a5576f4779c996e",
     "company": "OpenAI",
     "title": "How we measure alignment",
@@ -6119,6 +6242,19 @@
     "added_on": "2026-12-18"
   },
   {
+    "article_id": "5738ef9d6654358f",
+    "company": "Microsoft",
+    "title": "Embracing MLIR in Windows ML: Windows-native inferencing built on DX CGC",
+    "url": "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/",
+    "date": "2026-11-20",
+    "topic": "infrastructure",
+    "title_zh": "Windows ML 用基于 MLIR 的方案扩展本地推理",
+    "original_language": "en",
+    "description": "介绍编译表示如何连接 Windows 原生执行环境和硬件后端。",
+    "author": "Anastasiya Tarnouskaya",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "574cd6ecb945e793",
     "company": "Anthropic",
     "title": "Claude Docs links can now open without an account",
@@ -6181,6 +6317,19 @@
     "topic": "products",
     "title_zh": "隆重推出 Claude Opus 4.5",
     "chinese_archived": true
+  },
+  {
+    "article_id": "57f4a64b53bf6790",
+    "company": "Microsoft",
+    "title": "What’s new for AI in .NET 11",
+    "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+    "date": "2026-12-17",
+    "topic": "engineering",
+    "title_zh": ".NET 11 的 AI 开发能力更新",
+    "original_language": "en",
+    "description": "梳理新版本面向模型调用、智能体、数据处理与应用集成的主要变化。",
+    "author": "Luis Quintanilla",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "584b5247764d7166",
@@ -6274,6 +6423,19 @@
     "description": "从研究者分享中了解微软本届发表的模型、训练和智能体方向的代表工作。",
     "author": "Alyssa Hughes",
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "59d7ad1205fbec27",
+    "company": "独立作者",
+    "title": "Running Indonesian & SEA LLMs Locally on Apple Silicon: NusaStack + SEA-LION v5 MLX 4-bit",
+    "url": "https://huggingface.co/blog/ridloabelian/running-indonesian-sea-llms-locally-on-apple-silic",
+    "date": "2026-12-19",
+    "topic": "engineering",
+    "title_zh": "用 NusaStack 和 MLX 在 Apple Silicon 本地运行东南亚语言模型",
+    "original_language": "en",
+    "description": "记录作者的本地部署方式、量化选择和面向印尼语等场景的实验。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "59fa74f89a605db1",
@@ -6461,6 +6623,19 @@
       "Suproteem Sarkar"
     ],
     "added_on": "2026-12-03"
+  },
+  {
+    "article_id": "5c373ea69d116d12",
+    "company": "Microsoft",
+    "title": "Announcing WPA MCP: AI-assisted trace analysis in Windows Performance Analyzer",
+    "url": "https://devblogs.microsoft.com/performance-diagnostics/wpa-mcp/",
+    "date": "2026-12-09",
+    "topic": "engineering",
+    "title_zh": "Windows Performance Analyzer 推出 WPA MCP",
+    "original_language": "en",
+    "description": "了解如何把性能追踪数据接到智能体分析流程，并保留对原始指标的访问。",
+    "author": "Claton Hendricks",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "5c78dedf260d6ba3",
@@ -7023,6 +7198,22 @@
     "description": "梳理 Foundry Toolkit、命令行工具和 Copilot 插件可以如何接入开发流程。",
     "author": "Rong Lu",
     "added_on": "2026-12-06"
+  },
+  {
+    "article_id": "64065f666416e896",
+    "company": "Microsoft",
+    "title": "Your best AX fixes are hiding in agent trajectories",
+    "url": "https://developer.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/",
+    "date": "2026-11-05",
+    "topic": "engineering",
+    "title_zh": "从智能体运行轨迹中发现开发者接口的问题",
+    "original_language": "en",
+    "description": "介绍怎样归类智能体遇到的工具障碍，并据此改进指令和开发体验。",
+    "author": "Waldek Mastykarz",
+    "aliases": [
+      "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/"
+    ],
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "642c054c7600c4bd",
@@ -7795,6 +7986,18 @@
     "title_zh": "降低语言模型的毒性",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6df9cdc6cd2ffe8b",
+    "company": "Anthropic",
+    "title": "Skills from MCP servers are now generally available",
+    "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "由 MCP 服务器提供的 Claude 技能正式开放",
+    "original_language": "en",
+    "description": "了解工具服务器怎样提供配套技能，以及受支持的 Claude 应用。",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "6e5058f0b35e781d",
@@ -8617,6 +8820,19 @@
     "added_on": "2026-12-18"
   },
   {
+    "article_id": "77f8ea0436e840aa",
+    "company": "独立作者",
+    "title": "Mechanistic Interpretability of a Chatbot That Is Already Source Code",
+    "url": "https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is",
+    "date": "2026-12-19",
+    "topic": "research",
+    "title_zh": "作者用机理可解释性方法分析源码可读的聊天程序",
+    "original_language": "en",
+    "description": "比较在算法已知的实验对象上，不同解释指标究竟能反映什么。",
+    "author": "Ambivalence",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "78551721fa649370",
     "company": "OpenAI",
     "title": "Searching for distant planets with Astra",
@@ -8728,6 +8944,18 @@
     "topic": "evaluation",
     "title_zh": "从走捷径到蓄意破坏：奖励破解自然涌现的错位行为",
     "chinese_archived": true
+  },
+  {
+    "article_id": "7a34d46309fc0d76",
+    "company": "Qwen",
+    "title": "Release v0.30.8",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+    "date": "2026-12-19",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.30.8 新增 Java 嵌入式托管智能体支持",
+    "original_language": "en",
+    "description": "查看 Spring Boot Starter、定义版本管理和外部工作区执行的更新。",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "7ad6c478c122d5d0",
@@ -9115,6 +9343,19 @@
     "added_on": "2026-12-03"
   },
   {
+    "article_id": "805acf97434f5c50",
+    "company": "独立作者",
+    "title": "Devanagari in one octet per letter: Sassembly's Devanagari-8 literal, measured",
+    "url": "https://huggingface.co/blog/prabhatkr/devanagari-one-octet-per-letter",
+    "date": "2026-12-18",
+    "topic": "research",
+    "title_zh": "作者实验用更紧凑的天城文字符编码减少字节开销",
+    "original_language": "en",
+    "description": "介绍数据表示的编码规则及作者对不同文本的字节数比较。",
+    "author": "Prabhat",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "806ec4a7156a70d2",
     "company": "Anthropic",
     "title": "Using Claude Code: Spending your effort",
@@ -9284,6 +9525,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "82a440dcf7c7ff30",
+    "company": "Dell",
+    "title": "Nemotron Decision + Inkling-2-Mini with Dell Enterprise Hub",
+    "url": "https://huggingface.co/blog/balaatdell/nemotron-decision-inkling-2-mini-with-deh",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "在 Dell Enterprise Hub 中组合 Nemotron Decision 和 Inkling 2 Mini",
+    "original_language": "en",
+    "description": "了解轻量决策模型与生成模型的组合，以及作者给出的部署方法。",
+    "author": [
+      "Balachandran Rajendran",
+      "Girish Ganesan",
+      "Khushboo Rathi",
+      "Enrique Hernández Calabrés",
+      "Juan Julián"
+    ],
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "82a5856c3ba1b324",
     "company": "Kimi",
     "title": "Kimi Hosted Agents 正式发布：Harness as a Service",
@@ -9344,6 +9604,19 @@
     "original_language": "en",
     "description": "以银行案例说明如何把风险登记、控制检查和人工审批串成可追溯的流程。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "836375fce799ca7f",
+    "company": "Microsoft",
+    "title": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells",
+    "url": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "Windows Intelligent Terminal 更新智能体、会话与 Shell 体验",
+    "original_language": "en",
+    "description": "梳理版本发布中的终端状态、会话管理和智能体交互更新。",
+    "author": "Hamza Usmani",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "83b187f91a7c6b88",
@@ -9490,6 +9763,19 @@
     "topic": "archive",
     "title_zh": "Anthropic 扩大与 Google 和 Broadcom 的合作，获取数吉瓦级下一代算力",
     "chinese_archived": true
+  },
+  {
+    "article_id": "859e37e44ab50a4e",
+    "company": "RightNowAI",
+    "title": "Self-host with vLLM, then tune the kernels for your GPUs",
+    "url": "https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels",
+    "date": "2026-12-18",
+    "topic": "infrastructure",
+    "title_zh": "RightNowAI 讨论自托管 vLLM 后的 GPU 算子调优",
+    "original_language": "en",
+    "description": "梳理模型从部署到定位性能瓶颈，再到针对硬件调整算子的工程过程。",
+    "author": "Jaber",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "85b0ca3c45b5c993",
@@ -9937,6 +10223,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8aec6adbc8624624",
+    "company": "MemTensor",
+    "title": "Memory APIs for Support Bots Picking Up Unresolved Tickets Across Chats: Integration Effort and Running Costs",
+    "url": "https://huggingface.co/blog/MemTensor/memory-apis-for-support-bots-picking-up-unresolved",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "比较客服智能体跨会话接续未处理工单的记忆 API",
+    "original_language": "en",
+    "description": "从集成步骤与运行开销两个方面讨论如何让新对话续接既有工单。",
+    "author": [
+      "MemT",
+      "Archie Ang"
+    ],
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "8b3ae0f2ad6b9568",
     "company": "GitHub",
     "title": "How to use evals to make GitHub Copilot more effective",
@@ -9958,6 +10260,18 @@
     "topic": "research",
     "title_zh": "预测语言模型的罕见行为",
     "chinese_archived": true
+  },
+  {
+    "article_id": "8b5d561d7e007ebe",
+    "company": "Anthropic",
+    "title": "Privacy mode for Personal Finance is now available",
+    "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+    "date": "2026-12-18",
+    "topic": "products",
+    "title_zh": "Claude Personal Finance 增加隐私模式",
+    "original_language": "en",
+    "description": "梳理个人财务功能中控制敏感信息可见性的方式与适用范围。",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "8b96329aed14643e",
@@ -10904,6 +11218,19 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "992248ba51b36229",
+    "company": "独立作者",
+    "title": "Can Qwen4 read DeepSeek's n-gram table? A tokeniser bridge, and the two controls that change the conclusion",
+    "url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram",
+    "date": "2026-12-19",
+    "topic": "research",
+    "title_zh": "作者检验 Qwen4 能否利用 DeepSeek 的 n-gram 表",
+    "original_language": "en",
+    "description": "介绍如何处理两个模型的分词器差异，并通过两组对照比较实验结果。",
+    "author": "Aggarwal",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "992c0b427c23c6d5",
     "company": "Microsoft",
     "title": "Delivering Skills in NuGet packages",
@@ -11593,6 +11920,19 @@
     "topic": "archive",
     "title_zh": "Dario Amodei 关于 Anthropic 致力于美国 AI 领导地位的声明",
     "chinese_archived": true
+  },
+  {
+    "article_id": "a0b19e742f411ab0",
+    "company": "Microsoft",
+    "title": "What is Microsoft Web IQ? Web grounding powering ChatGPT, Mistral and Copilot",
+    "url": "https://devblogs.microsoft.com/webiq/what-is-microsoft-web-iq/",
+    "date": "2026-12-16",
+    "topic": "engineering",
+    "title_zh": "Microsoft Web IQ 为模型提供网络检索上下文",
+    "original_language": "en",
+    "description": "介绍网页信息如何被索引、检索和组织为可供模型使用的上下文。",
+    "author": "Nate Waters",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "a0db77b024e6281c",
@@ -14653,6 +14993,19 @@
     "added_on": "2026-12-01"
   },
   {
+    "article_id": "c8b0e8da07442fab",
+    "company": "vLLM",
+    "title": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
+    "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
+    "date": "2026-12-18",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 比较不同 NVIDIA GPU 上的强化学习输出一致性",
+    "original_language": "en",
+    "description": "从混合 GPU 环境出发分析数值差异，并记录验证一致性的实验。",
+    "author": "vLLM Team",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "c8d2eaccbab48733",
     "company": "Anthropic",
     "title": "How to evaluate new models: four best practices from six teams",
@@ -14824,6 +15177,19 @@
     "added_on": "2026-12-13"
   },
   {
+    "article_id": "ca64409fba8743f3",
+    "company": "Microsoft",
+    "title": "Transformation capacity: How to move from AI pilot to production",
+    "url": "https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production/",
+    "date": "2026-12-17",
+    "topic": "perspectives",
+    "title_zh": "Microsoft 讨论怎样从 AI 试点走向生产应用",
+    "original_language": "en",
+    "description": "通过企业转型经验讨论组织资源、持续实施能力与技术应用之间的关系。",
+    "author": "Kevin Shatzkamer",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "ca6e11cf433615c0",
     "company": "Anthropic",
     "title": "Claude Motion is now generally available",
@@ -14913,6 +15279,22 @@
       "Minsik Cho"
     ],
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "cb8f147b39d6ac29",
+    "company": "Microsoft",
+    "title": "Do AI coding agents struggle with non-REST APIs?",
+    "url": "https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
+    "date": "2026-11-23",
+    "topic": "evaluation",
+    "title_zh": "Microsoft 评测编程智能体使用非 REST API 的表现",
+    "original_language": "en",
+    "description": "比较接口风格变化时，编程智能体理解和完成任务的表现。",
+    "author": "Waldek Mastykarz",
+    "aliases": [
+      "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/"
+    ],
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "cb959f09b36c6194",
@@ -15043,6 +15425,19 @@
     "original_language": "en",
     "description": "托管会话可以在等待工具审批、用户回复或后台任务时暂停，并在 Harness 异常后恢复。",
     "added_on": "2026-11-27"
+  },
+  {
+    "article_id": "cd2a0f46abca46c5",
+    "company": "Microsoft",
+    "title": "Simplify AI retrieval with embedding generation using Microsoft-Embedding-1",
+    "url": "https://devblogs.microsoft.com/cosmosdb/microsoft-embedding-one/",
+    "date": "2026-11-17",
+    "topic": "engineering",
+    "title_zh": "Azure Cosmos DB 用 Microsoft-Embedding-1 支持向量生成",
+    "original_language": "en",
+    "description": "介绍如何将向量生成接入数据处理和检索流程。",
+    "author": "Khelan Modi",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "cd349dc891ab2a34",
@@ -15633,6 +16028,22 @@
     "added_on": "2026-12-15"
   },
   {
+    "article_id": "d53fa196857a1547",
+    "company": "Microsoft",
+    "title": "Do inconsistent docs hurt AI coding agents?",
+    "url": "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+    "date": "2026-11-25",
+    "topic": "evaluation",
+    "title_zh": "Microsoft 评测不一致的文档是否影响编程智能体",
+    "original_language": "en",
+    "description": "通过作者的任务和控制实验比较文档一致性与代码任务表现。",
+    "author": "Waldek Mastykarz",
+    "aliases": [
+      "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/"
+    ],
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "d54e1f532fb3656d",
     "company": "Anthropic",
     "title": "Unified Claude now works with your own encryption keys",
@@ -15758,6 +16169,18 @@
       "Alan Blount"
     ],
     "added_on": "2026-12-15"
+  },
+  {
+    "article_id": "d6aa18c5f02ff355",
+    "company": "Anthropic",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-18",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 扩大对 AI 研发任务的安全限制",
+    "original_language": "en",
+    "description": "说明公司对新模型使用范围的风险判断，以及研究监督和管控的安排。",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "d6c677e3b388cadc",
@@ -16042,6 +16465,19 @@
     "original_language": "en",
     "description": "说明团队维护的审查规则从哪里加载，以及适用哪些本地审查操作。",
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "da109411fb67776d",
+    "company": "独立作者",
+    "title": "How I put a 1996 Hong Kong office in a browser tab",
+    "url": "https://huggingface.co/blog/ArtelTaleb/prank-agency-hong-kong-96-browser-escape-game",
+    "date": "2026-12-19",
+    "topic": "engineering",
+    "title_zh": "作者分享在浏览器中搭建 1996 年香港办公室场景的经验",
+    "original_language": "en",
+    "description": "通过原创游戏案例了解如何处理三维场景的资源体积、移动端内存和多语种内容。",
+    "author": "Artel3D",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "da2626b07e4771f5",
@@ -16576,6 +17012,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "e2fa4eb774320f43",
+    "company": "Anthropic",
+    "title": "Claude can now see images returned through the MCP connector",
+    "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "Claude API 能读取 MCP 连接器返回的图像",
+    "original_language": "en",
+    "description": "查看 MCP 工具响应如何从文本扩展到图像内容。",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "e313a171aa375adf",
     "company": "DeepSeek",
     "title": "DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference",
@@ -16797,6 +17245,19 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "e579361c322b026c",
+    "company": "LangChain",
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "date": "2026-12-19",
+    "topic": "engineering",
+    "title_zh": "LangChain 总结持续运行智能体的设计模式",
+    "original_language": "en",
+    "description": "梳理保持目标、在事件发生后恢复工作和协调多个会话时的实现经验。",
+    "author": "LangChain Accounts",
+    "added_on": "2026-12-20"
+  },
+  {
     "article_id": "e5bf00449e64563a",
     "company": "AWS",
     "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
@@ -16825,6 +17286,19 @@
     "description": "以从 Teams 需求到应用的演示说明如何连接业务资料与研发工作。",
     "author": "Paolo Pialorsi",
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "e5ef1ac3f4b3abcd",
+    "company": "Microsoft",
+    "title": "Automatic MSBuild configuration for the Microsoft C++ Language Server in Copilot CLI",
+    "url": "https://devblogs.microsoft.com/cppblog/automatic-msbuild-configuration-for-the-microsoft-c-language-server-in-copilot-cli/",
+    "date": "2026-11-10",
+    "topic": "engineering",
+    "title_zh": "Copilot CLI 为 Microsoft C++ 语言服务器自动配置 MSBuild",
+    "original_language": "en",
+    "description": "说明编程智能体怎样获取 C++ 项目的构建和代码解析上下文。",
+    "author": "Sinem Akinci",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "e63c44ee253751eb",
@@ -18398,6 +18872,19 @@
     "topic": "evaluation",
     "title_zh": "用新的漏洞赏金计划测试我们的安全防御",
     "chinese_archived": true
+  },
+  {
+    "article_id": "fc6f849f5c894392",
+    "company": "OSAILABS",
+    "title": "SIAN: Controlling Your PC at the Speed of Thought with a 3 MB FFN-Free JEPA Vision Encoder",
+    "url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network",
+    "date": "2026-12-19",
+    "topic": "research",
+    "title_zh": "SIAN 为桌面屏幕理解设计小型视觉编码器",
+    "original_language": "en",
+    "description": "介绍作者如何减少重复图块计算，以及小型编码器的结构与性能实验。",
+    "author": "Cameron Emery",
+    "added_on": "2026-12-20"
   },
   {
     "article_id": "fc8b854315f19b2f",

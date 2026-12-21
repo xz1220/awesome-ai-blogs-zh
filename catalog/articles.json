@@ -33,6 +33,22 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "005440d49aa89ed8",
+    "company": "Google",
+    "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
+    "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+    "date": "2026-11-12",
+    "topic": "engineering",
+    "title_zh": "Google 用 Gemini 和约束求解器发现 Go 模糊测试遗漏的问题",
+    "original_language": "en",
+    "description": "从软件测试案例了解如何补充模糊测试、验证模型分析结果并检查工具可靠性。",
+    "author": "Karl Weinmeister",
+    "aliases": [
+      "https://developers.googleblog.com/en/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/"
+    ],
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "0077e07924e43bf7",
     "company": "IBM Research",
     "title": "An Indic Voice Agent with CUGA",
@@ -556,6 +572,19 @@
       "Daniel Ulbricht"
     ],
     "added_on": "2026-12-06"
+  },
+  {
+    "article_id": "09f4f39bbaa4d32c",
+    "company": "独立作者",
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "date": "2026-12-19",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 分享如何在 Datasette 上构建 datasette.io",
+    "original_language": "en",
+    "description": "通过作者的站点案例了解数据驱动的页面、视频记录和 Claude Code 内容处理如何组合。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "0a1a9915f1bf1a41",
@@ -3045,6 +3074,18 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "2cf56a0efdc74a55",
+    "company": "Anthropic",
+    "title": "Also shipped this week: December 14–18",
+    "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+    "date": "2026-12-19",
+    "topic": "products",
+    "title_zh": "Claude Code 周度更新历史消息恢复、无障碍操作和企业登录",
+    "original_language": "en",
+    "description": "梳理全屏文本选择、VS Code 历史消息和自选网关企业登录的更新。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "2d1285a60414f246",
     "company": "OpenAI",
     "title": "Context Engineering — Short-Term Memory Management with Sessions",
@@ -4028,6 +4069,18 @@
     "date": "2023-07-11",
     "topic": "archive",
     "chinese_archived": true
+  },
+  {
+    "article_id": "39358eeccb703a66",
+    "company": "Anthropic",
+    "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+    "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+    "date": "2026-11-10",
+    "topic": "products",
+    "title_zh": "Claude 发布表格、白板和交互式连接器",
+    "original_language": "en",
+    "description": "从团队工作流出发了解新版连接器和协作工具如何整合应用与数据。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "394ea6d17701b621",
@@ -7911,6 +7964,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "6c81f4720bb610cb",
+    "company": "Anthropic",
+    "title": "Scaling Agentic Coding Across Your Organization",
+    "url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
+    "date": "",
+    "topic": "engineering",
+    "title_zh": "在组织中规模化采用智能体编程",
+    "original_language": "en",
+    "description": "阅读从 Claude Code 试点走向正式工程应用的组织实施指南。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "6cba6b83fee17d71",
     "company": "OpenAI",
     "title": "How teams across MIXI build software with Codex",
@@ -7998,6 +8063,18 @@
     "original_language": "en",
     "description": "了解工具服务器怎样提供配套技能，以及受支持的 Claude 应用。",
     "added_on": "2026-12-20"
+  },
+  {
+    "article_id": "6e076465e98516ff",
+    "company": "Anthropic",
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "date": "2026-11-30",
+    "topic": "products",
+    "title_zh": "Claude Mythos 5.2 在 AWS GovCloud 面向经验证的美国公共部门网络防御团队开放",
+    "original_language": "en",
+    "description": "梳理模型的适用范围、可用环境和公共部门的防御工作场景。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "6e5058f0b35e781d",
@@ -8689,6 +8766,18 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "7633e2c2ab8e6671",
+    "company": "Qwen",
+    "title": "Release v0.30.9",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+    "date": "2026-12-20",
+    "topic": "products",
+    "title_zh": "Qwen Code v0.30.9 更新钉钉登录与托管智能体启动",
+    "original_language": "en",
+    "description": "查看官方钉钉登录接入、本地待命工作进程和 Web Shell 预览等改动。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "763973bbed381f66",
     "company": "Anthropic",
     "title": "Reasoning models don't always say what they think",
@@ -8917,6 +9006,19 @@
     "original_language": "en",
     "description": "用真实使用数据观察不同学科如何使用 AI，哪些研究环节更难委托给它。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "7a052060e31c9cff",
+    "company": "独立作者",
+    "title": "Rules as data an agent can call: Pāṇini's 14-line phoneme table as a deterministic tool",
+    "url": "https://huggingface.co/blog/prabhatkr/maheshvara-sutras-as-data",
+    "date": "2026-12-20",
+    "topic": "engineering",
+    "title_zh": "把波你尼音素规则表做成智能体可调用的确定性工具",
+    "original_language": "en",
+    "description": "通过梵语音素规则说明如何将判定问题表达为结构化数据与可测试的工具。",
+    "author": "Prabhat",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "7a170e9012b89a4d",
@@ -9255,6 +9357,18 @@
     "title_zh": "注意力？注意力！",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "7f4448c84f0146c4",
+    "company": "Anthropic",
+    "title": "Building Effective AI Agents: Architecture Patterns and Implementation Frameworks",
+    "url": "https://claude.com/resources/guides/building-effective-ai-agents",
+    "date": "",
+    "topic": "engineering",
+    "title_zh": "构建有效 AI 智能体的架构模式与实施框架",
+    "original_language": "en",
+    "description": "阅读面向企业的多章节架构与实施指南，包括组织应用和实践框架。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "7f734a98c778e9fd",
@@ -9687,6 +9801,18 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "84725ccfd93032ac",
+    "company": "Anthropic",
+    "title": "Claude Cowork product guide",
+    "url": "https://claude.com/resources/guides/claude-cowork-product-guide",
+    "date": "",
+    "topic": "products",
+    "title_zh": "Claude Cowork 产品指南",
+    "original_language": "en",
+    "description": "了解如何使用 Cowork 处理工作文件、扩展插件和组织日常工作流程。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "8478b13c6bec82ac",
     "company": "Anthropic",
     "title": "Frontier threats red teaming for AI safety",
@@ -10115,6 +10241,22 @@
     "added_on": "2026-12-08"
   },
   {
+    "article_id": "89923793b69ef536",
+    "company": "独立作者",
+    "title": "How Team T Finished 5th of 142 at the Physical AI Competition",
+    "url": "https://huggingface.co/blog/rusrakhimov/top-5-of-142-physical-ai-competition",
+    "date": "2026-12-20",
+    "topic": "research",
+    "title_zh": "Team T 分享 Physical AI Competition 的机器人操作实验",
+    "original_language": "en",
+    "description": "记录团队怎样比较不同视频帧输入、衡量得分波动并在真实机器人上验证模型。",
+    "author": [
+      "Ruslan Rakhimov",
+      "Natyren"
+    ],
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "89c09d6960f28f3f",
     "company": "Anthropic",
     "title": "Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries",
@@ -10364,6 +10506,18 @@
       "Kunal Talwar"
     ],
     "added_on": "2026-12-04"
+  },
+  {
+    "article_id": "8c43f45ec42ca03e",
+    "company": "Anthropic",
+    "title": "The 2026 State of AI Agents Report",
+    "url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
+    "date": "",
+    "topic": "perspectives",
+    "title_zh": "2026 年 AI 智能体发展现状报告",
+    "original_language": "en",
+    "description": "从报告的调查方法与企业采用经验了解智能体在生产环境中的应用。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "8c4d3bb629c2f49b",
@@ -10898,6 +11052,19 @@
     "added_on": "2026-12-07"
   },
   {
+    "article_id": "94ad04d1cc99d10f",
+    "company": "RightNowAI",
+    "title": "Buy GPUs or pay per token: a three-year cost model",
+    "url": "https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token",
+    "date": "2026-12-20",
+    "topic": "infrastructure",
+    "title_zh": "自购 GPU 与按 token 付费的三年成本模型",
+    "original_language": "en",
+    "description": "梳理作者如何将设备、运营费用和实际使用量纳入成本估算。",
+    "author": "Jaber",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "94c029683a721aef",
     "company": "Anthropic",
     "title": "Claude Code is All You Need",
@@ -10934,6 +11101,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "94faca7f4f3e531d",
+    "company": "独立作者",
+    "title": "Shipping 7 Indonesian Domain-Specialized Qwen3-8B Models to Apple Silicon MLX 4-bit (~4.7 GB RAM)",
+    "url": "https://huggingface.co/blog/ridloabelian/nusastack-qwen3-8b-mlx-4bit",
+    "date": "2026-12-20",
+    "topic": "engineering",
+    "title_zh": "用 MLX 在 Apple Silicon 本地运行七个印尼语领域模型",
+    "original_language": "en",
+    "description": "记录作者如何转换 Qwen3-8B 的领域适配器、使用四位量化并检查模型运行结果。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "955bc6c93f35e54a",
     "company": "Anthropic",
     "title": "A postmortem of three recent issues",
@@ -10955,6 +11135,22 @@
     "description": "介绍两阶段检测器怎样区分异常消耗与合理高用量，并展示模拟流量测试结果。",
     "author": "Kevin Islas",
     "added_on": "2026-12-04"
+  },
+  {
+    "article_id": "95aabee9f2fced38",
+    "company": "Google",
+    "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
+    "url": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
+    "date": "2026-11-16",
+    "topic": "evaluation",
+    "title_zh": "Google 介绍如何用 Agent Anomaly Detection 监控智能体",
+    "original_language": "en",
+    "description": "通过客服智能体案例了解异常会话识别、运行分析和告警配置。",
+    "author": [
+      "Achuth Narayan Rajagopal",
+      "Derek Luan"
+    ],
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "95b7e4c31688fac7",
@@ -12200,6 +12396,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a53a2f88abad25a7",
+    "company": "Anthropic",
+    "title": "The Code Modernization Playbook",
+    "url": "https://claude.com/resources/guides/the-code-modernization-playbook",
+    "date": "",
+    "topic": "engineering",
+    "title_zh": "代码现代化实践手册",
+    "original_language": "en",
+    "description": "了解 Anthropic 如何讨论智能体辅助的遗留系统改造、实施步骤与组织实践。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "a577f205a73beafc",
     "company": "Anthropic",
     "title": "Claude Science, an AI workbench for scientists, is now available",
@@ -12883,6 +13091,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "ad544b6818940ece",
+    "company": "Anthropic",
+    "title": "The Complete Guide to Building Skills for Claude",
+    "url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
+    "date": "",
+    "topic": "engineering",
+    "title_zh": "构建 Claude Skills 的完整指南",
+    "original_language": "en",
+    "description": "学习技能文件的组织方式、使用场景、构建和验证流程。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "ad55208f067fb11b",
     "company": "Anthropic",
     "title": "Learning more about Claude's mathematical capabilities",
@@ -13182,6 +13402,22 @@
     "topic": "evaluation",
     "title_zh": "与客户共同开发企业前沿防护措施",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b0a6136f371984b2",
+    "company": "Google",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "Gemini Helium 和 Google Antigravity 在机器人开发中的应用",
+    "original_language": "en",
+    "description": "展示规划控制、仿真、硬件设计和人机交互等机器人研发工作流。",
+    "author": [
+      "Alvin Zhou",
+      "Alex Gruenstein"
+    ],
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "b0de344fea0345d2",
@@ -14272,6 +14508,19 @@
     "added_on": "2026-12-18"
   },
   {
+    "article_id": "bfbd531e600bc95f",
+    "company": "AbstractPowered",
+    "title": "Shipping chicken-run-768 & chicken-run-768-edit to AbstractPowered: Pure Apache-2.0 Weights, Working AutoModels, Anchor Packs, Stage Datasets, and How to Fine-Tune Without Destroying the Model",
+    "url": "https://huggingface.co/blog/AbstractPowered/lucia-diffusion-chicken-run-768-release",
+    "date": "2026-12-20",
+    "topic": "research",
+    "title_zh": "AbstractPowered 发布 Chicken Run 768 扩散模型及编辑版本",
+    "original_language": "en",
+    "description": "介绍发布的模型与配套训练数据，并总结不同训练阶段和微调对编辑效果的影响。",
+    "author": "AbstractPhila",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "bfc4355d370530a8",
     "company": "Anthropic",
     "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
@@ -14815,6 +15064,18 @@
       "Arantza Rodriguez"
     ],
     "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "c6e61876e8642075",
+    "company": "Anthropic",
+    "title": "2026 Agentic Coding Trends Report",
+    "url": "https://claude.com/resources/guides/2026-agentic-coding-trends-report",
+    "date": "",
+    "topic": "perspectives",
+    "title_zh": "2026 年智能体编程趋势报告",
+    "original_language": "en",
+    "description": "了解 Anthropic 对编程智能体能力、开发流程和组织影响的趋势判断。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "c72468ea526bf5de",
@@ -16636,6 +16897,22 @@
     "added_on": "2026-11-23"
   },
   {
+    "article_id": "dc3e712546312c98",
+    "company": "Google",
+    "title": "Agent Distraction",
+    "url": "https://developers.googleblog.com/agent-distraction/",
+    "date": "2026-11-06",
+    "topic": "engineering",
+    "title_zh": "Google 分析编程智能体为何会被过时的代码库信息分散注意力",
+    "original_language": "en",
+    "description": "从过时的说明、待办信息与上下文组织出发，分析编程智能体偏离任务的成本及改善方法。",
+    "author": [
+      "Sam Saccone",
+      "Madhuri Garikapati"
+    ],
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "dcc3893e53f42774",
     "company": "AWS",
     "title": "From prototype to production: Engineering agents with Agent DLC",
@@ -16700,6 +16977,18 @@
     "description": "梳理运行框架如何处理工具权限、上下文和执行循环，以及企业集成时需要考虑的边界。",
     "author": "Cohere Team",
     "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "dd35b0d0e3a26112",
+    "company": "Anthropic",
+    "title": "Claude Science product guide",
+    "url": "https://claude.com/resources/guides/claude-science-product-guide",
+    "date": "",
+    "topic": "products",
+    "title_zh": "Claude Science 产品指南",
+    "original_language": "en",
+    "description": "通过公开的分章指南了解面向生命科学研究的工作流程和 Claude Science 的能力。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "dd4f35e3c7e9d2fd",
@@ -16830,6 +17119,32 @@
     "description": "通过作者的录屏学习如何获取 SQLite 查询的 JSON 结果并接到其他工具。",
     "author": "Simon Willison",
     "added_on": "2026-12-10"
+  },
+  {
+    "article_id": "dfddfaf1c36f6801",
+    "company": "独立作者",
+    "title": "How Much Harness Does a Local Model Actually Need?",
+    "url": "https://huggingface.co/blog/nikkikaelar/how-much-harness-does-a-local-model-actually-need",
+    "date": "2026-12-20",
+    "topic": "evaluation",
+    "title_zh": "本地模型究竟需要多复杂的智能体运行框架",
+    "original_language": "en",
+    "description": "用六种开放模型和相同的沙箱任务比较运行框架的复杂度、推理开销与完成率。",
+    "author": "nikki / varien",
+    "added_on": "2026-12-21"
+  },
+  {
+    "article_id": "e006ff0f05c8082c",
+    "company": "独立作者",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "date": "2026-12-20",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 演示 Datasette Lite 的 Web Component",
+    "original_language": "en",
+    "description": "介绍怎样把浏览器内运行的 Datasette Lite 变为可嵌入其他应用的组件。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "e02318f7e3a16774",
@@ -18423,6 +18738,18 @@
     "added_on": "2026-12-19"
   },
   {
+    "article_id": "f47bb06473feda24",
+    "company": "Anthropic",
+    "title": "Deploying Claude across your organization: How Anthropic uses Cowork",
+    "url": "https://claude.com/resources/guides/deploying-claude-across-your-organization",
+    "date": "",
+    "topic": "products",
+    "title_zh": "在组织中部署 Claude：Anthropic 如何使用 Cowork",
+    "original_language": "en",
+    "description": "阅读组织部署 Cowork 的实践、用例与推广经验。",
+    "added_on": "2026-12-21"
+  },
+  {
     "article_id": "f483b4ea79f32dd5",
     "company": "Anthropic",
     "title": "Claude Code in the cloud: a field guide to cloud sessions",
@@ -18790,6 +19117,18 @@
     "description": "从实际推理工作负载理解用 NVMe 替代内存缓存层时的性能与容量取舍。",
     "author": "AMD and Embedded LLM",
     "added_on": "2026-11-24"
+  },
+  {
+    "article_id": "fa893b5c9c19f21d",
+    "company": "Anthropic",
+    "title": "Zero Trust for AI Agents",
+    "url": "https://claude.com/resources/guides/zero-trust-for-ai-agents",
+    "date": "",
+    "topic": "evaluation",
+    "title_zh": "面向 AI 智能体的零信任架构指南",
+    "original_language": "en",
+    "description": "阅读 Anthropic 对智能体企业部署、访问控制和风险治理的分章指南。",
+    "added_on": "2026-12-21"
   },
   {
     "article_id": "fa8a476757126bcd",

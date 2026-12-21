@@ -1,12 +1,41 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-20 -->
+<!-- recent-as-of: 2026-12-21 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-14 至 2026-12-20（北京时间）** · **新增 256 篇**
+**2026-12-15 至 2026-12-21（北京时间）** · **新增 276 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-21
+
+- [Simon Willison 演示 Datasette Lite 的 Web Component](<https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/>) · Simon Willison · 工程实践 · 首发 2026-12-20 · 仅原文
+- [本地模型究竟需要多复杂的智能体运行框架](<https://huggingface.co/blog/nikkikaelar/how-much-harness-does-a-local-model-actually-need>) · nikki / varien · 评测与安全 · 首发 2026-12-20 · 仅原文
+- [AbstractPowered 发布 Chicken Run 768 扩散模型及编辑版本](<https://huggingface.co/blog/AbstractPowered/lucia-diffusion-chicken-run-768-release>) · AbstractPowered · 模型与研究 · 首发 2026-12-20 · 仅原文
+- [用 MLX 在 Apple Silicon 本地运行七个印尼语领域模型](<https://huggingface.co/blog/ridloabelian/nusastack-qwen3-8b-mlx-4bit>) · Ridlo Abelian · 工程实践 · 首发 2026-12-20 · 仅原文
+- [自购 GPU 与按 token 付费的三年成本模型](<https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token>) · RightNowAI · 基础设施 · 首发 2026-12-20 · 仅原文
+- [Team T 分享 Physical AI Competition 的机器人操作实验](<https://huggingface.co/blog/rusrakhimov/top-5-of-142-physical-ai-competition>) · Ruslan Rakhimov、Natyren · 模型与研究 · 首发 2026-12-20 · 仅原文
+- [把波你尼音素规则表做成智能体可调用的确定性工具](<https://huggingface.co/blog/prabhatkr/maheshvara-sutras-as-data>) · Prabhat · 工程实践 · 首发 2026-12-20 · 仅原文
+- [Qwen Code v0.30.9 更新钉钉登录与托管智能体启动](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9>) · Qwen · 产品与应用 · 首发 2026-12-20 · 仅原文
+- [Claude Code 周度更新历史消息恢复、无障碍操作和企业登录](<https://claude.com/changelog/also-shipped-december-14-2026>) · Anthropic · 产品与应用 · 首发 2026-12-19 · 仅原文
+- [Simon Willison 分享如何在 Datasette 上构建 datasette.io](<https://simonwillison.net/2026/Dec/19/datasette-io/>) · Simon Willison · 工程实践 · 首发 2026-12-19 · 仅原文
+- [Gemini Helium 和 Google Antigravity 在机器人开发中的应用](<https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/>) · Google · 工程实践 · 首发 2026-12-18 · 仅原文
+- [Claude Mythos 5.2 在 AWS GovCloud 面向经验证的美国公共部门网络防御团队开放](<https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud>) · Anthropic · 产品与应用 · 首发 2026-11-30 · 仅原文
+- [Google 介绍如何用 Agent Anomaly Detection 监控智能体](<https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/>) · Google · 评测与安全 · 首发 2026-11-16 · 仅原文
+- [Google 用 Gemini 和约束求解器发现 Go 模糊测试遗漏的问题](<https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/>) · Google · 工程实践 · 首发 2026-11-12 · 仅原文
+- [Claude 发布表格、白板和交互式连接器](<https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors>) · Anthropic · 产品与应用 · 首发 2026-11-10 · 仅原文
+- [Google 分析编程智能体为何会被过时的代码库信息分散注意力](<https://developers.googleblog.com/agent-distraction/>) · Google · 工程实践 · 首发 2026-11-06 · 仅原文
+- [面向 AI 智能体的零信任架构指南](<https://claude.com/resources/guides/zero-trust-for-ai-agents>) · Anthropic · 评测与安全 · 仅原文
+- [在组织中部署 Claude：Anthropic 如何使用 Cowork](<https://claude.com/resources/guides/deploying-claude-across-your-organization>) · Anthropic · 产品与应用 · 仅原文
+- [Claude Science 产品指南](<https://claude.com/resources/guides/claude-science-product-guide>) · Anthropic · 产品与应用 · 仅原文
+- [2026 年智能体编程趋势报告](<https://claude.com/resources/guides/2026-agentic-coding-trends-report>) · Anthropic · 独立观点 · 仅原文
+- [构建 Claude Skills 的完整指南](<https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude>) · Anthropic · 工程实践 · 仅原文
+- [代码现代化实践手册](<https://claude.com/resources/guides/the-code-modernization-playbook>) · Anthropic · 工程实践 · 仅原文
+- [2026 年 AI 智能体发展现状报告](<https://claude.com/resources/guides/the-2026-state-of-ai-agents-report>) · Anthropic · 独立观点 · 仅原文
+- [Claude Cowork 产品指南](<https://claude.com/resources/guides/claude-cowork-product-guide>) · Anthropic · 产品与应用 · 仅原文
+- [构建有效 AI 智能体的架构模式与实施框架](<https://claude.com/resources/guides/building-effective-ai-agents>) · Anthropic · 工程实践 · 仅原文
+- [在组织中规模化采用智能体编程](<https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization>) · Anthropic · 工程实践 · 仅原文
 
 ## 2026-12-20
 
@@ -275,12 +304,3 @@
 - [Claude 可从 Microsoft 365 连接器获取完整文件](<https://claude.com/changelog/request-full-microsoft-365-files>) · Anthropic · 产品与应用 · 首发 2026-12-11 · 仅原文
 - [Claude Desktop 增加 AWS 和 Google Cloud 推理选项](<https://claude.com/changelog/desktop-two-new-inference-providers>) · Anthropic · 基础设施 · 首发 2026-12-10 · 仅原文
 - [Claude Code 的电脑操作在 Team 和 Enterprise 公测](<https://claude.com/changelog/computer-use-in-claude-code-team-enterprise>) · Anthropic · 产品与应用 · 首发 2026-12-04 · 仅原文
-
-## 2026-12-14
-
-- [Qwen Code v0.30.0 更新会话并发和工作树隔离](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0>) · Qwen · 产品与应用 · 首发 2026-12-13 · 仅原文
-- [Simon Willison 实测 GPT-6.3 Astra 制作动画和 3D 模型](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>) · Simon Willison · 工程实践 · 首发 2026-12-13 · 仅原文
-- [Partial Credit 评测引文是否只支持主张的一部分](<https://huggingface.co/blog/Rockerleo/partial-credit>) · Rockerleo、Ananya Bhattacharya · 评测与安全 · 首发 2026-12-13 · 仅原文
-- [为 Datasette 接入 Bluesky 登录并配置权限](<https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/>) · Simon Willison · 工程实践 · 首发 2026-12-12 · 仅原文
-- [Claude Code 支持恢复停止的工作流并增强沙箱管理](<https://claude.com/changelog/also-shipped-december-7-2026>) · Anthropic · 产品与应用 · 首发 2026-12-11 · 仅原文
-- [在 Datasette 里用本地 Qwen 分析数据并搭建界面](<https://simonwillison.net/2026/Dec/9/running-local-llms/>) · Simon Willison · 工程实践 · 首发 2026-12-09 · 仅原文

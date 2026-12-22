@@ -235,7 +235,8 @@ def render(articles, sources, as_of):
     for topic, name in TOPICS.items():
         main += ["", f"### {name}"]
         for source, entries in sorted(by_topic[topic].items(), key=lambda group: group[0].casefold()):
-            main += ["", f"#### {inline(source)}", "", *map(article_line, entries)]
+            # Bold source labels avoid the large permalink markup GitHub adds to each heading.
+            main += ["", f"**{inline(source)}**", "", *map(article_line, entries)]
     readme_path = ROOT / "README.md"
     readme = readme_path.read_text(encoding="utf-8")
     if readme.count(BEGIN) != 1 or readme.count(END) != 1:

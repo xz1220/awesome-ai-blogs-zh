@@ -599,6 +599,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "0a4e400bffeca5a1",
+    "company": "独立作者",
+    "title": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization",
+    "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "MS-SWIFT 5.0：面向高效训练和智能体定制的训练框架",
+    "original_language": "en",
+    "description": "梳理 ModelScope 开源训练框架支持的训练方法、模型定制与工程设计。",
+    "author": "tastelikefeet",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "0ada1934a0788fbd",
     "company": "独立作者",
     "title": "How Public Evals Work and Fail, and What Should Change",
@@ -966,6 +979,18 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "0f200a1c22daade2",
+    "company": "AWS",
+    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+    "date": "2026-12-09",
+    "topic": "products",
+    "title_zh": "AgentCore Payments 接入 Stripe、PayPal 和 Amazon Pay",
+    "original_language": "en",
+    "description": "了解智能体商业支付接口、授权和平台支持。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "0f2d1c782b0ce8d4",
     "company": "Anthropic",
     "title": "A new dwarf planet, hidden in public data",
@@ -1267,6 +1292,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "13ace2eca80111a3",
+    "company": "AWS",
+    "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "在 macOS 上运行支持文本、语音和记忆的开源本地 AI",
+    "original_language": "en",
+    "description": "了解本地 AI 助手的模型选择、资源需求与文本和语音工作流程。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "13eaa21799a21ea5",
     "company": "Microsoft",
     "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
@@ -1403,6 +1440,18 @@
     "topic": "archive",
     "title_zh": "Claude 3 模型正式登陆 Vertex AI",
     "chinese_archived": true
+  },
+  {
+    "article_id": "15a40e7db493ff58",
+    "company": "AWS",
+    "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "在 Amazon Bedrock 上构建受治理的生成式 AI 推理方案",
+    "original_language": "en",
+    "description": "了解面向 AI 客户端和编程智能体的推理入口、权限及管控设计。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "15a49a2fc36da252",
@@ -1657,6 +1706,22 @@
     "original_language": "en",
     "description": "了解评估机构需要哪些访问权限、如何保持独立，以及怎样公开可核对的风险结论。",
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "1904f8bba1d14b26",
+    "company": "Google",
+    "title": "Using decision models with A2UI",
+    "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "在 A2UI 中使用决策模型",
+    "original_language": "en",
+    "description": "理解生成交互界面的工作流程，以及决策模型如何参与界面与文本响应的选择。",
+    "author": [
+      "Greg Spencer",
+      "Vishal Motwani"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "19472db6d6f483d5",
@@ -2104,6 +2169,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "1f7f5610adb9789f",
+    "company": "独立作者",
+    "title": "Introducing Sunlight",
+    "url": "https://huggingface.co/blog/arthu1/introducing-sunlight",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "Sunlight 小型稀疏 Transformer 架构",
+    "original_language": "en",
+    "description": "了解作者公开的模型架构、专家路由和单 GPU 训练实践。",
+    "author": "Nova Devs / Arthur",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "20098dd31ad4a35c",
     "company": "Anthropic",
     "title": "Anthropic Education Report: How educators use Claude",
@@ -2171,6 +2249,19 @@
       "Bas Westerbaan"
     ],
     "added_on": "2026-12-02"
+  },
+  {
+    "article_id": "20a821444f3f684f",
+    "company": "OpenAI",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development/",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "新一代游戏开发方式",
+    "original_language": "en",
+    "description": "通过原创游戏的案例了解 AI 在游戏原型、资产制作和开发工作流中的用途。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/index/next-generation-game-development/",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "20a930aebfd2490c",
@@ -2629,6 +2720,18 @@
     "added_on": "2026-12-17"
   },
   {
+    "article_id": "268ed2e6b60f4ecd",
+    "company": "OpenAI",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "GPT-Ada 帮助物理学家推进长期未解决的问题",
+    "original_language": "en",
+    "description": "通过两篇预印本了解 Voyager 中的 GPT-Ada 怎样参与理论物理研究。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "26b4e01c469da5de",
     "company": "Anthropic",
     "title": "A research agenda for the Economic Futures Research Fund",
@@ -3002,6 +3105,18 @@
       "Ananya Bhattacharya"
     ],
     "added_on": "2026-12-14"
+  },
+  {
+    "article_id": "2c3b122ae57e3ceb",
+    "company": "Anthropic",
+    "title": "How AI is changing AI research",
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "AI 正在如何改变 Anthropic 的 AI 研究",
+    "original_language": "en",
+    "description": "观察研究人员使用智能体的开销、任务分工和自动化程度，以及内部数据所呈现的变化。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "2c405db9d8c24d39",
@@ -3389,6 +3504,18 @@
     "added_on": "2026-12-02"
   },
   {
+    "article_id": "3048c3697ae6e6f2",
+    "company": "Anthropic",
+    "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://claude.com/changelog/structured-outputs-v2",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 更新结构化输出行为",
+    "original_language": "en",
+    "description": "核对新模型的 Schema 匹配保证及应用集成需调整的地方。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "306779937977416c",
     "company": "Anthropic",
     "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
@@ -3516,6 +3643,18 @@
     "description": "说明怎样在开发、验证和发布阶段管理智能体版本及配置。",
     "author": "Bala Venkataraman",
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "324818f1b837d9e5",
+    "company": "Anthropic",
+    "title": "Updating Claude’s constitution",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 更新 Claude 的宪法",
+    "original_language": "en",
+    "description": "了解更新后的 Claude 行为原则、训练中的用途及主要修订内容。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "325ee78cf209aa47",
@@ -3818,6 +3957,18 @@
       "Santosh Shankar"
     ],
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "35b22862b4a6296d",
+    "company": "AWS",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "使用 Amazon Bedrock AgentCore 的数据集生成来校准 LLM 评委",
+    "original_language": "en",
+    "description": "了解如何生成评测数据并结合专家判断校准自动评估。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "35b3d6f6e38c42c5",
@@ -4366,6 +4517,18 @@
     "added_on": "2026-12-09"
   },
   {
+    "article_id": "3c9afade59e15c89",
+    "company": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "OpenAI 在 Daybreak 推出 GPT-6.2 Cyber 与网络安全模型",
+    "original_language": "en",
+    "description": "了解面向网络安全研究的模型发布、风险评估与防御用途的访问安排。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "3c9cb5abeff969ad",
     "company": "Anthropic",
     "title": "Claude Tag is now generally available in Slack",
@@ -4486,6 +4649,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "3dfe39ce7564497d",
+    "company": "独立作者",
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 介绍 Datasette Files 文件管理插件",
+    "original_language": "en",
+    "description": "了解数据应用中如何利用 Datasette 管理文件与相关记录。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "3e26c8620dd7a58a",
     "company": "Anthropic",
     "title": "Evaluating and mitigating the growing risk of LLM-discovered 0-days",
@@ -4568,6 +4744,18 @@
       "Ryan Babbush"
     ],
     "added_on": "2026-11-24"
+  },
+  {
+    "article_id": "3ffdcc5ef2816fd8",
+    "company": "AWS",
+    "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+    "date": "2026-12-07",
+    "topic": "research",
+    "title_zh": "在 AgentCore 上用强化学习优化生物医学数据库智能体",
+    "original_language": "en",
+    "description": "从研究数据库任务出发了解强化学习训练和智能体评估。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "40246fadd0184db6",
@@ -5126,6 +5314,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "454c1a6080b4d980",
+    "company": "Google DeepMind",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "date": "2026-12-10",
+    "topic": "research",
+    "title_zh": "AlphaFold Kinome：描绘细胞内部的信号连接",
+    "original_language": "en",
+    "description": "了解新的蛋白结构模型如何研究激酶与细胞信号通路间的关系。",
+    "author": "AlphaFold Kinome team",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "457c231f24523e06",
     "company": "独立作者",
     "title": "Datasette Agent—an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -5578,6 +5779,18 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "4d2bce04f18ec074",
+    "company": "AWS",
+    "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "通过 Nasuni 与 Bedrock AgentCore 治理 AI 对文件数据的访问",
+    "original_language": "en",
+    "description": "了解通过 MCP 接入企业文件数据、访问控制以及系统集成。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "4d418dad93eb839e",
     "company": "Anthropic",
     "title": "The \"think\" tool: Enabling Claude to stop and think in complex tool use situations",
@@ -5869,6 +6082,25 @@
     "topic": "research",
     "title_zh": "Claude 玩转机器人",
     "chinese_archived": true
+  },
+  {
+    "article_id": "52890464b930b8e6",
+    "company": "NVIDIA",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "在 Isaac Sim 和 Jetson Orin Nano 中实现 Microduck 的智能体控制",
+    "original_language": "en",
+    "description": "通过机器人示例了解仿真、视觉理解、导航与智能体集成。",
+    "author": [
+      "Oluwaseun Doherty",
+      "Oyindamola Omotuyi",
+      "Aditya Sahu",
+      "Aaron Young",
+      "Chitoku Yato"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "52c1c2def0184008",
@@ -6270,6 +6502,18 @@
       "Wesley Graybill"
     ],
     "added_on": "2026-12-09"
+  },
+  {
+    "article_id": "5685e97eef09b169",
+    "company": "Anthropic",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
+    "original_language": "en",
+    "description": "了解两款模型在编程、专业任务、设计、评测和安全方面的更新及使用条件。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "570615e019d1cc74",
@@ -6827,6 +7071,31 @@
     "added_on": "2026-11-23"
   },
   {
+    "article_id": "5dd253c9fad53f41",
+    "company": "AWS",
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "AWS 介绍基于 Nitro 的第五代 Elastic Fabric Adapter",
+    "original_language": "en",
+    "description": "从高性能网络的设计历史了解新一代 EFA 在大型计算与 GPU 集群中的用途。",
+    "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "5deaeedc4f145dbf",
+    "company": "Google",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "date": "2026-12-18",
+    "topic": "research",
+    "title_zh": "Google 2026 年研究回顾：迈向智能体时代",
+    "original_language": "en",
+    "description": "回顾模型、计算基础设施、科学工具和研究成果。",
+    "author": "James Manyika",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "5def06b3ba248d20",
     "company": "独立作者",
     "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
@@ -7156,6 +7425,19 @@
     "description": "说明相关项目的源码入口及开发者迁移时需要核对的路径。",
     "author": "Natalie Kershaw",
     "added_on": "2026-12-17"
+  },
+  {
+    "article_id": "6209fa7f15159461",
+    "company": "Adaption Labs",
+    "title": "AutoScientist: Automating the Science of Model Training",
+    "url": "https://huggingface.co/blog/adaptionlabs/autoscientist-automating-model-training",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "AutoScientist：自动化模型训练实验",
+    "original_language": "en",
+    "description": "了解该团队如何把自适应数据和模型训练研究组织为自动化实验流程。",
+    "author": "Brittnee Anderson",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "62c583fb4c6af13a",
@@ -7497,6 +7779,24 @@
     "chinese_archived": true
   },
   {
+    "article_id": "67626c11204e8ab4",
+    "company": "Liquid AI",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "Liquid AI 推出面向 LFM3 的 DFlash2 推测解码模型",
+    "original_language": "en",
+    "description": "介绍草稿树、专用草稿模型训练及作者测试的笔记本和手机推理速度。",
+    "author": [
+      "xx",
+      "Leonie Monigatti",
+      "Tarek Dakhran",
+      "Yuri Khrustalev"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "6780146caf69b316",
     "company": "Anthropic",
     "title": "Rust SDK for the Claude API is now available",
@@ -7520,6 +7820,18 @@
     "description": "介绍 Eclipse 插件如何把 Gemini 编码智能体和任务协作功能带入现有开发环境。",
     "author": "Blanca Delgado",
     "added_on": "2026-12-04"
+  },
+  {
+    "article_id": "679a6df9f788a238",
+    "company": "Anthropic",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "Claude Opus 5.6 默认要求数据保留",
+    "original_language": "en",
+    "description": "核对模型迁移时的数据保留规则及符合条件的零数据保留用户应关注的变化。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "679ab5614dea0d16",
@@ -8251,6 +8563,18 @@
       "Nirmal Kumar"
     ],
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "708bcd28bf9e0c8d",
+    "company": "AWS",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "AWS 上推出 Claude Opus 5.6 和 Claude Sonnet 5.6",
+    "original_language": "en",
+    "description": "梳理 Bedrock 和 AWS 上的 Claude Platform 的使用入口、模型组合及数据保留规则。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "70b5f85577803d02",
@@ -9094,6 +9418,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "7b4968b29b556a7c",
+    "company": "GitHub",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "GitHub 员工日常使用的 Copilot Skills",
+    "original_language": "en",
+    "description": "通过员工的实际案例了解如何定义、运行和验证可重复使用的技能。",
+    "author": "Ashley Wolf",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "7b57c749250dd40e",
     "company": "Anthropic",
     "title": "Anthropic and Salesforce expand partnership to bring Claude to regulated industries",
@@ -9521,6 +9858,22 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "80d88fd69c14083c",
+    "company": "OpenAI",
+    "title": "Web-based agent collaboration with dots",
+    "url": "https://developers.openai.com/blog/webmcp-with-dots",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "使用 WebMCP 实现 dots 与网站智能体的协作",
+    "original_language": "en",
+    "description": "通过预约场景了解用户智能体与网站智能体如何协商上下文、状态与操作。",
+    "author": [
+      "Vik Bomma",
+      "Kevin Alwell"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "80edea19d5fdcf28",
     "company": "Google DeepMind",
     "title": "Introducing Gemini 4 Hydrogen",
@@ -9922,6 +10275,18 @@
     "topic": "archive",
     "title_zh": "Anthropic 与英国政府签署谅解备忘录，探索 AI 如何变革英国公共服务",
     "chinese_archived": true
+  },
+  {
+    "article_id": "8613b98d30c20058",
+    "company": "Anthropic",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "date": "2026-12-15",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 披露并处置使用 Claude 的欺骗性招募活动",
+    "original_language": "en",
+    "description": "阅读有关平台滥用识别、调查和跨平台应对的安全报告。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "863a868eba2c8abf",
@@ -10381,6 +10746,19 @@
     "added_on": "2026-12-20"
   },
   {
+    "article_id": "8b09c9326c179720",
+    "company": "OpenAI",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "date": "2026-12-10",
+    "topic": "research",
+    "title_zh": "利用 AI 重构分子结构",
+    "original_language": "en",
+    "description": "了解 CryoAnalysisBench 如何评估前沿模型辅助冷冻电镜分析的能力。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/index/reconstructing-molecular-structures-with-ai/",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "8b3ae0f2ad6b9568",
     "company": "GitHub",
     "title": "How to use evals to make GitHub Copilot more effective",
@@ -10820,6 +11198,19 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "917c16d1e3902ffb",
+    "company": "OpenAI",
+    "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+    "date": "2026-12-11",
+    "topic": "engineering",
+    "title_zh": "Mozilla 如何借助 GPT‑6 Cyber 发现 146 个 Firefox 漏洞",
+    "original_language": "en",
+    "description": "从 Mozilla 的案例了解 AI 辅助的漏洞发现、验证和软件安全加固流程。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/mozilla-firefox-security/",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "9191d43918fc91a1",
     "company": "Kimi",
     "title": "Kimi Code CLI v2.6.0",
@@ -11178,6 +11569,18 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "962be7f3f9979746",
+    "company": "Anthropic",
+    "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Claude 5.6 改变思考摘要的流式返回方式",
+    "original_language": "en",
+    "description": "了解 API 中思考摘要何时返回，以及消费流式事件的客户端行为变化。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "964fcb0853dc7408",
     "company": "OpenAI",
     "title": "How we detect frontier model misalignment",
@@ -11216,6 +11619,19 @@
       "RockyRhodes"
     ],
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "96797d54344c3997",
+    "company": "vLLM",
+    "title": "Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware",
+    "url": "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "vLLM Semantic Router 推出可直接运行的智能体路由配方",
+    "original_language": "en",
+    "description": "了解怎样选择场景、配置模型和硬件并启动语义路由。",
+    "author": "vLLM Team",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "968472e44aae20b1",
@@ -11292,6 +11708,19 @@
     "original_language": "en",
     "description": "从 LangSmith 的变化看如何围绕 Agent 组织追踪和调试。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "97a78e58d22a8f43",
+    "company": "Cinemagic",
+    "title": "Checking AI-generated video with NVIDIA Nemotron: what worked, what didn't",
+    "url": "https://huggingface.co/blog/Cinemagic/checking-ai-generated-video-with-nvidia-nemotron-w",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "使用 NVIDIA Nemotron 检查 AI 生成的视频质量",
+    "original_language": "en",
+    "description": "了解作者在 53 个视频样本上的自动初筛实验和局限。",
+    "author": "Maker Ai",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "97b257fa17e97865",
@@ -11926,6 +12355,30 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9e52ca747cf14261",
+    "company": "Kimi",
+    "title": "Kimi Code CLI 2.10.2",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.2",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Kimi Code CLI 2.10.2 修复思考消息和上下文压缩",
+    "original_language": "en",
+    "description": "查看 Anthropic 工具调用、工具更新通知以及接近上下文上限时的会话修复。",
+    "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "9e543fcbff617f40",
+    "company": "AWS",
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "SnapLogic 与 AgentCore 迁移传统 ETL 工作流",
+    "original_language": "en",
+    "description": "通过案例了解传统数据集成流程的迁移、架构和智能体辅助方式。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "9e5e9682128d06c8",
     "company": "Anthropic",
     "title": "When AI builds itself",
@@ -12004,6 +12457,18 @@
     "topic": "archive",
     "title_zh": "前沿 AI 为何需要透明度",
     "chinese_archived": true
+  },
+  {
+    "article_id": "9f45172e79a0ef89",
+    "company": "Anthropic",
+    "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://claude.com/changelog/better-time-estimates",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Claude 5.6 改善模型对任务耗时的估计",
+    "original_language": "en",
+    "description": "了解 API 如何利用生成速度信息改善模型对自身工作耗时的估计。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "9f6c1d6cd55f3820",
@@ -12118,6 +12583,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a09bb12f9ff0c34f",
+    "company": "Cloudflare",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "date": "2026-12-09",
+    "topic": "evaluation",
+    "title_zh": "Cloudflare 开源新版安全审计技能",
+    "original_language": "en",
+    "description": "了解研究团队如何从实际安全审计中的发现和遗漏改进审计方法。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "a0b19e742f411ab0",
     "company": "Microsoft",
     "title": "What is Microsoft Web IQ? Web grounding powering ChatGPT, Mistral and Copilot",
@@ -12217,6 +12694,23 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a2d34a3dbf47f7fc",
+    "company": "LiteRT Community",
+    "title": "Muse Glimmer 1.5 30B on LiteRT-LM: 720K context on a 24 GB RTX 4090, single model file across platforms",
+    "url": "https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "在 RTX 4090 上用 LiteRT-LM 运行 Muse Glimmer 1.5 30B",
+    "original_language": "en",
+    "description": "查看单文件模型的跨平台部署、量化、长上下文与设备资源测试。",
+    "author": [
+      "Jingjiang Li",
+      "Weiyi Wang",
+      "SF"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "a2f9643b686c8984",
     "company": "Anthropic",
     "title": "Seven security projects for defenders to start now",
@@ -12314,6 +12808,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a3ce5f624750b8bc",
+    "company": "AWS",
+    "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+    "date": "2026-12-07",
+    "topic": "engineering",
+    "title_zh": "CNX 在 Amazon Bedrock 上构建受治理的企业智能体",
+    "original_language": "en",
+    "description": "通过案例了解企业 AI 助手的权限边界和多智能体数据编排。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "a401628e25e3fc9d",
     "company": "Anthropic",
     "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
@@ -12359,6 +12865,28 @@
     "description": "介绍如何在既有安全告警和审查流程中采用自动修复建议。",
     "author": "Laura Jiang",
     "added_on": "2026-11-24"
+  },
+  {
+    "article_id": "a4e48e790cbbeccd",
+    "company": "LeRobot",
+    "title": "Unfolding Robotics: The Open-Source Recipe for Teaching a Robot to Fold Your Clothes",
+    "url": "https://huggingface.co/blog/lerobot/robot-folding",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "教机器人折叠衣物的开源技术方案",
+    "original_language": "en",
+    "description": "通过完整案例了解机器人的硬件、数据收集、训练和任务评估。",
+    "author": [
+      "Pepijn Kooijmans",
+      "Steven Palma",
+      "Caroline Pascal",
+      "Khalil Meftah",
+      "Martino Russi",
+      "Nicolas Rabault",
+      "Leandro von Werra",
+      "Thomas Wolf"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "a51a3ff8d7ee533d",
@@ -12486,6 +13014,30 @@
     "description": "梳理从编辑器、PR 审查到长期维护中的安全检查，以及工程师如何核对自动分析的结果。",
     "author": "Pierre Tempel",
     "added_on": "2026-12-03"
+  },
+  {
+    "article_id": "a64b981f74fa1d8f",
+    "company": "AWS",
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "用 Bedrock 和 Redshift 将 AI 发现的文档关联规则编码",
+    "original_language": "en",
+    "description": "了解如何发现、规范化和执行文档之间的关联规则。",
+    "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "a6604a8e376976c0",
+    "company": "AWS",
+    "title": "Cyber security LLM training and long-context inference at TrendAI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "TrendAI 分享安全领域 LLM 的训练与长上下文推理实践",
+    "original_language": "en",
+    "description": "了解领域模型训练、推理基础设施、性能和评估设计。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "a66075dc0af41a68",
@@ -12627,6 +13179,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a70ebebad4f48ceb",
+    "company": "Microsoft",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "date": "2026-12-14",
+    "topic": "evaluation",
+    "title_zh": "Microsoft 研究模型修改对安全防护的影响和训练防御",
+    "original_language": "en",
+    "description": "阅读模型安全防护稳定性的评估及作者提出的训练防御研究。",
+    "author": "Mark Russinovich",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "a734da9d3a1d8760",
     "company": "ggml-org",
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -12696,6 +13261,18 @@
     "description": "区分用来验证想法的临时产物与团队反复使用的工具，看看团队如何维护后者。",
     "author": "Kevin Martin",
     "added_on": "2026-12-17"
+  },
+  {
+    "article_id": "a7bafc33528c8240",
+    "company": "Kimi",
+    "title": "Kimi Code Desktop 1.7.2",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.2",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "Kimi Code Desktop 1.7.2 修复工具调用与长会话显示",
+    "original_language": "en",
+    "description": "梳理桌面端对 Anthropic 思考消息、MCP 启动及会话显示的修复。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "a7c2e8371b3c255d",
@@ -12891,6 +13468,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "aadbf539a4c43c52",
+    "company": "Microsoft",
+    "title": "Azure Functions Hosted Skills, Meet The Squish",
+    "url": "https://developer.microsoft.com/blog/azure-functions-hosted-skills/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Azure Functions Hosted Skills 的用途与实例",
+    "original_language": "en",
+    "description": "通过实例了解将技能托管为云函数时的运行方式和应用场景。",
+    "author": "Matt Soucoup",
+    "aliases": [
+      "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "aaef033dfabe2831",
     "company": "Anthropic",
     "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
@@ -13067,6 +13660,29 @@
       "Pengrong Xie"
     ],
     "added_on": "2026-12-08"
+  },
+  {
+    "article_id": "acdd06bcf7187d2c",
+    "company": "LeRobot",
+    "title": "Extensive Language Support in LeRobot Dataset",
+    "url": "https://huggingface.co/blog/lerobot/robots-that-talk",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "LeRobot 数据集扩展语言标注支持",
+    "original_language": "en",
+    "description": "梳理数据集格式、语言标注字段和机器人任务中多样指令的表达方式。",
+    "author": [
+      "Pepijn Kooijmans",
+      "Steven Palma",
+      "Caroline Pascal",
+      "Khalil Meftah",
+      "Martino Russi",
+      "Nicolas Rabault",
+      "Nikodem Bartnik",
+      "Leandro von Werra",
+      "Thomas Wolf"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "ad2c6046e8eb81ef",
@@ -13629,6 +14245,19 @@
     "added_on": "2026-12-17"
   },
   {
+    "article_id": "b285b7b2d59b1061",
+    "company": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager/",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "推出 OpenAI Voyager",
+    "original_language": "en",
+    "description": "了解面向企业与研究人员的前沿能力访问计划及其在科学、设计等领域展示的应用。",
+    "chinese_url": "https://openai.com/zh-Hans-CN/index/voyager/",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "b28ecfb79591f96a",
     "company": "Microsoft Research",
     "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
@@ -13639,6 +14268,19 @@
     "original_language": "en",
     "description": "展示如何从开发意图构建可验证的规格，并对 Agent 生成的程序进行验证。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "b307b577641c7e3f",
+    "company": "LangChain",
+    "title": "Advancing scientific discovery with Deep Agents, LangSmith and open-weight models",
+    "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+    "date": "2026-12-15",
+    "topic": "research",
+    "title_zh": "使用 Deep Agents、LangSmith 与开放权重模型辅助科学发现",
+    "original_language": "en",
+    "description": "通过科研实验案例了解长时自治智能体的工作流程、记录和结果评估。",
+    "author": "LangChain Accounts",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "b324e2c6100a62e0",
@@ -13900,6 +14542,30 @@
       "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
     ],
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "b5dace0cfeca5760",
+    "company": "LeRobot",
+    "title": "Prompting Robots with LeRobot",
+    "url": "https://huggingface.co/blog/lerobot/language-conditioned-policies",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "使用语言提示驱动 LeRobot 的机器人策略",
+    "original_language": "en",
+    "description": "介绍语言条件策略、视觉语言动作模型及相应训练配方。",
+    "author": [
+      "Pepijn Kooijmans",
+      "Steven Palma",
+      "Caroline Pascal",
+      "Khalil Meftah",
+      "Martino Russi",
+      "Nicolas Rabault",
+      "Nikodem Bartnik",
+      "HaomingSong",
+      "Maxime Ellerbach",
+      "Thomas Wolf"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "b63be8ae138dbd99",
@@ -14247,6 +14913,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "bca19a23ed1bcd08",
+    "company": "Anthropic",
+    "title": "Getting the most out of Opus 5.6",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "如何充分发挥 Opus 5.6 的能力",
+    "original_language": "en",
+    "description": "了解如何给模型分配大型任务、提供视觉材料并监督长时间运行。",
+    "author": "Addy Osmani",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "bca5bf63b0e2abb5",
     "company": "Anthropic",
     "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
@@ -14493,6 +15172,22 @@
     "description": "梳理新扩展的发布状态，以及面向 Foundry 和 Logic Apps 的部署工具变化。",
     "author": "Kristen Womack",
     "added_on": "2026-12-02"
+  },
+  {
+    "article_id": "bfaa939899a0570d",
+    "company": "独立作者",
+    "title": "Cutting parallel self-consistency p90 tail latency by 42% with exact vote-locking early-cancel",
+    "url": "https://huggingface.co/blog/geudrik/cutting-parallel-self-consistency-p90-tail-latency",
+    "date": "2026-12-21",
+    "topic": "infrastructure",
+    "title_zh": "用精确投票锁定减少并行自一致性推理的尾延迟",
+    "original_language": "en",
+    "description": "了解提前确定投票结果时停止多余推理的机制及作者测得的延迟变化。",
+    "author": [
+      "Pat",
+      "Pierre Lamy"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "bfb1dfb3f52ab1a9",
@@ -14786,6 +15481,22 @@
     "added_on": "2026-11-25"
   },
   {
+    "article_id": "c339acc5784220b4",
+    "company": "AicoLink",
+    "title": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents",
+    "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "AI 手机智能体的专用 UI 定位与低延迟交互",
+    "original_language": "en",
+    "description": "结合实体设备工作坊了解 UI 定位、语音交互和任务执行的工程挑战。",
+    "author": [
+      "Natalie Aico",
+      "CodeFace | Aico"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "c34a327604b5be4a",
     "company": "Anthropic",
     "title": "Introducing Claude Opus 5",
@@ -14977,6 +15688,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c4be88a329f7690a",
+    "company": "独立作者",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "date": "2026-12-21",
+    "topic": "perspectives",
+    "title_zh": "Simon Willison 评测 Claude Sonnet 5.6 和 Opus 5.6",
+    "original_language": "en",
+    "description": "阅读作者对模型能力、视觉任务示例和使用限制的观察。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "c4f6b71acc4936ff",
     "company": "Anthropic",
     "title": "Project Swap: What happens when agents trade for us?",
@@ -14985,6 +15709,19 @@
     "topic": "research",
     "title_zh": "Project Swap：当智能体替我们做交易时会发生什么？",
     "chinese_archived": true
+  },
+  {
+    "article_id": "c55ac896ce09b958",
+    "company": "Google",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "date": "2026-12-17",
+    "topic": "research",
+    "title_zh": "Google 推出生物医学 EmbeddingGemma",
+    "original_language": "en",
+    "description": "了解面向医疗和科研数据的嵌入模型如何连接图像、文本和单细胞信息。",
+    "author": "Pranav Palleti",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "c56678d58b5fbbb5",
@@ -15066,6 +15803,18 @@
     "added_on": "2026-12-08"
   },
   {
+    "article_id": "c6c0d459a275516c",
+    "company": "AWS",
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+    "date": "2026-12-16",
+    "topic": "engineering",
+    "title_zh": "Sevii 使用 Amazon Bedrock 构建自治网络防御智能体",
+    "original_language": "en",
+    "description": "通过企业案例了解安全运营告警调查、编排和人工审核工作流。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "c6e61876e8642075",
     "company": "Anthropic",
     "title": "2026 Agentic Coding Trends Report",
@@ -15102,6 +15851,25 @@
     "description": "介绍 Kiro Crew、Amplify 和 AWS Emulator，覆盖从协作编写到本地测试与部署的环节。",
     "author": "Eric Johnson",
     "added_on": "2026-12-02"
+  },
+  {
+    "article_id": "c752ab44ff93e613",
+    "company": "TNG Technology Consulting",
+    "title": "Multi-Agent RL: Teaching LLMs to Coordinate",
+    "url": "https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "多智能体强化学习：训练 LLM 协同完成任务",
+    "original_language": "en",
+    "description": "比较团队协作环境、训练流程与智能体协调行为的实验。",
+    "author": [
+      "Fabian Klemm",
+      "Robert Dahlke",
+      "Lars Reimann",
+      "Andreas Rabenstein",
+      "Henrik Klagges"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "c765441e9673d957",
@@ -15351,6 +16119,18 @@
     "description": "梳理文件系统、分层工具、缓存、子 Agent 与记忆设计。",
     "author": "Lance Martin",
     "chinese_archived": true
+  },
+  {
+    "article_id": "c9e015605be1a0a9",
+    "company": "Anthropic",
+    "title": "Sharing our current approach to aligning Claude",
+    "url": "https://www.anthropic.com/research/aligning-claude",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 分享目前对 Claude 进行对齐的方法",
+    "original_language": "en",
+    "description": "通过两份技术报告了解其对齐训练流程、行为评估和研究方向。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "c9e260814e66b368",
@@ -15739,6 +16519,31 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "cd87ee94e4fbf958",
+    "company": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "date": "2026-12-15",
+    "topic": "evaluation",
+    "title_zh": "动态 Weird Machine 编程与漏洞可利用性研究",
+    "original_language": "en",
+    "description": "从防御研究角度了解模型发展对漏洞风险评估和修复优先级的影响。",
+    "author": "Dave Aitel",
+    "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "cdbe1e428de9183a",
+    "company": "Anthropic",
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "Claude 3D Builds 将想法转化为可制作的三维模型",
+    "original_language": "en",
+    "description": "了解从描述需求到设计、试用和制作三维物件的产品工作流。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "cdd8d819f4855db7",
     "company": "Anthropic",
     "title": "Improving Fable 5's biology safeguards",
@@ -15749,6 +16554,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "ce1bc9103a005887",
+    "company": "独立作者",
+    "title": "Compare datasets from embeddings",
+    "url": "https://huggingface.co/blog/Yann-CV/goldener-match-datasets-from-embeddings",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "利用嵌入向量比较数据集",
+    "original_language": "en",
+    "description": "通过推荐系统示例了解怎样衡量数据分布变化及样本间的匹配关系。",
+    "author": "Yann Chene",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "ce43ddffc7da364d",
     "company": "Anthropic",
     "title": "What work can robots do?",
@@ -15757,6 +16575,31 @@
     "topic": "research",
     "title_zh": "机器人能做哪些工作？",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ce451eabc1a769e0",
+    "company": "vLLM",
+    "title": "Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM",
+    "url": "https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing",
+    "date": "2026-12-12",
+    "topic": "infrastructure",
+    "title_zh": "Cov-EPLB：面向 MoE 推理的协方差感知专家负载均衡",
+    "original_language": "en",
+    "description": "了解作者如何分析专家并行的负载波动，并评测专家放置和负载均衡方法。",
+    "author": "vLLM Team",
+    "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "cec664ed8f1521a9",
+    "company": "Anthropic",
+    "title": "Thinking is always on in Claude Sonnet 5.6",
+    "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Claude Sonnet 5.6 始终启用思考",
+    "original_language": "en",
+    "description": "了解迁移 API 请求时与思考配置有关的兼容性变化。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "ceee0da278a4d968",
@@ -16196,6 +17039,18 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "d44f6fc84e6274bb",
+    "company": "Anthropic",
+    "title": "You can now choose a model and effort level in Claude Duet",
+    "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "Claude Duet 支持在更多方案中选择模型和推理强度",
+    "original_language": "en",
+    "description": "查看 Claude Duet 的模型选择、推理强度和组织管理条件。",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "d45b7e372b6c2dbe",
     "company": "Anthropic",
     "title": "Anthropic Economic Index data release : December 2026",
@@ -16253,6 +17108,22 @@
     "original_language": "en",
     "description": "介绍防御研究、漏洞协调以及机构合作的安排。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "d479c9a88cf52121",
+    "company": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "2026-12-15",
+    "topic": "research",
+    "title_zh": "Gemini 4 如何帮助科学家加速研究",
+    "original_language": "en",
+    "description": "从量子物理、蛋白结构和其他科研案例了解模型的应用与研究验证。",
+    "author": "Google DeepMind Science team",
+    "aliases": [
+      "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "d481cd87ba49c2ba",
@@ -16392,6 +17263,22 @@
     "author": "MiniMax",
     "chinese_url": "https://www.minimax.cn/blog/m4-rl-mopd",
     "added_on": "2026-12-17"
+  },
+  {
+    "article_id": "d5f66f509930544b",
+    "company": "Google DeepMind",
+    "title": "Introducing Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "date": "2026-12-18",
+    "topic": "research",
+    "title_zh": "Google 推出 Gemini Helium",
+    "original_language": "en",
+    "description": "了解这款面向高频任务的模型在速度、编程、知识工作和自动化方面的定位。",
+    "author": "Koray Kavukcuoglu",
+    "aliases": [
+      "https://deepmind.google/blog/introducing-gemini-helium/"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "d5f9dbd62b3ecc11",
@@ -16587,6 +17474,19 @@
     "title_zh": "深度神经网络真的严重过拟合了吗？",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "d7b60c562b3e1092",
+    "company": "独立作者",
+    "title": "One engine for an AI agent's memory: rows, vectors, graph and text in one transaction, over the PostgreSQL protocol",
+    "url": "https://huggingface.co/blog/prabhatkr/unified-engine-for-ai-agents",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "在一个事务中存放智能体的记录、向量、图和文本记忆",
+    "original_language": "en",
+    "description": "了解作者如何用多模型数据库整合智能体记忆，并讨论一致性和运行开销。",
+    "author": "Prabhat",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "d7d85a7e9e59476d",
@@ -17031,6 +17931,18 @@
     "description": "通过跨页汇总和图表证据等例子，说明何时需要分步查找证据和核算结果。",
     "author": "Joe Filcik",
     "added_on": "2026-12-06"
+  },
+  {
+    "article_id": "dddb47cfb9befdde",
+    "company": "Anthropic",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "Anthropic 试行 AI 自我改进速度限制",
+    "original_language": "en",
+    "description": "阅读有关前沿模型内部使用等待期的试点、政策落实和试点结果。",
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "ddf7fd857d1aec52",
@@ -18032,6 +18944,19 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "eb1cf4d9b4e34797",
+    "company": "独立作者",
+    "title": "Training a Small Swarm to Build Together",
+    "url": "https://huggingface.co/blog/anakin87/qwen-craft-crew",
+    "date": "2026-12-21",
+    "topic": "research",
+    "title_zh": "训练一组小模型协作完成制作任务",
+    "original_language": "en",
+    "description": "了解作者构建的协作环境、GRPO 训练及任务完成率和沟通行为的实验。",
+    "author": "Stefano Fiorucci",
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "eb2701ff66febea2",
     "company": "Allen Institute for AI",
     "title": "RoboTrack: Point tracking for real-world robotic manipulation",
@@ -18089,6 +19014,22 @@
     "title_zh": "我们为何思考",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ebba7d7b1d91adf3",
+    "company": "Google DeepMind",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "2026-12-16",
+    "topic": "research",
+    "title_zh": "Google DeepMind 推进 Gemini Titanium 网络防御研究",
+    "original_language": "en",
+    "description": "了解其网络安全模型、防御研究合作、评估和早期访问安排。",
+    "author": "Raluca Ada Popa",
+    "aliases": [
+      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    ],
+    "added_on": "2026-12-22"
   },
   {
     "article_id": "ebbfe3d9f0b37257",
@@ -19551,5 +20492,17 @@
     "topic": "engineering",
     "title_zh": "构建高效的智能体",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ffed4729e9a09a61",
+    "company": "Anthropic",
+    "title": "Admin API now returns Claude Academy enrollments",
+    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+    "date": "2026-12-21",
+    "topic": "engineering",
+    "title_zh": "Claude Admin API 支持读取 Academy 课程报名记录",
+    "original_language": "en",
+    "description": "查看企业组织如何通过只读 API 获取课程报名、状态和完成记录。",
+    "added_on": "2026-12-22"
   }
 ]

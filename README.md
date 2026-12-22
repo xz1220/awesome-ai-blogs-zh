@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1579 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1580 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -1157,6 +1157,7 @@
 
 **Microsoft**
 
+- [Microsoft 复盘扩展到 36,000 个 rank 的 LLM 检查点协调机制](<https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/>) · 2026-12-17 · 仅原文
 - [Microsoft 更新 Foundry Local 与 ONNX Runtime 仓库组织](<https://devblogs.microsoft.com/foundry/foundry-local-repository-update/>) · 2026-12-15 · 仅原文
 - [Microsoft Foundry 公测在自有 AKS 集群运行托管智能体](<https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/>) · 2026-12-07 · 仅原文
 - [用 Foundry Managed Compute 部署开放模型](<https://devblogs.microsoft.com/foundry/managed-compute-ga/>) · 2026-11-20 · 仅原文

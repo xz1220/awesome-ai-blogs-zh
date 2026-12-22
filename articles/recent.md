@@ -4,7 +4,7 @@
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-16 至 2026-12-22（北京时间）** · **新增 317 篇**
+**2026-12-16 至 2026-12-22（北京时间）** · **新增 318 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
 
@@ -62,6 +62,7 @@
 - [MS-SWIFT 5.0：面向高效训练和智能体定制的训练框架](<https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age>) · tastelikefeet · 工程实践 · 首发 2026-12-21 · 仅原文
 - [Google 推出 Gemini Helium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/>) · Google DeepMind · 模型与研究 · 首发 2026-12-18 · 仅原文
 - [Google 2026 年研究回顾：迈向智能体时代](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>) · Google · 模型与研究 · 首发 2026-12-18 · 仅原文
+- [Microsoft 复盘扩展到 36,000 个 rank 的 LLM 检查点协调机制](<https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/>) · Microsoft · 基础设施 · 首发 2026-12-17 · 仅原文
 - [Google 推出生物医学 EmbeddingGemma](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/>) · Google · 模型与研究 · 首发 2026-12-17 · 仅原文
 - [Google DeepMind 推进 Gemini Titanium 网络防御研究](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>) · Google DeepMind · 模型与研究 · 首发 2026-12-16 · 仅原文
 - [Sevii 使用 Amazon Bedrock 构建自治网络防御智能体](<https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/>) · AWS · 工程实践 · 首发 2026-12-16 · 仅原文

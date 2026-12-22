@@ -18699,6 +18699,22 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "e8579ebd10597cde",
+    "company": "Microsoft",
+    "title": "Checkpointing LLM training at 36,000 ranks: what broke and what scaled",
+    "url": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/",
+    "date": "2026-12-17",
+    "topic": "infrastructure",
+    "title_zh": "Microsoft 复盘扩展到 36,000 个 rank 的 LLM 检查点协调机制",
+    "original_language": "en",
+    "description": "分析异步检查点协调的瓶颈与访问模式改进，比较实际负载和 36,000 个模拟 rank 的压力测试。",
+    "author": [
+      "Abhishek Verma",
+      "Sandeep Mattur"
+    ],
+    "added_on": "2026-12-22"
+  },
+  {
     "article_id": "e875e55251a75c1b",
     "company": "Qwen",
     "title": "Release v0.29.10",

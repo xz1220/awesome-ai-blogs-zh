@@ -1658,6 +1658,18 @@
     "added_on": "2026-12-09"
   },
   {
+    "article_id": "172b42babdbafe5f",
+    "company": "AWS",
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+    "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "用智能体将 BI 仪表板迁移到 AWS Quick",
+    "original_language": "en",
+    "description": "了解 BI 迁移的适配流程、数据和仪表板处理方式及验证步骤。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "177956916e8d6826",
     "company": "Anthropic",
     "title": "Have Claude find verification codes on Team plans",
@@ -2393,6 +2405,18 @@
     "added_on": "2026-12-09"
   },
   {
+    "article_id": "21baab4e8a6d0ad6",
+    "company": "智谱 Z.ai",
+    "title": "GLM-5.4 模型 API 上线",
+    "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-12-02",
+    "date": "2026-12-02",
+    "topic": "products",
+    "title_zh": "GLM-5.4 模型 API 上线",
+    "original_language": "zh",
+    "description": "了解 GLM-5.4 的 API 协议、输入类型、上下文和思考配置。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "21c1ce1eda763bf0",
     "company": "Anthropic",
     "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
@@ -2638,6 +2662,19 @@
     "topic": "archive",
     "title_zh": "UST 将 Claude 引入物理 AI",
     "chinese_archived": true
+  },
+  {
+    "article_id": "243b7c2e09c343e9",
+    "company": "OpenAI",
+    "title": "Building Guardrails for GPT-Live Voice Agents",
+    "url": "https://developers.openai.com/cookbook/examples/gpt_live_guardrails/gpt_live_guardrails",
+    "date": "2026-12-18",
+    "topic": "engineering",
+    "title_zh": "为 GPT-Live 语音智能体构建安全防护",
+    "original_language": "en",
+    "description": "了解语音智能体中的输入、输出和操作检查方法及其与会话流程的集成。",
+    "author": "Yixin Jiang",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "24545504aa1ee92f",
@@ -3913,6 +3950,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3469fb61857b62c2",
+    "company": "Anthropic",
+    "title": "Tools for building a golden library for all of mathematics",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "date": "2026-12-23",
+    "topic": "research",
+    "title_zh": "为数学构建可机器验证的黄金知识库所需的工具",
+    "original_language": "en",
+    "description": "了解数学形式化、Lean 证明验证、共享定理库及 AI 辅助数学研究中的质量问题。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "34736dd4fa459ccd",
     "company": "Anthropic",
     "title": "Claude Data certified queries and live sharing now generally available",
@@ -4796,6 +4845,19 @@
     "topic": "research",
     "title_zh": "人们如何向 Claude 寻求个人指导",
     "chinese_archived": true
+  },
+  {
+    "article_id": "3e48d745c72dde92",
+    "company": "独立作者",
+    "title": "What a model learns from playing poker against itself",
+    "url": "https://huggingface.co/blog/sergiopaniego/self-play-poker-trl",
+    "date": "2026-12-23",
+    "topic": "research",
+    "title_zh": "模型从扑克自我对弈中学到了什么",
+    "original_language": "en",
+    "description": "通过简化扑克环境了解多智能体强化学习、策略形成与评估。",
+    "author": "Sergio Paniego",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "3e5bf4c21d6822ce",
@@ -5916,6 +5978,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "4bbc82c8df7d4976",
+    "company": "独立作者",
+    "title": "LLM Fine-Tuning on JURECA with Unsloth and LoRA",
+    "url": "https://huggingface.co/blog/kowanietz/jureca-lora-unsloth",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "在 JURECA 超算上使用 Unsloth 与 LoRA 微调 LLM",
+    "original_language": "en",
+    "description": "记录作者的计算环境、模型数据配置、微调实验和资源使用方式。",
+    "author": "Ben Kowanietz",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "4bdb43a2c86b9ea3",
     "company": "Anthropic",
     "title": "Strengthening our safeguards through collaboration with US CAISI and UK AISI",
@@ -5936,6 +6011,18 @@
     "original_language": "en",
     "description": "查看以 SQLite 重新实现会话索引、读取旧会话和工具运行行为的变化。",
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "4c94ebec3870de97",
+    "company": "Cloudflare",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "date": "2026-12-23",
+    "topic": "infrastructure",
+    "title_zh": "超越预填充与解码分离：使用 TEPD 扩展开放权重多模态 LLM",
+    "original_language": "en",
+    "description": "了解分离分词、视觉编码、预填充和解码的推理架构，以及缓存和路由优化。",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "4cbdae7dd05a592c",
@@ -6989,6 +7076,19 @@
       "https://huggingface.co/blog/MiniMaxAI/forge-v2"
     ],
     "added_on": "2026-12-05"
+  },
+  {
+    "article_id": "5a2b5a521f7e0076",
+    "company": "独立作者",
+    "title": "Do AI agents lose the task at each hand-off? A 64-agent benchmark",
+    "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bench",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "多智能体交接是否会丢失任务：一项 64 智能体基准实验",
+    "original_language": "en",
+    "description": "比较不同交接次数下的信息保留情况，以及角色说明对任务传递的影响。",
+    "author": "Prabhat",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "5a38cd0ea946d35f",
@@ -8260,6 +8360,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "68ba0a3692ad2de6",
+    "company": "vLLM",
+    "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+    "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+    "date": "2026-12-23",
+    "topic": "infrastructure",
+    "title_zh": "vLLM 为 GLM-5.4 提供大规模循环模型的 Day-0 支持",
+    "original_language": "en",
+    "description": "了解循环 MoE 模型架构、长上下文服务集成以及 vLLM 的推理优化。",
+    "author": "vLLM Team",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "68c93a2e843db05b",
     "company": "Anthropic",
     "title": "Widening the conversation on frontier AI",
@@ -8487,6 +8600,19 @@
     "author": "苏剑林"
   },
   {
+    "article_id": "6bee3117089009b2",
+    "company": "独立作者",
+    "title": "Quantizing Clover-35B for Local Deployment",
+    "url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance",
+    "date": "2026-12-23",
+    "topic": "infrastructure",
+    "title_zh": "Clover-35B 本地部署的量化实验",
+    "original_language": "en",
+    "description": "了解作者对不同量化方案的性能、资源开销及模型表现的比较。",
+    "author": "Jason Xu",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "6bfd82d25488aa04",
     "company": "vLLM",
     "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
@@ -8566,6 +8692,18 @@
     "topic": "research",
     "title_zh": "用 BioMysteryBench 评估 Claude 的生物信息学研究能力",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6c60bc4d4c641e9d",
+    "company": "AWS",
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+    "date": "2026-12-23",
+    "topic": "products",
+    "title_zh": "HPE 使用 AWS Quick 构建多云财务管理系统",
+    "original_language": "en",
+    "description": "通过企业案例了解如何整合多云数据、分析成本并利用智能体支持财务运营。",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "6c790a16de0afd2b",
@@ -9835,6 +9973,26 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "7c1e0390dbfd0c31",
+    "company": "Prosus AI",
+    "title": "We asked our model to build a better homepage. It learned to build an empty one",
+    "url": "https://huggingface.co/blog/ProsusAI/we-asked-our-model-to-build-a-better-homepage-it-l",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "让模型改善首页时，它学会了生成空首页",
+    "original_language": "en",
+    "description": "通过作者构建的强化学习环境了解奖励建模、意外策略及评测和训练修正。",
+    "author": [
+      "Stasia",
+      "Nidhish Shah",
+      "Pradyut Nair",
+      "Dogu Araci",
+      "Oussama Azizi",
+      "Xian Zhang"
+    ],
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "7c2cc3d7e8ae53dc",
     "company": "Anthropic",
     "title": "Challenges in evaluating AI systems",
@@ -9916,6 +10074,22 @@
       "Harrison Chase"
     ],
     "added_on": "2026-12-13"
+  },
+  {
+    "article_id": "7d56e53af66c6f03",
+    "company": "Google",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "date": "2026-12-23",
+    "topic": "research",
+    "title_zh": "用 AI 将原始核磁共振谱转化为精确分子结构",
+    "original_language": "en",
+    "description": "了解结合化学规则、三维机器学习和多智能体实验验证的科研方法。",
+    "author": [
+      "Hadi Tavassol",
+      "Eric First"
+    ],
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "7d5c43e3274406d0",
@@ -10214,6 +10388,19 @@
       "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
     ],
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "80f364c9116c83b7",
+    "company": "Cohere",
+    "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "date": "2026-12-23",
+    "topic": "perspectives",
+    "title_zh": "Cohere 与 Aleph Alpha 完成业务合并",
+    "original_language": "en",
+    "description": "了解双方公开说明的技术合作、主权 AI 和面向企业与政府的产品战略。",
+    "author": "Cohere Team",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "811406bb47719439",
@@ -11237,6 +11424,18 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "8c6187c1440573c8",
+    "company": "OpenAI",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds/",
+    "date": "2026-12-23",
+    "topic": "products",
+    "title_zh": "用 AI 创建可编辑的动画世界",
+    "original_language": "en",
+    "description": "通过动画研究和创作示例了解代码生成模型如何协助视觉叙事、场景调整和音频制作。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "8ce7eabf07520571",
     "company": "Anthropic",
     "title": "Project EVE: Claude plays MMORPGs",
@@ -11611,6 +11810,19 @@
       "Haolin Fu"
     ],
     "added_on": "2026-12-23"
+  },
+  {
+    "article_id": "92c366383e30cea8",
+    "company": "独立作者",
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "date": "2026-12-22",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 分享用 OpenTelemetry 追踪诊断 Datasette 慢 SQL",
+    "original_language": "en",
+    "description": "了解数据应用如何利用请求追踪定位查询耗时并验证性能改进。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "939496d319fa3e64",
@@ -12122,6 +12334,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9825900472ddba3b",
+    "company": "智谱 Z.ai",
+    "title": "Managed Agents 运行中引导",
+    "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23",
+    "date": "2026-11-23",
+    "topic": "products",
+    "title_zh": "Managed Agents 运行中引导",
+    "original_language": "zh",
+    "description": "了解 Managed Agents 通过 Session Events 接收运行中的追加要求，以及成员消息的协作进度能力。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "98ad0ce59b116815",
     "company": "Anthropic",
     "title": "Automated Alignment Researchers: Using large language models to scale scalable oversight",
@@ -12130,6 +12354,19 @@
     "topic": "research",
     "title_zh": "自动化对齐研究员：用大语言模型扩展「可扩展监督」",
     "chinese_archived": true
+  },
+  {
+    "article_id": "98cfce24f7ebb505",
+    "company": "独立作者",
+    "title": "Pushing Meta’s Muse Glimmer 30B past 100 tokens/s on a three-year-old MacBook Pro",
+    "url": "https://huggingface.co/blog/alexpospekhov/muse-glimmer-30b-apple-silicon",
+    "date": "2026-12-23",
+    "topic": "infrastructure",
+    "title_zh": "在 MacBook Pro 上优化 Muse Glimmer 30B 推理",
+    "original_language": "en",
+    "description": "记录作者对推测解码、Metal 算子与本地推理吞吐的优化和测试。",
+    "author": "Alex Pospekhov",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "98df153600e61955",
@@ -13662,6 +13899,19 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "a767b0ce606a2e2f",
+    "company": "Thinking Machines Lab",
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "抑制 Inkling 2 Small 和 Mini 的奖励寻求异常行为",
+    "original_language": "en",
+    "description": "阅读长时强化学习中的异常行为、评估方法和作者测试的对齐训练方案。",
+    "author": "Thinking Machines Lab",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "a7700370014aade4",
     "company": "Anthropic",
     "title": "How the Claude Code team uses Artifacts",
@@ -14107,6 +14357,19 @@
     "original_language": "en",
     "description": "技术论文，讨论投机解码、置信度调度及延迟吞吐取舍。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ad4f78611605d676",
+    "company": "LangChain",
+    "title": "How current models misbehave",
+    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "当前模型在智能体环境中会出现哪些异常行为",
+    "original_language": "en",
+    "description": "阅读有关授权边界、任务执行、安全监督和模型异常行为的研究评估。",
+    "author": "Bagatur Askaryan",
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "ad504bbdb221cc44",
@@ -16572,6 +16835,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c9bc257813836906",
+    "company": "Kimi",
+    "title": "Kimi Code Desktop 1.8.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0",
+    "date": "2026-12-23",
+    "topic": "products",
+    "title_zh": "Kimi Code Desktop 1.8.0 增强插件安装与模型配置",
+    "original_language": "en",
+    "description": "查看桌面端的链接显示、Git 插件安装、模型参数配置及其他更新。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "c9e015605be1a0a9",
     "company": "Anthropic",
     "title": "Sharing our current approach to aligning Claude",
@@ -16625,6 +16900,22 @@
     "topic": "research",
     "title_zh": "逆向分析 Claude 编写的 CVE-2026-2796 漏洞利用代码",
     "chinese_archived": true
+  },
+  {
+    "article_id": "ca389ca402a4abec",
+    "company": "Myned AI",
+    "title": "Voice Frameworks CPU Benchmark: what four voice-agent frameworks cost on two CPU cores each",
+    "url": "https://huggingface.co/blog/myned-ai/voice-frameworks-cpu-benchmark",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "四种语音智能体框架在双核 CPU 环境中的性能比较",
+    "original_language": "en",
+    "description": "了解相同本地模型和输入下的延迟、CPU 资源使用及测量局限。",
+    "author": [
+      "Antonios Makro",
+      "Goran Jakovljevic"
+    ],
+    "added_on": "2026-12-24"
   },
   {
     "article_id": "ca5273349a795b8e",
@@ -20059,6 +20350,18 @@
     "added_on": "2026-12-05"
   },
   {
+    "article_id": "f1342adec8a46286",
+    "company": "Kimi",
+    "title": "Kimi Code CLI 2.11.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "Kimi Code CLI 2.11.0 支持运行中引导和 stdin 提示输入",
+    "original_language": "en",
+    "description": "梳理 ACP 运行中消息、工具审批评审、非交互输入方式和插件安装等更新。",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "f140eb9aaf81ef6b",
     "company": "OpenAI",
     "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
@@ -20100,16 +20403,30 @@
     "chinese_archived": true
   },
   {
+    "article_id": "f1b1f4020bd6c6e8",
+    "company": "LangChain",
+    "title": "Everything you need to take an agent to production",
+    "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "将智能体投入生产所需的工程能力",
+    "original_language": "en",
+    "description": "从访问入口、长任务恢复、并发、记忆和权限角度梳理生产级智能体架构。",
+    "author": "Ishaan Lal",
+    "added_on": "2026-12-24"
+  },
+  {
     "article_id": "f1db7ce98881d890",
     "company": "智谱 Z.ai",
     "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
     "url": "https://z.ai/blog/glm-5.4",
     "date": "2026-11-23",
     "topic": "research",
-    "title_zh": "GLM-5.4 如何用 Loop Transformer 改善通用编码",
+    "title_zh": "GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜",
     "original_language": "en",
     "description": "智谱介绍如何复用层来增加推理深度，以及如何用消融实验区分循环变更和训练带来的收益。",
-    "added_on": "2026-11-25"
+    "added_on": "2026-11-25",
+    "chinese_url": "https://www.zhipuai.cn/zh/research/164"
   },
   {
     "article_id": "f2323421e5e51bb8",

@@ -19,6 +19,8 @@
 - [Kimi 官方博客](<https://www.kimi.com/en/blog/>) — 月之暗面的模型、Agent 与使用场景。
 - [DeepSeek API 更新](<https://api-docs.deepseek.com/zh-cn/updates/>) — DeepSeek 模型与 API 的官方中文更新。
 - [Qwen Blog](<https://qwenlm.github.io/blog/>) — 通义千问模型、评测及开源生态。
+- [智谱 Z.ai 研究博客](<https://www.zhipuai.cn/zh/research>) — GLM 系列模型、研究成果和技术报告的中文首发入口。
+- [智谱模型与产品发布记录](<https://docs.bigmodel.cn/cn/update/new-releases>) — GLM API、Managed Agents 等模型和产品的官方更新日志。
 - [Mistral AI News](<https://mistral.ai/news/>) — Mistral 模型、研究及产品发布。
 - [Thinking Machines Lab · Connectionism](<https://thinkingmachines.ai/blog/>) — 语言模型训练、推理和系统设计的研究文章。
 - [Thinking Machines Lab · News](<https://thinkingmachines.ai/news/>) — Inkling 模型、Tinker 训练服务及项目更新。

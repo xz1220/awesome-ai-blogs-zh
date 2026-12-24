@@ -10,6 +10,8 @@
   {"id":"kimi","name":"Kimi 官方博客","url":"https://www.kimi.com/en/blog/","group":"labs","description":"月之暗面的模型、Agent 与使用场景。"},
   {"id":"deepseek","name":"DeepSeek API 更新","url":"https://api-docs.deepseek.com/zh-cn/updates/","group":"labs","description":"DeepSeek 模型与 API 的官方中文更新。"},
   {"id":"qwen","name":"Qwen Blog","url":"https://qwenlm.github.io/blog/","group":"labs","description":"通义千问模型、评测及开源生态。"},
+  {"id":"zhipu-research","name":"智谱 Z.ai 研究博客","url":"https://www.zhipuai.cn/zh/research","group":"labs","description":"GLM 系列模型、研究成果和技术报告的中文首发入口。"},
+  {"id":"zhipu-releases","name":"智谱模型与产品发布记录","url":"https://docs.bigmodel.cn/cn/update/new-releases","group":"labs","description":"GLM API、Managed Agents 等模型和产品的官方更新日志。"},
   {"id":"mistral","name":"Mistral AI News","url":"https://mistral.ai/news/","group":"labs","description":"Mistral 模型、研究及产品发布。"},
   {"id":"thinking-machines","name":"Thinking Machines Lab · Connectionism","url":"https://thinkingmachines.ai/blog/","group":"labs","description":"语言模型训练、推理和系统设计的研究文章。"},
   {"id":"thinking-machines-news","name":"Thinking Machines Lab · News","url":"https://thinkingmachines.ai/news/","group":"labs","description":"Inkling 模型、Tinker 训练服务及项目更新。"},

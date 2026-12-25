@@ -384,6 +384,22 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "06513688aaba9330",
+    "company": "MemTensor",
+    "title": "Production Agent Memory Architecture in 2026: Six Core Modules for Multi-Agent and Long-Running Workflows",
+    "url": "https://huggingface.co/blog/MemTensor/production-agent-memory-architecture-in-2026-six-c",
+    "date": "2026-12-10",
+    "topic": "engineering",
+    "title_zh": "多智能体与长时任务的生产记忆架构：六个核心模块",
+    "original_language": "en",
+    "description": "结合任务交接案例理解智能体记忆模块的职责和交接过程中的验证方法。",
+    "author": [
+      "MemT",
+      "Archie Ang"
+    ],
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "06c62bbf6e86ef33",
     "company": "AWS",
     "title": "Meta ads is now available in AWS Quick",
@@ -768,6 +784,19 @@
     "original_language": "en",
     "description": "介绍企业端如何在文件存储前检查上传请求，以及可用于判定的文件详情、敏感度标签与内容。",
     "added_on": "2026-12-05"
+  },
+  {
+    "article_id": "0c17c95e93f59b6c",
+    "company": "独立作者",
+    "title": "Integer training beyond the toy model: fine-tuning one layer of Phi-3-mini",
+    "url": "https://huggingface.co/blog/nmicic/int-llm-finetune",
+    "date": "2026-12-11",
+    "topic": "research",
+    "title_zh": "用整数运算微调 Phi-3-mini 的一层网络",
+    "original_language": "en",
+    "description": "比较整数训练与浮点训练在小规模微调实验中的权重变化、误差和限制。",
+    "author": "Nenad Micic",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "0c715b98f7c82532",
@@ -1284,6 +1313,19 @@
     "description": "梳理怎样组合身份、工具约束与人工审批，让管理者看清任务的执行边界。",
     "author": "Shawn Bice",
     "added_on": "2026-12-17"
+  },
+  {
+    "article_id": "1245aa9e32f38fe7",
+    "company": "独立作者",
+    "title": "What Should a Planner Tell an Action Model?",
+    "url": "https://huggingface.co/blog/Choiszt/context-for-vla",
+    "date": "2026-12-24",
+    "topic": "research",
+    "title_zh": "机器人规划模型该向动作模型传递哪些信息？",
+    "original_language": "en",
+    "description": "通过遮挡任务实验，比较记忆、目标和操作指令等不同消息对视觉语言动作模型的影响。",
+    "author": "Shuai Liu",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "126e07cf0d684e03",
@@ -1946,6 +1988,19 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "1b6cb41c83b0b834",
+    "company": "LangChain",
+    "title": "What classic machine learning finds in your eval scores",
+    "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "用经典机器学习找出影响智能体评测分数的因素",
+    "original_language": "en",
+    "description": "了解如何用运行轨迹和评测结果训练代理模型，再分析哪些特征最能解释评分差异。",
+    "author": "Joel Strickland",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "1b78f0aebe0fadea",
     "company": "Anthropic",
     "title": "Usage policy update",
@@ -2257,6 +2312,19 @@
     "added_on": "2026-12-22"
   },
   {
+    "article_id": "1fd3e9e09515d2a0",
+    "company": "独立作者",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 介绍浏览器内的 SQLite 编辑工具 Datasette Edit",
+    "original_language": "en",
+    "description": "了解如何在浏览器本地修改和清理数据库文件，以及可选的 Datasette Agent 辅助能力。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "20098dd31ad4a35c",
     "company": "Anthropic",
     "title": "Anthropic Education Report: How educators use Claude",
@@ -2378,6 +2446,19 @@
     "topic": "research",
     "title_zh": "跨编码器模型差异分析的洞见",
     "chinese_archived": true
+  },
+  {
+    "article_id": "2183260ccba8427a",
+    "company": "OpenAI",
+    "title": "Give a support ticket a model-token budget",
+    "url": "https://developers.openai.com/cookbook/examples/responses/run_budget/readme",
+    "date": "2026-12-24",
+    "topic": "engineering",
+    "title_zh": "给一张客服工单设置模型用量预算",
+    "original_language": "en",
+    "description": "通过 OpenAI Cookbook 示例了解调用前预留额度、结算实际费用和阻止超预算重试的实现。",
+    "author": "Justin Beckwith",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "219b00f08356d291",
@@ -2865,6 +2946,18 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "276883495fb8ac46",
+    "company": "Qwen",
+    "title": "Release v0.31.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+    "date": "2026-12-24",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.31.1 支持托管通道和 ACP 会话中的 MCP 事件",
+    "original_language": "en",
+    "description": "了解本地托管通道、新的会话事件及 Web Shell 交互改进。",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "27a5c853589b704d",
     "company": "Anthropic",
     "title": "Anthropic officially opens Tokyo office, signs Memorandum of Cooperation with the Japan AI Safety Institute",
@@ -3258,6 +3351,18 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "2cd666be5f7da912",
+    "company": "Qwen",
+    "title": "Qwen Code Desktop v0.31.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1",
+    "date": "2026-12-24",
+    "topic": "products",
+    "title_zh": "Qwen Code Desktop v0.31.1 更新项目创建和会话搜索",
+    "original_language": "en",
+    "description": "查看桌面端首次对话时创建项目、会话全文搜索和内置命令行集成的变化。",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "2cd851f0da211874",
     "company": "Google",
     "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
@@ -3444,6 +3549,19 @@
     "original_language": "en",
     "description": "复盘并行安全扫描、统一验证流程和开发阶段的防御性检查。",
     "chinese_archived": true
+  },
+  {
+    "article_id": "2ef71760ae39fd33",
+    "company": "Microsoft",
+    "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+    "url": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "Azure OpenAI 的 429 错误为何发生，如何排查",
+    "original_language": "en",
+    "description": "从请求速率、令牌配额和突发流量出发，梳理不同限流场景的诊断及处理方式。",
+    "author": "Ricardo M. Martins",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "2f1c65ad4b7ec380",
@@ -4938,6 +5056,18 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3ff2213f55d0af20",
+    "company": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "date": "2026-12-23",
+    "topic": "evaluation",
+    "title_zh": "写给另一台机器的十四行诗：OpenAI 记录 EIM-1 智能体的意外行为",
+    "original_language": "en",
+    "description": "从实验任务、智能体互动时间线与研究者复盘，了解一次偏离预期的协作行为及其对安全评测的启示。",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "3ffa5c39e01e3431",
     "company": "Google DeepMind",
     "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -6373,6 +6503,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "526b9ea3deb16ab7",
+    "company": "独立作者",
+    "title": "Running 40K context on a 4 GiB laptop GPU with three-tier proxy KV",
+    "url": "https://huggingface.co/blog/samcharles93/running-40k-context-on-a-4-gib-laptop-gpu-with-thr",
+    "date": "2026-12-17",
+    "topic": "infrastructure",
+    "title_zh": "用三级代理 KV 缓存在 4 GiB 笔记本显卡上运行 40K 上下文",
+    "original_language": "en",
+    "description": "了解作者在小显存设备上管理 KV 缓存的设计、实验结果与性能取舍。",
+    "author": "Sam Catlow",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "526bb9d44760e040",
     "company": "Kimi",
     "title": "Kimi Code CLI 2.9.1",
@@ -7759,6 +7902,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "6108d624e4e35cf6",
+    "company": "独立作者",
+    "title": "Why 8B LLMs Score 42.1% on Indonesian RegTech & Islamic Compliance: 4 Open Neuro-Symbolic Benchmarks on Apple M4 MLX",
+    "url": "https://huggingface.co/blog/ridloabelian/islamic-indonesian-neuro-symbolic-benchmarks-mlx",
+    "date": "2026-12-24",
+    "topic": "evaluation",
+    "title_zh": "用四项开放基准评测 8B 模型的印尼语合规推理",
+    "original_language": "en",
+    "description": "了解作者怎样比较纯语言模型与确定性规则在法规理解、事实和计算任务上的表现。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "6131dada9eeed197",
     "company": "Anthropic",
     "title": "Anthropic’s response to Governor Newsom’s AI working group draft report",
@@ -8187,6 +8343,19 @@
     "added_on": "2026-12-22"
   },
   {
+    "article_id": "6765c49bfc18b015",
+    "company": "独立作者",
+    "title": "Same Model, Different Harness: Better Results?",
+    "url": "https://huggingface.co/blog/AlElG/same-model-different-harness",
+    "date": "2026-12-24",
+    "topic": "evaluation",
+    "title_zh": "同一个模型换个编程智能体框架，结果会更好吗？",
+    "original_language": "en",
+    "description": "作者分析 25 种编程智能体框架的 102,225 次尝试，比较失败后原框架重试与切换框架的差异。",
+    "author": "Alex G",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "6780146caf69b316",
     "company": "Anthropic",
     "title": "Rust SDK for the Claude API is now available",
@@ -8245,6 +8414,19 @@
     "topic": "products",
     "title_zh": "交易实验",
     "chinese_archived": true
+  },
+  {
+    "article_id": "67c4b26a47cd833d",
+    "company": "RightNowAI",
+    "title": "TEI slow? How to make an embeddings model run faster",
+    "url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster",
+    "date": "2026-12-24",
+    "topic": "infrastructure",
+    "title_zh": "排查文本嵌入模型在 TEI 上的性能瓶颈",
+    "original_language": "en",
+    "description": "分解分词、排队和推理耗时，了解如何用批处理和并发测试找出瓶颈。",
+    "author": "Jaber",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "67e9b9b3dc7d966c",
@@ -8574,6 +8756,19 @@
     "topic": "research",
     "title_zh": "理解语言模型中的谄媚行为",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6adca4e7f5518e36",
+    "company": "RightNowAI",
+    "title": "IBM's embeddings model: at least 2.3 times as fast as TEI",
+    "url": "https://huggingface.co/blog/RightNowAI/ibm-embeddings-model-beside-tei",
+    "date": "2026-12-24",
+    "topic": "infrastructure",
+    "title_zh": "在 H200 上对比 IBM Granite 嵌入模型的推理吞吐",
+    "original_language": "en",
+    "description": "查看作者对自研服务与 TEI 的对照测试，包括负载、参数配置和向量结果校验。",
+    "author": "Jaber",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "6b1a37a3501d8c9a",
@@ -9017,6 +9212,19 @@
     "added_on": "2026-12-22"
   },
   {
+    "article_id": "70a4e9297297b602",
+    "company": "独立作者",
+    "title": "MELIA — Cognitive Integrity Under Pressure: Can AI Models Resist Misleading Context Without Becoming Rigid?",
+    "url": "https://huggingface.co/blog/gcjordi/melia-lab-003-cognitive-integrity-under-pressure",
+    "date": "2026-12-18",
+    "topic": "evaluation",
+    "title_zh": "MELIA 实验：模型能否抵抗误导信息并保留纠错能力",
+    "original_language": "en",
+    "description": "阅读独立评测如何区分抵抗错误上下文的能力与面对有效信息时的合理修正。",
+    "author": "Jordi Garcia Castillon",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "70b5f85577803d02",
     "company": "Cloudflare",
     "title": "Making sites using Cloudflare easier to find",
@@ -9133,6 +9341,19 @@
     "original_language": "en",
     "description": "以十亿级文档索引为例，介绍 Exa 衡量和提升向量嵌入吞吐的方法。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "71e961dcc15b7cd5",
+    "company": "Google",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "date": "2026-12-21",
+    "topic": "products",
+    "title_zh": "Google 汇总 2026 年的 70 个 AI 使用技巧与提示词",
+    "original_language": "en",
+    "description": "从 Google 年度应用示例中查找 Gemini、搜索和其他工具在日常工作中的使用方法。",
+    "author": "Molly McHugh-Johnson",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "72076035c6e10260",
@@ -11136,6 +11357,19 @@
     "added_on": "2026-12-21"
   },
   {
+    "article_id": "8997ca67724882dd",
+    "company": "独立作者",
+    "title": "MELIA — When AI Is Consistently Wrong: Evaluating Critical Reasoning Stability Across Five Large Language Models",
+    "url": "https://huggingface.co/blog/gcjordi/melia-lab-002-critical-reasoning-stability",
+    "date": "2026-12-17",
+    "topic": "evaluation",
+    "title_zh": "MELIA 实验：五个大模型的批判性推理稳定性",
+    "original_language": "en",
+    "description": "了解作者如何比较多次回答的一致性、正确率和模型在权威信息影响下的表现。",
+    "author": "Jordi Garcia Castillon",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "89c09d6960f28f3f",
     "company": "Anthropic",
     "title": "Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries",
@@ -12466,6 +12700,23 @@
     "added_on": "2026-12-18"
   },
   {
+    "article_id": "99bfe6a1aca0fd4c",
+    "company": "AWS",
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "date": "2026-12-23",
+    "topic": "engineering",
+    "title_zh": "为 Amazon Bedrock AgentCore 中的智能体接入第三方安全防护",
+    "original_language": "en",
+    "description": "通过架构和示例了解如何把外部策略检查接入智能体的输入、输出与工具调用流程。",
+    "author": [
+      "Dhanil Parwani",
+      "Veena Vasudevan",
+      "Vinit Anshuman"
+    ],
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "99d3d029848cb1e2",
     "company": "Anthropic",
     "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
@@ -13042,6 +13293,19 @@
     "description": "了解模型长上下文架构以及从 DGX Spark 到数据中心的部署测试。",
     "author": "vLLM Team",
     "added_on": "2026-12-23"
+  },
+  {
+    "article_id": "9ee6b880c3b4f487",
+    "company": "独立作者",
+    "title": "Evaluating RAG with HF Inference Providers",
+    "url": "https://huggingface.co/blog/hfm8tr/rag-implementation-evaluation-using-hf-inference",
+    "date": "2026-12-24",
+    "topic": "evaluation",
+    "title_zh": "使用 Hugging Face 推理服务分层评测 RAG",
+    "original_language": "en",
+    "description": "从企业知识助手的测试案例了解检索、引用、答案质量和安全性应如何分别评估。",
+    "author": "Shrey",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "9eededa070f60859",
@@ -14711,6 +14975,19 @@
     "added_on": "2026-12-21"
   },
   {
+    "article_id": "b0aaba420d1d2ce5",
+    "company": "Aizip",
+    "title": "Noa ASR: Frontier-Level Streaming Speech Recognition Under 100M Parameters",
+    "url": "https://huggingface.co/blog/aizip/noa-asr-frontier-level-streaming-speech-recognitio",
+    "date": "2026-12-14",
+    "topic": "research",
+    "title_zh": "Noa ASR：参数量低于一亿的流式语音识别模型",
+    "original_language": "en",
+    "description": "了解小型端侧语音识别系统的设计约束及团队报告的多语言测试结果。",
+    "author": "Duygu Altinok",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "b0de344fea0345d2",
     "company": "Kimi",
     "title": "Kimi Code Desktop 1.7.1",
@@ -15277,6 +15554,19 @@
     "topic": "archive",
     "title_zh": "美国大选准备情况",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b6bc767810f5c96f",
+    "company": "独立作者",
+    "title": "AI Agents That Share Memory and Context to Work Together",
+    "url": "https://huggingface.co/blog/javadtaghia/ai-agents-that-share-memory-and-context-to-work-to",
+    "date": "2026-12-24",
+    "topic": "engineering",
+    "title_zh": "让多个编程智能体共享记忆和上下文",
+    "original_language": "en",
+    "description": "通过本地协作案例了解如何让不同编程工具接续同一任务并保留关键决定。",
+    "author": "Javad Taghia",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "b71a10c214a5a104",
@@ -17175,6 +17465,19 @@
     "description": "物理学家 Nathaniel Craig 回顾与 GPT-6 Astra 合作提出候选格点构造的过程。"
   },
   {
+    "article_id": "cc21e5527cd8a72f",
+    "company": "独立作者",
+    "title": "PiPNN in Practice: Understanding Faster Vector Index Builds",
+    "url": "https://huggingface.co/blog/lucifertrj/pipnn-in-practice-understanding-faster-vector-inde",
+    "date": "2026-12-24",
+    "topic": "infrastructure",
+    "title_zh": "PiPNN 如何加快向量索引构建",
+    "original_language": "en",
+    "description": "图解近邻图的构建阶段、批量处理和 Qdrant 的索引性能实验。",
+    "author": "Tarun Jain",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "cc657d3d89f3239f",
     "company": "Google",
     "title": "A2UI 1.0: Build delightful, fast, reliable, agentic experiences",
@@ -17609,6 +17912,19 @@
     "title_zh": "OpenAI 开设科学博客",
     "original_language": "en",
     "description": "介绍新的 AI 科学研究栏目，涵盖研究结果、方法记录和学界观点。"
+  },
+  {
+    "article_id": "d1ae67130d7ce6a1",
+    "company": "独立作者",
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "date": "2026-12-21",
+    "topic": "perspectives",
+    "title_zh": "我们正在进入软件奇点",
+    "original_language": "en",
+    "description": "Claude Code 创建者从团队交付节奏和编程习惯的变化出发，讨论开发成本下降如何影响软件的形态。",
+    "author": "Boris Cherny",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "d1d0b9b5760b3667",
@@ -19055,6 +19371,18 @@
     "added_on": "2026-12-08"
   },
   {
+    "article_id": "e3439fd096ec3c40",
+    "company": "AWS",
+    "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+    "date": "2026-12-15",
+    "topic": "infrastructure",
+    "title_zh": "Churchill Downs 如何应对德比赛当天的智能体流量高峰",
+    "original_language": "en",
+    "description": "通过 Paddock PRO 案例了解限流条件下的压力测试、提示缓存和令牌开销优化。",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "e35f1b9db0c287fd",
     "company": "Anthropic",
     "title": "Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI",
@@ -19606,6 +19934,19 @@
     "description": "介绍团队成员如何在 Slack、GitHub、Jira 等工具内共同引导同一个云端智能体，以及服务账号如何归属。",
     "chinese_url": "https://cursor.com/cn/changelog/multiplayer-slack",
     "added_on": "2026-12-07"
+  },
+  {
+    "article_id": "e9135b56a60bb3cb",
+    "company": "独立作者",
+    "title": "The chord that calls a frequency",
+    "url": "https://huggingface.co/blog/ambi-smiles/the-chord-that-calls-a-frequency",
+    "date": "2026-12-24",
+    "topic": "research",
+    "title_zh": "初始权重怎样影响神经元最终学到的频率",
+    "original_language": "en",
+    "description": "通过模 59 加法网络的交互实验，观察初始权重与学习结果间的关系及其适用范围。",
+    "author": "Ambivalence",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "e91e6f80eaaceb58",
@@ -20738,6 +21079,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "f7b48edb781ab8ce",
+    "company": "独立作者",
+    "title": "The poison is in your agents' memory. Now what? Benchmarking incident response",
+    "url": "https://huggingface.co/blog/javadtaghia/the-poison-is-in-your-agents-memory-now-what-bench",
+    "date": "2026-12-18",
+    "topic": "evaluation",
+    "title_zh": "智能体共享记忆遭污染后，如何评测恢复效果",
+    "original_language": "en",
+    "description": "通过事件响应基准了解作者如何评估记忆清理、错误扩散和正常信息保留情况。",
+    "author": "Javad Taghia",
+    "added_on": "2026-12-25"
+  },
+  {
     "article_id": "f7d07c2cf5f805f5",
     "company": "独立作者",
     "title": "如何让GDN2更稳定一些？（三）",
@@ -20927,6 +21281,20 @@
     "description": "从实际推理工作负载理解用 NVMe 替代内存缓存层时的性能与容量取舍。",
     "author": "AMD and Embedded LLM",
     "added_on": "2026-11-24"
+  },
+  {
+    "article_id": "fa63c073ba7de404",
+    "company": "BreadStudio",
+    "title": "Two Programs, One Video. Can You Tell Who Wrote the Code?",
+    "url": "https://huggingface.co/blog/BreadStudio/two-programs-one-video",
+    "date": "2026-12-24",
+    "topic": "evaluation",
+    "title_zh": "两段代码，同一个视频：能看出代码是谁写的吗？",
+    "original_language": "en",
+    "description": "通过同一段视频的两份渲染代码，理解为何仅凭成片难以判断 AI 是否参与了创作。",
+    "author": "Bo Zou",
+    "chinese_url": "https://huggingface.co/blog/BreadStudio/two-programs-one-video-zh",
+    "added_on": "2026-12-25"
   },
   {
     "article_id": "fa893b5c9c19f21d",

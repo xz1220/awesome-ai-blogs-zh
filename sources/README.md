@@ -59,6 +59,7 @@
 
 - [Lilian Weng · Lil'Log](<https://lilianweng.github.io/>) — 以文献和机制为主线梳理模型、训练与 Agent。
 - [Simon Willison's Weblog](<https://simonwillison.net/>) — 模型实测、工具尝试和 AI 安全观察。
+- [Boris Cherny](<https://borischerny.com/>) — Claude Code 创建者对 AI 编程、软件工程和产品开发的观察。 [订阅](<https://borischerny.com/feed.xml>)
 - [Eugene Yan](<https://eugeneyan.com/writing/>) — 生产机器学习、LLM 评测和推荐系统的实践。
 - [Chip Huyen](<https://huyenchip.com/blog/>) — 从系统设计和产品需求出发讨论 AI 工程。
 - [科学空间 · 苏剑林](<https://spaces.ac.cn/>) — 中文技术长文，关注模型结构、训练与优化器。 [订阅](<https://kexue.fm/feed>)

@@ -42,6 +42,7 @@
   {"id":"lilian-weng","name":"Lilian Weng · Lil'Log","url":"https://lilianweng.github.io/","group":"authors","description":"以文献和机制为主线梳理模型、训练与 Agent。"},
   {"id":"simon-willison","name":"Simon Willison's Weblog","url":"https://simonwillison.net/","group":"authors","description":"模型实测、工具尝试和 AI 安全观察。"},
   {"id":"boris-cherny","name":"Boris Cherny","url":"https://borischerny.com/","group":"authors","description":"Claude Code 创建者对 AI 编程、软件工程和产品开发的观察。","feeds":["https://borischerny.com/feed.xml"]},
+  {"id":"sebastian-raschka","name":"Sebastian Raschka · Ahead of AI","url":"https://sebastianraschka.com/blog/","group":"authors","description":"大模型架构、训练方法、本地推理实验与开放权重模型的技术解读。","feeds":["https://sebastianraschka.com/rss_feed.xml","https://magazine.sebastianraschka.com/feed"]},
   {"id":"eugene-yan","name":"Eugene Yan","url":"https://eugeneyan.com/writing/","group":"authors","description":"生产机器学习、LLM 评测和推荐系统的实践。"},
   {"id":"chip-huyen","name":"Chip Huyen","url":"https://huyenchip.com/blog/","group":"authors","description":"从系统设计和产品需求出发讨论 AI 工程。"},
   {"id":"kexue","name":"科学空间 · 苏剑林","url":"https://spaces.ac.cn/","group":"authors","description":"中文技术长文，关注模型结构、训练与优化器。","feeds":["https://kexue.fm/feed"]},

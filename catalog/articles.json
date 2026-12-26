@@ -1204,6 +1204,19 @@
     "added_on": "2026-12-20"
   },
   {
+    "article_id": "1053dbb9fb57eac7",
+    "company": "Diffuspace",
+    "title": "A Quick Update on Running Clover: Now Supporting SGLang, Basalt, and Strata",
+    "url": "https://huggingface.co/blog/Diffuspace/clover-local-deployment-update",
+    "date": "2026-12-25",
+    "topic": "infrastructure",
+    "title_zh": "Clover 在 SGLang、Basalt 和 Strata 上的部署进展",
+    "original_language": "en",
+    "description": "核对三个推理引擎的权重格式、运行环境和上游支持进度，区分已合并功能与实验分支。",
+    "author": "Jason Xu",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "10d2162787d225eb",
     "company": "Hugging Face",
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -2024,6 +2037,35 @@
     "chinese_archived": true
   },
   {
+    "article_id": "1be84af28b7f1236",
+    "company": "OpenAI",
+    "title": "Codex Prompting Guide",
+    "url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide",
+    "date": "2026-02-25",
+    "topic": "engineering",
+    "title_zh": "OpenAI 的 Codex 提示指南",
+    "original_language": "en",
+    "description": "通过代码修改示例学习如何界定任务、编写 AGENTS.md、限制工具使用并验证交付结果。",
+    "author": [
+      "Noah MacCallum",
+      "Brian Fioca"
+    ],
+    "added_on": "2026-12-26"
+  },
+  {
+    "article_id": "1c2758682c896683",
+    "company": "独立作者",
+    "title": "Extreme Quantization Reality Check: Flash-Offloaded 35B MoEs vs. Sensitivity-Guided Sub-2GB Edge Specialists",
+    "url": "https://huggingface.co/blog/ridloabelian/extreme-quantization-reality-check-flash-offloaded",
+    "date": "2026-12-14",
+    "topic": "infrastructure",
+    "title_zh": "极低比特量化实测：35B MoE 权重卸载与小型端侧模型的取舍",
+    "original_language": "en",
+    "description": "结合权重清单、存储读取和内存测量，考察作者如何核算本地推理的真实资源开销。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "1c4bd0f093577da4",
     "company": "Anthropic",
     "title": "Lyft to bring Claude to more than 40 million riders and over 1 million drivers",
@@ -2287,6 +2329,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "1eddb251fa207b90",
+    "company": "独立作者",
+    "title": "Introducing Open Islamic AI: An Apache-2.0 Neuro-Symbolic Standard Across MLX, ONNX & LiteRT",
+    "url": "https://huggingface.co/blog/ridloabelian/open-islamic-ai-neuro-symbolic-standard",
+    "date": "2026-12-25",
+    "topic": "evaluation",
+    "title_zh": "Open Islamic AI 提出跨 MLX、ONNX 和 LiteRT 的神经符号评测规范",
+    "original_language": "en",
+    "description": "了解社区项目如何组织可验证的领域数据、规则检查与设备端推理。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "1ef243007176e85c",
     "company": "Mistral AI",
     "title": "Introducing Mistral Large 4",
@@ -2508,6 +2563,19 @@
     "original_language": "en",
     "description": "按常见办公任务比较不同 Claude 模型，并说明哪些工作值得选用 Opus 5.5。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "21c893b5f7cd513a",
+    "company": "独立作者",
+    "title": "The US-China Open-Weight Feedback Loop",
+    "url": "https://sebastianraschka.com/blog/2026/us-china-open-weight-feedback-loop.html",
+    "date": "2026-11-21",
+    "topic": "perspectives",
+    "title_zh": "中美开放权重模型如何相互借鉴",
+    "original_language": "en",
+    "description": "沿着论文与架构组件的引用关系，回顾不同实验室间的技术交流。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "21e96d4f9b19988e",
@@ -2828,6 +2896,19 @@
     "description": "记录 Robert Wittams 怎样量化并移植 Cohere Transcribe 2 Nano，在桌面与移动端浏览器上试用实时转写。",
     "author": "Robert Wittams",
     "added_on": "2026-12-09"
+  },
+  {
+    "article_id": "25276f45c10ac3b9",
+    "company": "独立作者",
+    "title": "Muse Glimmer 1.5 vs. Qwen4",
+    "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+    "date": "2026-12-20",
+    "topic": "evaluation",
+    "title_zh": "Muse Glimmer 1.5 与 Qwen4 的本地推理对比",
+    "original_language": "en",
+    "description": "作者在相同设备上对比两款开放权重模型，另测推测解码对速度的影响。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "253cb125cc36537c",
@@ -5046,6 +5127,19 @@
     "added_on": "2026-12-23"
   },
   {
+    "article_id": "3fbbf264c926e472",
+    "company": "独立作者",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "date": "2026-12-19",
+    "topic": "research",
+    "title_zh": "循环 Transformer、DGX Spark 上的 Qwen4 与开放权重模型的差距",
+    "original_language": "en",
+    "description": "这份 12 月研究综述汇集模型架构对比、本地推理实测和开放权重进展的分析。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "3fcefcb9d9b63491",
     "company": "Anthropic",
     "title": "Introducing Bloom: an open source tool for automated behavioral evaluations",
@@ -6108,6 +6202,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "4bb83deed9165c19",
+    "company": "独立作者",
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "date": "2026-12-25",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 如何开发和发布 Datasette 插件",
+    "original_language": "en",
+    "description": "通过一个迷你图表插件，了解作者怎样结合项目模板、GitHub Actions 和 Claude Code 完成开发与发布。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "4bbc82c8df7d4976",
     "company": "独立作者",
     "title": "LLM Fine-Tuning on JURECA with Unsloth and LoRA",
@@ -6672,6 +6779,19 @@
     "original_language": "en",
     "description": "梳理早期语音系统如何演进到能根据用户需求致电商家的产品。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "5388e280773bdc3a",
+    "company": "独立作者",
+    "title": "Cut Qwen4's thinking by 57% on agent turns without fine-tuning by using logit biases",
+    "url": "https://huggingface.co/blog/pearsonkyle/reduce-qwen4-overthinking-using-logit-bias",
+    "date": "2026-12-25",
+    "topic": "engineering",
+    "title_zh": "作者如何在本地编程任务中减少 Qwen4 的重复推理",
+    "original_language": "en",
+    "description": "作者在特定模型与编程任务上测试调整少量词元的生成概率，对比推理长度和任务结果，并交代实验局限。",
+    "author": "Kyle Pearson",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "53ac09fdf54f9e72",
@@ -7890,6 +8010,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "60b367454ad94558",
+    "company": "独立作者",
+    "title": "Amazon Ergo 1.1T Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html",
+    "date": "2026-12-02",
+    "topic": "research",
+    "title_zh": "Amazon Ergo 1.1T 架构笔记",
+    "original_language": "en",
+    "description": "从模型配置和架构图理解这款万亿参数开放权重模型的层设计与计算方式。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "60e6f0629036df1b",
     "company": "vLLM",
     "title": "Migrating vLLM to the LibTorch Stable ABI",
@@ -8784,6 +8917,35 @@
     "added_on": "2026-11-22"
   },
   {
+    "article_id": "6b4655e51474ad6a",
+    "company": "OpenAI",
+    "title": "Prompt Personalities",
+    "url": "https://developers.openai.com/cookbook/examples/prompting/prompt_personalities",
+    "date": "2026-01-05",
+    "topic": "engineering",
+    "title_zh": "如何对比同一条提示词的四种回答风格",
+    "original_language": "en",
+    "description": "在固定模型、输入和事实的条件下，用 Responses API 比较不同表达风格对答案的影响。",
+    "author": [
+      "Mandeep Singh",
+      "Kathy Lau"
+    ],
+    "added_on": "2026-12-26"
+  },
+  {
+    "article_id": "6b7998cfe8416c37",
+    "company": "RightNowAI",
+    "title": "How to make a Hugging Face model faster",
+    "url": "https://huggingface.co/blog/RightNowAI/make-a-hugging-face-model-faster",
+    "date": "2026-12-25",
+    "topic": "infrastructure",
+    "title_zh": "如何定位并改善 Hugging Face 模型的推理性能",
+    "original_language": "en",
+    "description": "从模型所在设备、精度、批量大小和注意力后端入手，逐项测量推理瓶颈。",
+    "author": "Jaber",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "6bb24256b5371451",
     "company": "Kimi",
     "title": "简单谈谈 K3 的 MoE 和 Attention",
@@ -8879,6 +9041,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "6c54eaa1795d28a1",
+    "company": "独立作者",
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "date": "2026-12-03",
+    "topic": "evaluation",
+    "title_zh": "开放权重模型距离闭源前沿模型有多远？",
+    "original_language": "en",
+    "description": "作者利用历史评测成绩估算追赶时间，并解释比较指标的选择和局限。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "6c5ade233b3666fd",
     "company": "Anthropic",
     "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
@@ -8899,6 +9074,19 @@
     "original_language": "en",
     "description": "通过企业案例了解如何整合多云数据、分析成本并利用智能体支持财务运营。",
     "added_on": "2026-12-24"
+  },
+  {
+    "article_id": "6c7669ca4f0d3070",
+    "company": "独立作者",
+    "title": "What road and traffic data can't tell a crash model: Los Angeles with FARS",
+    "url": "https://huggingface.co/blog/lovedata83/road-data-crash-model",
+    "date": "2026-12-25",
+    "topic": "evaluation",
+    "title_zh": "洛杉矶交通事故预测实验：道路特征能解释多少风险？",
+    "original_language": "en",
+    "description": "通过 19,250 个路段的案例了解模型能从道路和车流量数据中学到什么，以及跨年份和区域评估的限制。",
+    "author": "Love Data",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "6c790a16de0afd2b",
@@ -9067,6 +9255,19 @@
     "topic": "research",
     "title_zh": "可解释性之梦",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6e70f3217b3aa49b",
+    "company": "独立作者",
+    "title": "Updated LLM Memory Calculator",
+    "url": "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html",
+    "date": "2026-12-14",
+    "topic": "infrastructure",
+    "title_zh": "大模型显存计算器更新：从现有显卡反查能跑的模型",
+    "original_language": "en",
+    "description": "了解如何按显存、上下文长度和预留空间筛选本地模型。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "6e7f8202885667a0",
@@ -9799,6 +10000,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "76b46f18faaab408",
+    "company": "独立作者",
+    "title": "Why 94% to 98% of Negatives Came From One Screen: Auditing Worm Lifespan ML Benchmarks",
+    "url": "https://huggingface.co/blog/DAMIcn/drugage-worm-lifespan-benchmark-audit",
+    "date": "2026-12-13",
+    "topic": "evaluation",
+    "title_zh": "五个线虫寿命预测基准中的负样本为何集中于同一批实验",
+    "original_language": "en",
+    "description": "作者追溯数据标签的来源，说明采样偏差如何影响机器学习基准的解释。",
+    "author": "Imad Charradi",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "76bd0a5c7994a326",
     "company": "Anthropic",
     "title": "Our approach to understanding and addressing AI harms",
@@ -9907,6 +10121,19 @@
     "added_on": "2026-12-20"
   },
   {
+    "article_id": "7806ad6642a88bcb",
+    "company": "独立作者",
+    "title": "Good morning, Qwen4! What a week!",
+    "url": "https://sebastianraschka.com/blog/2026/good-morning-qwen4.html",
+    "date": "2026-12-04",
+    "topic": "research",
+    "title_zh": "Qwen4 的混合注意力架构有什么新变化",
+    "original_language": "en",
+    "description": "对照 Qwen3.6 和 Qwen3.8 的架构，理解不同类型的注意力层怎样组合。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "78551721fa649370",
     "company": "OpenAI",
     "title": "Searching for distant planets with Astra",
@@ -9954,6 +10181,19 @@
     "description": "介绍如何按评分标准评估证明、构造训练反馈，并比较一个 20 亿参数模型微调前后的表现。",
     "author": "Adithya S K",
     "added_on": "2026-11-25"
+  },
+  {
+    "article_id": "78ae100da72041ca",
+    "company": "独立作者",
+    "title": "Pre-Training Without Learning Rate Decay",
+    "url": "https://sebastianraschka.com/blog/2026/llm-pretraining-without-learning-rate-decay.html",
+    "date": "2026-11-17",
+    "topic": "research",
+    "title_zh": "预训练能否省去学习率衰减阶段？",
+    "original_language": "en",
+    "description": "了解固定学习率和检查点平均的组合，以及它对训练周期规划的影响。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "78fa5e1c8ba022ca",
@@ -11077,6 +11317,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8741ebabed3837a7",
+    "company": "独立作者",
+    "title": "Where Does Europe Fit Into the Open-Weight LLM Timeline?",
+    "url": "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html",
+    "date": "2026-12-13",
+    "topic": "perspectives",
+    "title_zh": "欧洲在开放权重大模型的演进中扮演了什么角色？",
+    "original_language": "en",
+    "description": "从 Mistral 等模型用到的架构组件追溯研究成果在不同团队之间的传播。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "87717fc65423856a",
     "company": "Anthropic",
     "title": "Societal Impacts",
@@ -12102,6 +12355,19 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "93fa317ff6455201",
+    "company": "独立作者",
+    "title": "Is It Still Worthwhile to Learn How to Code Even Though the Agent Can/Will Write It?",
+    "url": "https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html",
+    "date": "2026-12-09",
+    "topic": "perspectives",
+    "title_zh": "智能体能写代码后，还值得学习编程吗？",
+    "original_language": "en",
+    "description": "Sebastian Raschka 回答读者关于编程基础、向智能体提问和判断代码质量的问题。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "942db8bd41e96f8c",
     "company": "NVIDIA",
     "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
@@ -12568,6 +12834,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "98228771d046b218",
+    "company": "独立作者",
+    "title": "What Can We Learn About Post-training From OpenAI’s Loss Curve?",
+    "url": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+    "date": "2026-12-08",
+    "topic": "research",
+    "title_zh": "从 OpenAI 的损失曲线能看出后训练的哪些作用？",
+    "original_language": "en",
+    "description": "作者将基础模型在留出代码上的损失与推理模型的评测成绩对照，讨论从中能推断出的后训练贡献。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "9825900472ddba3b",
     "company": "智谱 Z.ai",
     "title": "Managed Agents 运行中引导",
@@ -12739,6 +13018,19 @@
     "title_zh": "Transformer 家族 2.0 版",
     "author": "Lilian Weng",
     "chinese_archived": true
+  },
+  {
+    "article_id": "9a0b553675595552",
+    "company": "RightNowAI",
+    "title": "Benchmark an optimized model against stock vLLM fairly",
+    "url": "https://huggingface.co/blog/RightNowAI/benchmark-optimized-model-vs-stock-vllm",
+    "date": "2026-12-25",
+    "topic": "evaluation",
+    "title_zh": "优化后的模型和原版 vLLM 怎样做公平的性能对比",
+    "original_language": "en",
+    "description": "了解如何控制 GPU、请求负载与服务配置，并复测基线和输出质量。",
+    "author": "Jaber",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "9a0c83d52a581fd1",
@@ -13425,6 +13717,21 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9fa8e6c7105992ac",
+    "company": "DeepSeek",
+    "title": "Search API 支持图片搜索",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-12-25",
+    "date": "2026-12-25",
+    "topic": "products",
+    "title_zh": "DeepSeek Search API 支持图片搜索",
+    "original_language": "zh",
+    "description": "可用文字查找图片，也能以图片或其中一块区域寻找相似图片。更新日志列出了使用入口和计费方式。",
+    "aliases": [
+      "https://api-docs.deepseek.com/updates/#date-2026-12-25"
+    ],
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "9fcc06b5f6248614",
     "company": "OpenAI",
     "title": "Managing frontier AI risk: From training to deployment",
@@ -13914,6 +14221,19 @@
       "Chloe Kwak"
     ],
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "a618081ed92c5b7c",
+    "company": "独立作者",
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "date": "2026-12-18",
+    "topic": "research",
+    "title_zh": "Mistral 5 架构笔记",
+    "original_language": "en",
+    "description": "从模型卡与架构图的层数差异出发，了解作者如何解读 Mistral 5 的模块设计。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "a631707a165c2178",
@@ -14775,6 +15095,19 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "aeafd552aa9826e6",
+    "company": "独立作者",
+    "title": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+    "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+    "date": "2026-12-24",
+    "topic": "products",
+    "title_zh": "三款适合本地运行的大模型：Nemotron Cascade、Qwen4 和 Muse Glimmer 1.5",
+    "original_language": "en",
+    "description": "了解作者在本地模型选型时关注的能力、硬件需求和实际用途。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "aeb1b614027bf440",
     "company": "Anthropic",
     "title": "You can now enter PINs and API keys in a secure form",
@@ -14844,6 +15177,19 @@
     "description": "梳理作者提出的研究、可解释性和人工问责方法，关注人如何理解和核对系统行为。",
     "author": "Kai Chen",
     "added_on": "2026-12-15"
+  },
+  {
+    "article_id": "af72e060aa0b81b4",
+    "company": "独立作者",
+    "title": "Blood types: how a tiny transformer picks its Fourier frequencies, and what quantized training does to the pick",
+    "url": "https://huggingface.co/blog/ambi-smiles/quant-frequency-sets",
+    "date": "2026-12-18",
+    "topic": "research",
+    "title_zh": "量化训练会怎样改变小型 Transformer 选择的傅里叶频率？",
+    "original_language": "en",
+    "description": "通过模加法实验了解作者如何用浮点对照、更多随机种子和额外检验修正最初的判断。",
+    "author": "Ambivalence",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "af79c4d00da4ec45",
@@ -16022,6 +16368,19 @@
     "added_on": "2026-12-15"
   },
   {
+    "article_id": "bdb1e604d253b60f",
+    "company": "独立作者",
+    "title": "Anthropic’s Model 7 in context: Reasoning without a chain of thought, GPT-6 Astra, and the looped transformer hypothesis",
+    "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html",
+    "date": "2026-12-11",
+    "topic": "perspectives",
+    "title_zh": "如何理解 Anthropic 的 Model 7 与无显式思维链推理",
+    "original_language": "en",
+    "description": "作者对照 GPT-6 Astra 等模型，讨论基准表现与循环架构假说之间的证据边界。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "bdc4caaf08bc9b9b",
     "company": "独立作者",
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -16752,6 +17111,18 @@
     "original_language": "en",
     "description": "介绍 Codex 如何在不同操作系统上隔离命令执行并落实文件系统与网络权限。",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "c65fdced01abb526",
+    "company": "vLLM",
+    "title": "v0.36.0",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "date": "2026-12-25",
+    "topic": "infrastructure",
+    "title_zh": "vLLM v0.36.0 更新多模态模型支持、注意力和 KV 缓存",
+    "original_language": "en",
+    "description": "查看 Qwen4 MoE 的跨硬件适配，以及新版本在注意力、KV 缓存和推测解码方面的改动。",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "c68867c9d61d5c16",
@@ -18100,6 +18471,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "d3c4349c07cb783d",
+    "company": "独立作者",
+    "title": "Pre-training is (still) not plateauing",
+    "url": "https://sebastianraschka.com/blog/2026/pretraining-is-still-not-plateauing.html",
+    "date": "2026-11-22",
+    "topic": "perspectives",
+    "title_zh": "Sebastian Raschka 评析预训练是否已进入平台期",
+    "original_language": "en",
+    "description": "从公开的预训练结果出发，讨论模型规模、训练进展和后训练的相对影响。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "d3d38ded1c6032b4",
     "company": "Anthropic",
     "title": "Detecting and preventing distillation attacks",
@@ -18699,6 +19083,19 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "d9bb953a5f10e200",
+    "company": "独立作者",
+    "title": "Pacing the Frontier or Pulling Up the Ladder?",
+    "url": "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html",
+    "date": "2026-12-01",
+    "topic": "perspectives",
+    "title_zh": "如何看待前沿模型实验室保护算法秘密的倡议",
+    "original_language": "en",
+    "description": "作者回顾公开研究对模型发展的贡献，评析 Anthropic 提出的研究成果保护主张。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "d9be924d297218fe",
     "company": "Anthropic",
     "title": "Local code reviews in Claude Code now follow REVIEW.md",
@@ -19052,6 +19449,19 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "deddf62ecd01987f",
+    "company": "独立作者",
+    "title": "Why Out-of-Order Parallel Tool Results Drop Open-Source VLM Accuracy from 100% to 0%",
+    "url": "https://huggingface.co/blog/yuhangzang/tool-image-order",
+    "date": "2026-12-25",
+    "topic": "evaluation",
+    "title_zh": "并行工具结果乱序为何会让视觉语言模型认错图片",
+    "original_language": "en",
+    "description": "通过多模态工具调用实验，了解调用标识、返回顺序和图文绑定对任务正确率的影响。",
+    "author": "Yuhang Zang",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "df360eb5303ac31f",
     "company": "Google",
     "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
@@ -19309,6 +19719,19 @@
     "description": "比较紧凑嵌入模型在检索质量和资源占用之间的取舍。",
     "author": "David Mezzetti",
     "added_on": "2026-11-22"
+  },
+  {
+    "article_id": "e204299f86666df9",
+    "company": "独立作者",
+    "title": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+    "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+    "date": "2026-12-16",
+    "topic": "evaluation",
+    "title_zh": "Kimi 与 DeepSeek 的模型能力和效率如何比较",
+    "original_language": "en",
+    "description": "作者比较模型的评测得分、用量和效率，并解释怎样处理基准版本变化造成的差异。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "e227c49a149adfd0",
@@ -19772,6 +20195,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "e7b1de56be822372",
+    "company": "独立作者",
+    "title": "Inkling 2 Mini Base, a Looped Transformer",
+    "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+    "date": "2026-12-11",
+    "topic": "research",
+    "title_zh": "Inkling 2 Mini Base 的循环 Transformer 架构与延迟实测",
+    "original_language": "en",
+    "description": "结合模型卡和 DGX Spark 实验，了解重复执行中间层如何影响推理耗时。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
+  },
+  {
     "article_id": "e7cc4652c4afc9c1",
     "company": "OpenAI",
     "title": "Domain Randomization for Sim2Real Transfer",
@@ -20163,6 +20599,19 @@
     "original_language": "zh",
     "description": "用 Kimi CLI 和子 Agent 完成论文翻译、编译与错误修复。",
     "author": "苏剑林"
+  },
+  {
+    "article_id": "eba8c0480eb85e20",
+    "company": "独立作者",
+    "title": "Understanding Positional Embeddings in Modern LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "date": "2026-11-15",
+    "topic": "research",
+    "title_zh": "理解现代大模型中的位置嵌入",
+    "original_language": "en",
+    "description": "通过图解、数学推导和 PyTorch 代码理解经典位置编码、RoPE 与新架构的变体。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-26"
   },
   {
     "article_id": "ebacfc6d29aafec0",

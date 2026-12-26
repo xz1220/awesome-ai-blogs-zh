@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1673 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1707 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -50,6 +50,7 @@
 
 - [初始权重怎样影响神经元最终学到的频率](<https://huggingface.co/blog/ambi-smiles/the-chord-that-calls-a-frequency>) · 2026-12-24 · 仅原文
 - [作者用机理可解释性方法分析源码可读的聊天程序](<https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is>) · 2026-12-19 · 仅原文
+- [量化训练会怎样改变小型 Transformer 选择的傅里叶频率？](<https://huggingface.co/blog/ambi-smiles/quant-frequency-sets>) · 2026-12-18 · 仅原文
 
 **Anthropic**
 
@@ -549,6 +550,17 @@
 
 - [Salesforce 发布语音理解与推理模型 SOV-Omni-1-Mini](<https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini>) · 2026-12-03 · 仅原文
 
+**Sebastian Raschka**
+
+- [循环 Transformer、DGX Spark 上的 Qwen4 与开放权重模型的差距](<https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4>) · 2026-12-19 · 仅原文
+- [Mistral 5 架构笔记](<https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html>) · 2026-12-18 · 仅原文
+- [Inkling 2 Mini Base 的循环 Transformer 架构与延迟实测](<https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html>) · 2026-12-11 · 仅原文
+- [从 OpenAI 的损失曲线能看出后训练的哪些作用？](<https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html>) · 2026-12-08 · 仅原文
+- [Qwen4 的混合注意力架构有什么新变化](<https://sebastianraschka.com/blog/2026/good-morning-qwen4.html>) · 2026-12-04 · 仅原文
+- [Amazon Ergo 1.1T 架构笔记](<https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html>) · 2026-12-02 · 仅原文
+- [预训练能否省去学习率衰减阶段？](<https://sebastianraschka.com/blog/2026/llm-pretraining-without-learning-rate-decay.html>) · 2026-11-17 · 仅原文
+- [理解现代大模型中的位置嵌入](<https://magazine.sebastianraschka.com/p/understanding-positional-embeddings>) · 2026-11-15 · 仅原文
+
 **SenseNova**
 
 - [SenseNova-RoboRSI 如何结合 VLA 与代码策略](<https://huggingface.co/blog/sensenova/roborsi>) · 2026-11-25 · 仅原文
@@ -889,6 +901,10 @@
 - [Agent 与 subagent](<https://moonshotai.github.io/kimi-code/zh/customization/agents>) · 官方中文版 · [原文](<https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/customization/agents.md>)
 - [会话与上下文](<https://moonshotai.github.io/kimi-code/zh/guides/sessions>) · 官方中文版 · [原文](<https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/guides/sessions.md>)
 
+**Kyle Pearson**
+
+- [作者如何在本地编程任务中减少 Qwen4 的重复推理](<https://huggingface.co/blog/pearsonkyle/reduce-qwen4-overthinking-using-logit-bias>) · 2026-12-25 · 仅原文
+
 **LangChain**
 
 - [将智能体投入生产所需的工程能力](<https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production>) · 2026-12-23 · 仅原文
@@ -1034,8 +1050,10 @@
 - [用 Codex 自动化 OpenAI 内部的重复性工作](<https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex>) · 2026-08-25 · 已有中文全文（本库未公开）
 - [把 Codex 作为平台：在开放的智能体外壳上构建](<https://developers.openai.com/blog/codex-as-a-platform>) · 2026-08-19 · 已有中文全文（本库未公开）
 - [用 Traces、Evals 和 Codex 构建 Agent 改进循环](<https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop>) · 2026-05-12 · 已有中文全文（本库未公开）
+- [OpenAI 的 Codex 提示指南](<https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide>) · 2026-02-25 · 仅原文
 - [Shell + Skills + Compaction：让长时间运行的智能体真正干活的实用技巧](<https://developers.openai.com/blog/skills-shell-tips>) · 2026-02-11 · 已有中文全文（本库未公开）
 - [用 Evals 系统化测试 Agent Skills](<https://developers.openai.com/blog/eval-skills>) · 2026-01-22 · 已有中文全文（本库未公开）
+- [如何对比同一条提示词的四种回答风格](<https://developers.openai.com/cookbook/examples/prompting/prompt_personalities>) · 2026-01-05 · 仅原文
 - [面向个性化的上下文工程——基于长期记忆笔记的状态管理](<https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization>) · 2026-01-05 · 已有中文全文（本库未公开）
 - [我们为什么要构建 Responses API](<https://developers.openai.com/blog/responses-api>) · 2025-09-22 · 已有中文全文（本库未公开）
 - [上下文工程——用 Session 管理短期记忆](<https://developers.openai.com/cookbook/examples/agents_sdk/session_memory>) · 2025-09-09 · 已有中文全文（本库未公开）
@@ -1066,6 +1084,7 @@
 
 **Simon Willison**
 
+- [Simon Willison 如何开发和发布 Datasette 插件](<https://simonwillison.net/2026/Dec/25/building-datasette-plugins/>) · 2026-12-25 · 仅原文
 - [Simon Willison 介绍浏览器内的 SQLite 编辑工具 Datasette Edit](<https://simonwillison.net/2026/Dec/23/datasette-edit/>) · 2026-12-23 · 仅原文
 - [Simon Willison 分享用 OpenTelemetry 追踪诊断 Datasette 慢 SQL](<https://simonwillison.net/2026/Dec/22/opentelemetry-traces/>) · 2026-12-22 · 仅原文
 - [Simon Willison 介绍 Datasette Files 文件管理插件](<https://simonwillison.net/2026/Dec/21/datasette-files/>) · 2026-12-21 · 仅原文
@@ -1185,6 +1204,10 @@
 
 - [为什么微调耗时比 FLOPs 估算更长](<https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time>) · 2026-11-18 · 仅原文
 
+**Diffuspace**
+
+- [Clover 在 SGLang、Basalt 和 Strata 上的部署进展](<https://huggingface.co/blog/Diffuspace/clover-local-deployment-update>) · 2026-12-25 · 仅原文
+
 **ggml-org**
 
 - [llama.cpp 发布 AMD Ryzen 与 Radeon 推理基准面板](<https://huggingface.co/blog/ggml-org/llamacpp-amd-bench>) · 2026-11-26 · 仅原文
@@ -1290,8 +1313,13 @@
 - [用精确投票锁定减少并行自一致性推理的尾延迟](<https://huggingface.co/blog/geudrik/cutting-parallel-self-consistency-p90-tail-latency>) · 2026-12-21 · 仅原文
 - [在 4 KiB 直接 I/O 记录中紧凑存放 KV 前缀缓存](<https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes>) · 2026-12-19 · 仅原文
 
+**Ridlo Abelian**
+
+- [极低比特量化实测：35B MoE 权重卸载与小型端侧模型的取舍](<https://huggingface.co/blog/ridloabelian/extreme-quantization-reality-check-flash-offloaded>) · 2026-12-14 · 仅原文
+
 **RightNowAI**
 
+- [如何定位并改善 Hugging Face 模型的推理性能](<https://huggingface.co/blog/RightNowAI/make-a-hugging-face-model-faster>) · 2026-12-25 · 仅原文
 - [在 H200 上对比 IBM Granite 嵌入模型的推理吞吐](<https://huggingface.co/blog/RightNowAI/ibm-embeddings-model-beside-tei>) · 2026-12-24 · 仅原文
 - [排查文本嵌入模型在 TEI 上的性能瓶颈](<https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster>) · 2026-12-24 · 仅原文
 - [自购 GPU 与按 token 付费的三年成本模型](<https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token>) · 2026-12-20 · 仅原文
@@ -1301,6 +1329,10 @@
 **Sam Catlow**
 
 - [用三级代理 KV 缓存在 4 GiB 笔记本显卡上运行 40K 上下文](<https://huggingface.co/blog/samcharles93/running-40k-context-on-a-4-gib-laptop-gpu-with-thr>) · 2026-12-17 · 仅原文
+
+**Sebastian Raschka**
+
+- [大模型显存计算器更新：从现有显卡反查能跑的模型](<https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html>) · 2026-12-14 · 仅原文
 
 **Tarun Jain**
 
@@ -1317,6 +1349,7 @@
 
 **vLLM**
 
+- [vLLM v0.36.0 更新多模态模型支持、注意力和 KV 缓存](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0>) · 2026-12-25 · 仅原文
 - [vLLM 为 GLM-5.4 提供大规模循环模型的 Day-0 支持](<https://vllm.ai/blog/2026-12-23-glm54-day0>) · 2026-12-23 · 仅原文
 - [vLLM 利用 Amazon Ergo 的激活稀疏性加速推理](<https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity>) · 2026-12-22 · 仅原文
 - [在 vLLM 上运行 Muse Glimmer 1.5](<https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5>) · 2026-12-21 · 仅原文
@@ -1543,6 +1576,10 @@
 - [在 Hugging Face Hub 上运行长任务智能体评测](<https://huggingface.co/blog/agent-evals-on-the-hub>) · 2026-11-28 · 仅原文
 - [怎样构建并维护 Agent 评测](<https://huggingface.co/blog/agentic-evals>) · 2026-11-23 · 仅原文
 
+**Imad Charradi**
+
+- [五个线虫寿命预测基准中的负样本为何集中于同一批实验](<https://huggingface.co/blog/DAMIcn/drugage-worm-lifespan-benchmark-audit>) · 2026-12-13 · 仅原文
+
 **Javad Taghia**
 
 - [智能体共享记忆遭污染后，如何评测恢复效果](<https://huggingface.co/blog/javadtaghia/the-poison-is-in-your-agents-memory-now-what-bench>) · 2026-12-18 · 仅原文
@@ -1574,6 +1611,10 @@
 **LeagueLabs**
 
 - [在 NeurIPS 嘈杂环境中测试 Cohere Transcribe 2](<https://huggingface.co/blog/LeagueLabs/stress-testing-cohere-transcribe-2-neurips>) · 2026-12-10 · 仅原文
+
+**Love Data**
+
+- [洛杉矶交通事故预测实验：道路特征能解释多少风险？](<https://huggingface.co/blog/lovedata83/road-data-crash-model>) · 2026-12-25 · 仅原文
 
 **Microsoft**
 
@@ -1660,11 +1701,22 @@
 
 **Ridlo Abelian**
 
+- [Open Islamic AI 提出跨 MLX、ONNX 和 LiteRT 的神经符号评测规范](<https://huggingface.co/blog/ridloabelian/open-islamic-ai-neuro-symbolic-standard>) · 2026-12-25 · 仅原文
 - [用四项开放基准评测 8B 模型的印尼语合规推理](<https://huggingface.co/blog/ridloabelian/islamic-indonesian-neuro-symbolic-benchmarks-mlx>) · 2026-12-24 · 仅原文
+
+**RightNowAI**
+
+- [优化后的模型和原版 vLLM 怎样做公平的性能对比](<https://huggingface.co/blog/RightNowAI/benchmark-optimized-model-vs-stock-vllm>) · 2026-12-25 · 仅原文
 
 **Rockerleo、Ananya Bhattacharya**
 
 - [Partial Credit 评测引文是否只支持主张的一部分](<https://huggingface.co/blog/Rockerleo/partial-credit>) · 2026-12-13 · 仅原文
+
+**Sebastian Raschka**
+
+- [Muse Glimmer 1.5 与 Qwen4 的本地推理对比](<https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html>) · 2026-12-20 · 仅原文
+- [Kimi 与 DeepSeek 的模型能力和效率如何比较](<https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html>) · 2026-12-16 · 仅原文
+- [开放权重模型距离闭源前沿模型有多远？](<https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html>) · 2026-12-03 · 仅原文
 
 **ServiceNow AI**
 
@@ -1687,6 +1739,10 @@
 
 - [利用嵌入向量比较数据集](<https://huggingface.co/blog/Yann-CV/goldener-match-datasets-from-embeddings>) · 2026-12-21 · 仅原文
 - [通过嵌入聚类分析模型预测的误差](<https://huggingface.co/blog/Yann-CV/goldener-analyze-prediction-from-embeddings>) · 2026-12-18 · 仅原文
+
+**Yuhang Zang**
+
+- [并行工具结果乱序为何会让视觉语言模型认错图片](<https://huggingface.co/blog/yuhangzang/tool-image-order>) · 2026-12-25 · 仅原文
 
 ### 产品与应用
 
@@ -1855,6 +1911,7 @@
 
 **DeepSeek**
 
+- [DeepSeek Search API 支持图片搜索](<https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-12-25>) · 2026-12-25 · 中文原文
 - [DeepSeek-V4.1-Flash-1214 更新](<https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-12-14>) · 2026-12-14 · 中文原文
 - [完整应用 API 开放](content/DeepSeek/%E5%AE%98%E6%96%B9/2026-11-13_%E5%AE%8C%E6%95%B4%E5%BA%94%E7%94%A8%20API%20%E5%BC%80%E6%94%BE.%E4%B8%AD%E6%96%87.md) · 2026-11-13 · 官方中文版 · [原文](<https://api-docs.deepseek.com/zh-cn/updates/#时间-2026-11-13>)
 - [DeepSeek V4.1 Flash 新版本：许愿式编程一键成真](<https://api-docs.deepseek.com/zh-cn/news/news261017/>) · 2026-10-17 · 官方中文版 · [原文](<https://api-docs.deepseek.com/news/news261017/>)
@@ -2014,6 +2071,10 @@
 - [Qwen Code 周报：交互卡片随手调，项目工作流随处用，Web Shell 统一管理](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-22/>) · 2026-10-22 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-22/>)
 - [Qwen Code 周报：@ Claude Code、Codex 当队友，一个页面连几个 Qwen Code 项目，启动时点名去掉 MCP 服务](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-10-15/>) · 2026-10-15 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-10-15/>)
 
+**Sebastian Raschka**
+
+- [三款适合本地运行的大模型：Nemotron Cascade、Qwen4 和 Muse Glimmer 1.5](<https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html>) · 2026-12-24 · 仅原文
+
 **Thinking Machines Lab**
 
 - [Thinking Machines Lab 发布 Inkling 2 Mini](<https://thinkingmachines.ai/news/inkling-2-mini/>) · 2026-11-20 · 仅原文
@@ -2170,6 +2231,15 @@
 **Mira Lane**
 
 - [Google 回顾艺术家对 AI 创作工具的反馈](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/>) · 2026-12-17 · 仅原文
+
+**Sebastian Raschka**
+
+- [欧洲在开放权重大模型的演进中扮演了什么角色？](<https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html>) · 2026-12-13 · 仅原文
+- [如何理解 Anthropic 的 Model 7 与无显式思维链推理](<https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html>) · 2026-12-11 · 仅原文
+- [智能体能写代码后，还值得学习编程吗？](<https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html>) · 2026-12-09 · 仅原文
+- [如何看待前沿模型实验室保护算法秘密的倡议](<https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html>) · 2026-12-01 · 仅原文
+- [Sebastian Raschka 评析预训练是否已进入平台期](<https://sebastianraschka.com/blog/2026/pretraining-is-still-not-plateauing.html>) · 2026-11-22 · 仅原文
+- [中美开放权重模型如何相互借鉴](<https://sebastianraschka.com/blog/2026/us-china-open-weight-feedback-loop.html>) · 2026-11-21 · 仅原文
 
 **Simon Willison**
 

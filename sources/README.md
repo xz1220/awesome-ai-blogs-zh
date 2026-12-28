@@ -62,6 +62,7 @@
 - [Boris Cherny](<https://borischerny.com/>) — Claude Code 创建者对 AI 编程、软件工程和产品开发的观察。 [订阅](<https://borischerny.com/feed.xml>)
 - [Sebastian Raschka · Ahead of AI](<https://sebastianraschka.com/blog/>) — 大模型架构、训练方法、本地推理实验与开放权重模型的技术解读。 [订阅](<https://sebastianraschka.com/rss_feed.xml>) · [订阅](<https://magazine.sebastianraschka.com/feed>)
 - [Hamel Husain](<https://hamel.dev/>) — 大模型产品评测、运行轨迹分析和基准测试设计。 [订阅](<https://hamel.dev/index.xml>)
+- [Armin Ronacher](<https://lucumr.pocoo.org/>) — 编程智能体、软件设计与开源社区的实践和个人观察。 [订阅](<https://lucumr.pocoo.org/feed.atom>) · [订阅](<https://lucumr.pocoo.org/feed.xml>)
 - [Eugene Yan](<https://eugeneyan.com/writing/>) — 生产机器学习、LLM 评测和推荐系统的实践。
 - [Chip Huyen](<https://huyenchip.com/blog/>) — 从系统设计和产品需求出发讨论 AI 工程。
 - [科学空间 · 苏剑林](<https://spaces.ac.cn/>) — 中文技术长文，关注模型结构、训练与优化器。 [订阅](<https://kexue.fm/feed>)

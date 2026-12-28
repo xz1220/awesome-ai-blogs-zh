@@ -1434,6 +1434,19 @@
     "added_on": "2026-12-07"
   },
   {
+    "article_id": "13fc3cd3c38e0db8",
+    "company": "独立作者",
+    "title": "Ile bajtów zajmuje polski tekst w porównaniu z angielskim?",
+    "url": "https://huggingface.co/blog/cpral/ile-bajtw-zajmuje-polski-tekst-w-porwnaniu-z-angie",
+    "date": "2026-12-16",
+    "topic": "evaluation",
+    "title_zh": "同样的内容，波兰语和英语分别需要多少字节？",
+    "original_language": "pl",
+    "description": "作者用 Aya Collection 的平行文本测量 UTF-8 字节数，比对短句与长文的差异，为跨语言压缩评测提供参照。",
+    "author": "cpral",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "14383ac75ba71973",
     "company": "Cursor",
     "title": "Improved token efficiency for longer agent runs",
@@ -1999,6 +2012,19 @@
       "Inna Tokarev Sela"
     ],
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "1b2793d16a9f2c7c",
+    "company": "独立作者",
+    "title": "Why is AI agent eval so hard? Because language drops the roles",
+    "url": "https://huggingface.co/blog/prabhatkr/why-agent-eval-is-hard",
+    "date": "2026-12-27",
+    "topic": "evaluation",
+    "title_zh": "智能体评测为何困难？自然语言常会省略动作的参与者",
+    "original_language": "en",
+    "description": "通过词序、否定范围和工具调用的对照例子，了解如何把参与者、动作和约束写成可核对的评分条件。",
+    "author": "Prabhat",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "1b3aafed7dd5d45c",
@@ -5697,6 +5723,19 @@
     "added_on": "2026-12-02"
   },
   {
+    "article_id": "447b87e5e785ae3e",
+    "company": "独立作者",
+    "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "date": "2026-12-27",
+    "topic": "perspectives",
+    "title_zh": "Simon Willison：编程智能体让我更愿意及时偿还技术债",
+    "original_language": "en",
+    "description": "在这则短评中，作者用一次跨文件重构说明智能体如何改变他对延迟维护成本的判断。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "449001a5782cb50d",
     "company": "Anthropic",
     "title": "Work has a new rhythm with Claude Duet",
@@ -6101,6 +6140,19 @@
       "Pierre Lamy"
     ],
     "added_on": "2026-12-20"
+  },
+  {
+    "article_id": "4a556f532d07338a",
+    "company": "独立作者",
+    "title": "A Language For Nobody",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "date": "2026-12-13",
+    "topic": "perspectives",
+    "title_zh": "一门没人用的编程语言：当智能体成为主要使用者",
+    "original_language": "en",
+    "description": "从编译速度、编译器反馈和开发体验出发，思考面向智能体的编程语言会怎样改变程序员的工作。",
+    "author": "Armin Ronacher",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "4a5576f4779c996e",
@@ -8452,6 +8504,19 @@
     "added_on": "2026-11-20"
   },
   {
+    "article_id": "669e1fd1f1e48ab6",
+    "company": "独立作者",
+    "title": "Bob’s Company",
+    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "date": "2026-11-28",
+    "topic": "perspectives",
+    "title_zh": "鲍勃的公司：当客户也能用 AI 自己写软件",
+    "original_language": "en",
+    "description": "通过一家小型软件公司的故事，讨论客户自建工具的成本降低后，专业软件赖以生存的优势会如何变化。",
+    "author": "Armin Ronacher",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "670397a4d6a66138",
     "company": "Anthropic",
     "title": "Language models (mostly) know what they know",
@@ -8913,6 +8978,19 @@
     "topic": "research",
     "title_zh": "理解语言模型中的谄媚行为",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6ad370da81f995c9",
+    "company": "独立作者",
+    "title": "Wire It Up: A Visual SQL + LLM Pipeline with Gradio Workflows",
+    "url": "https://huggingface.co/blog/prpatel/duckdb-hf-6-wire-it-up",
+    "date": "2026-12-13",
+    "topic": "engineering",
+    "title_zh": "用 Gradio Workflows 串联 SQL 与大模型处理流程",
+    "original_language": "en",
+    "description": "通过一个投诉分析应用，了解如何把 DuckDB 查询、模型调用和结果写入连成可视化工作流并开放 API。",
+    "author": "PRATIK PATEL",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "6adca4e7f5518e36",
@@ -10504,6 +10582,19 @@
     "added_on": "2026-12-24"
   },
   {
+    "article_id": "7c2586deef2fbdd1",
+    "company": "独立作者",
+    "title": "Endings and Beginnings",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "date": "2026-12-27",
+    "topic": "perspectives",
+    "title_zh": "Armin Ronacher 年终回顾：编程智能体改变了软件开发的瓶颈",
+    "original_language": "en",
+    "description": "作者以代码验证速度、Rust 社区和自己的项目为例，讨论编程智能体如何改变开源协作，以及谁可能被落下。",
+    "author": "Armin Ronacher",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "7c2cc3d7e8ae53dc",
     "company": "Anthropic",
     "title": "Challenges in evaluating AI systems",
@@ -10568,6 +10659,19 @@
     "original_language": "en",
     "description": "梳理标签如何用于 Microsoft 365 内容筛选、上传文件审核和 Compliance API。",
     "added_on": "2026-12-10"
+  },
+  {
+    "article_id": "7ca3e87ea2e61044",
+    "company": "独立作者",
+    "title": "Debugging Routers",
+    "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+    "date": "2026-12-12",
+    "topic": "engineering",
+    "title_zh": "用 Pi 排查家用路由器故障",
+    "original_language": "en",
+    "description": "作者记录了如何让智能体诊断配置页面的报错，以及设备断网后怎样保持排查过程可控。",
+    "author": "Armin Ronacher",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "7d06ef404ce7a899",
@@ -10950,6 +11054,19 @@
     "original_language": "en",
     "description": "说明怎样在聊天、Claude Code 会话和 Cowork 任务中标记成本归属。",
     "added_on": "2026-12-15"
+  },
+  {
+    "article_id": "8140f984c6597a32",
+    "company": "独立作者",
+    "title": "Do you want to play? Show me how.",
+    "url": "https://huggingface.co/blog/anicka/do-you-want-to-play-no-i-am-not-hungry",
+    "date": "2026-12-27",
+    "topic": "engineering",
+    "title_zh": "用小型 Transformer 给虚拟宠物接入感知和记忆",
+    "original_language": "en",
+    "description": "作者展示了如何把对话、环境状态和身体需求编码成同一段序列，让虚拟宠物学会互动。",
+    "author": "Anna Maresova",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "8147e5470addb193",
@@ -12409,6 +12526,19 @@
     "topic": "research",
     "title_zh": "关于定性研究的思考",
     "chinese_archived": true
+  },
+  {
+    "article_id": "93a89df9bc040b11",
+    "company": "独立作者",
+    "title": "Diffusers JS Studio: Create original content in your browser!",
+    "url": "https://huggingface.co/blog/Monster-Code/diffusersjs-studio",
+    "date": "2026-12-27",
+    "topic": "products",
+    "title_zh": "Diffusers JS Studio：直接在浏览器里运行生成模型",
+    "original_language": "en",
+    "description": "了解这个静态网站如何在本地运行图像、视频和音频模型，以及它怎样为不同模型提供统一操作界面。",
+    "author": "Monster-Code",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "93da665e04c347fe",
@@ -14390,6 +14520,19 @@
     "added_on": "2026-12-03"
   },
   {
+    "article_id": "a639180226db2aff",
+    "company": "独立作者",
+    "title": "What 273 EEGChat Replies Can’t Tell Us About Full-Duplex BCIs",
+    "url": "https://huggingface.co/blog/Twu31/full-duplex-bci-eegchat-273-replies",
+    "date": "2026-12-28",
+    "topic": "evaluation",
+    "title_zh": "273 条 EEGChat 回复能告诉我们多少关于全双工脑机接口的信息？",
+    "original_language": "en",
+    "description": "作者重新核对录音、合成和播放的时间标记，解释哪些数据能用来判断系统在被打断时的反应。",
+    "author": "R",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "a64b981f74fa1d8f",
     "company": "AWS",
     "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
@@ -14468,6 +14611,18 @@
       "Bernard Park"
     ],
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "a696edd28276d6cb",
+    "company": "Google DeepMind",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27",
+    "topic": "evaluation",
+    "title_zh": "Google DeepMind 为 Gemini 增设密码安全防护",
+    "original_language": "en",
+    "description": "了解团队如何评估和管理前沿模型给广泛使用的加密系统带来的风险，以及新防护措施的适用范围。",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "a6a9c6448b198e8c",
@@ -15427,6 +15582,19 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "b034009539ff6f5f",
+    "company": "独立作者",
+    "title": "A tiny transformer passed 240 tests and got 123 + 55 wrong",
+    "url": "https://huggingface.co/blog/nmicic/a-tiny-transformer-passed-240-tests-and-got-123-55",
+    "date": "2026-12-28",
+    "topic": "evaluation",
+    "title_zh": "一个小型 Transformer 通过了 240 项测试，却算错了 123 + 55",
+    "original_language": "en",
+    "description": "作者改动四个权重，比较不同输入和位宽下的结果，展示有限测试集遗漏了哪类算术错误。",
+    "author": "Nenad Micic",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "b05d2a6ff4893e4d",
     "company": "Anthropic",
     "title": "How AI is transforming work at Anthropic",
@@ -15769,6 +15937,25 @@
     "topic": "research",
     "title_zh": "语言模型中的全局工作空间",
     "chinese_archived": true
+  },
+  {
+    "article_id": "b366f7a27509bad8",
+    "company": "Harness Hub",
+    "title": "Introducing Oppi: A Pi plugin optimized for the harness leaderboard",
+    "url": "https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har",
+    "date": "2026-12-17",
+    "topic": "engineering",
+    "title_zh": "从智能体执行轨迹中找出改进 Pi 的机会：Oppi 插件实践",
+    "original_language": "en",
+    "description": "了解团队怎样分析大规模编程任务的执行记录，设计插件，并在同一排行榜上复测任务解决率。",
+    "author": [
+      "Younes B",
+      "Joel Niklaus",
+      "ben burtenshaw",
+      "Nathan Habib",
+      "Lysandre"
+    ],
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "b36ba38b0f97a9f8",
@@ -18107,6 +18294,19 @@
     "added_on": "2026-11-27"
   },
   {
+    "article_id": "cd122106d3df973f",
+    "company": "AbstractPhil",
+    "title": "Chicken Run: A 711-Million-Parameter Pure-Apache Diffusion Transformer, the 3D Blobs That Move Inside Her, and Her First Scene Edits in Pictures",
+    "url": "https://huggingface.co/blog/AbstractPhil/lucia-diffusion-ft1",
+    "date": "2026-12-20",
+    "topic": "research",
+    "title_zh": "Chicken Run：从随机初始化训练 7.11 亿参数扩散 Transformer",
+    "original_language": "en",
+    "description": "作者记录了数据筛选、分阶段提高训练分辨率和场景编辑实验，并用可视化探查模型内部的三维结构。",
+    "author": "AbstractPhila",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "cd2a0f46abca46c5",
     "company": "Microsoft",
     "title": "Simplify AI retrieval with embedding generation using Microsoft-Embedding-1",
@@ -18444,6 +18644,19 @@
     "description": "介绍将实时交互纳入模型本身的设计思路、能力评测和公开使用方式。",
     "author": "Thinking Machines Lab",
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "d0e78881f3c34d7d",
+    "company": "独立作者",
+    "title": "SysPreTrain & OpenMLSys: From-Scratch 10M/22M Transformers for Verified C++17 GPU & ML Systems Kernels",
+    "url": "https://huggingface.co/blog/moonlight54/syspretrain-openmlsys-from-scratch-10m22m-transfor",
+    "date": "2026-12-13",
+    "topic": "research",
+    "title_zh": "SysPreTrain 与 OpenMLSys：用可验证的 C++17 计算内核训练小模型",
+    "original_language": "en",
+    "description": "从数据集制作、编译验证和等算力实验入手，了解作者如何从头训练 1000 万和 2200 万参数的系统编程模型。",
+    "author": "duck",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "d0eeb55e629a0ebb",
@@ -21554,6 +21767,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "f363f7568207e40f",
+    "company": "独立作者",
+    "title": "Parent or Teacher? A Study of Nemotron Bolt E2B on RULER",
+    "url": "https://huggingface.co/blog/AlElG/parent-or-teacher",
+    "date": "2026-12-27",
+    "topic": "evaluation",
+    "title_zh": "Nemotron Bolt E2B 的错误答案更像基座模型还是蒸馏教师？",
+    "original_language": "en",
+    "description": "作者挑出 405 个基座与教师回答不同且均失分的 RULER 样本，分别比较学生模型的答案与格式。",
+    "author": "Alex G",
+    "added_on": "2026-12-28"
+  },
+  {
     "article_id": "f374d613d637eaa5",
     "company": "OpenAI",
     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -22122,6 +22348,32 @@
     "description": "历史学者 Mark Humphries 记录从提出假设、检索图书馆档案到交叉核对证据的过程。",
     "author": "Mark Humphries",
     "added_on": "2026-11-25"
+  },
+  {
+    "article_id": "fbaa27cb05b2af37",
+    "company": "DualState Hub",
+    "title": "NVIDIA FLARE 2.9.2 on AMD ROCm: Multi-GPU Federated Simulation without an NVIDIA GPU",
+    "url": "https://huggingface.co/blog/mrs83/nvidia-flare-292-on-amd-rocm-multi-gpu-federated",
+    "date": "2026-12-27",
+    "topic": "infrastructure",
+    "title_zh": "在 AMD ROCm 上用 NVIDIA FLARE 2.9.2 模拟多 GPU 联邦学习",
+    "original_language": "en",
+    "description": "通过两张 AMD 显卡上的模拟实验了解框架适配、客户端编排和实际运行中遇到的兼容问题。",
+    "author": "Massimo Roberto Scamarcia",
+    "added_on": "2026-12-28"
+  },
+  {
+    "article_id": "fc39a42ca4e101bc",
+    "company": "独立作者",
+    "title": "SuperBPE w projekcie Marin. Czy mniej tokenów oznacza lepszy model?",
+    "url": "https://huggingface.co/blog/cpral/superbpe-w-projekcie-marin-czy-mniej-tokenw-oznacz",
+    "date": "2026-12-17",
+    "topic": "research",
+    "title_zh": "Marin 的 SuperBPE 实验：词元更少，模型就会更好吗？",
+    "original_language": "pl",
+    "description": "这篇波兰语文章比较词元数量与按字节归一化的损失，解释如何解读更换分词器后的模型表现。",
+    "author": "cpral",
+    "added_on": "2026-12-28"
   },
   {
     "article_id": "fc3b154f7a7aea5f",

@@ -67,3 +67,5 @@
 - [Chip Huyen](<https://huyenchip.com/blog/>) — 从系统设计和产品需求出发讨论 AI 工程。
 - [科学空间 · 苏剑林](<https://spaces.ac.cn/>) — 中文技术长文，关注模型结构、训练与优化器。 [订阅](<https://kexue.fm/feed>)
 - [Drew Breunig](<https://www.dbreunig.com/>) — 上下文工程、Agent 项目与数据工作的独立观察。
+- [DiMing（狄洺）](https://dpeakm.com/blog/) - 独立开发者，AI工具实测与免费额度核查，图文并茂有判断。RSS: https://dpeakm.com/rss.xml
+

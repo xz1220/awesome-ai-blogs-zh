@@ -1447,6 +1447,23 @@
     "added_on": "2026-12-28"
   },
   {
+    "article_id": "140d6de2fef24abc",
+    "company": "OpenAI",
+    "title": "Find recurring handoff patterns in agent traces",
+    "url": "https://developers.openai.com/cookbook/examples/partners/macro_evals_for_agentic_systems/readme",
+    "date": "2026-05-19",
+    "topic": "evaluation",
+    "title_zh": "如何从智能体运行轨迹中找出反复出现的交接模式",
+    "original_language": "en",
+    "description": "用模拟订单区分成功和失败任务共有的交接步骤，找出真正值得排查的行为模式。",
+    "author": [
+      "Shikhar Kwatra",
+      "Will Thieme",
+      "Bradley Strauss"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "14383ac75ba71973",
     "company": "Cursor",
     "title": "Improved token efficiency for longer agent runs",
@@ -1491,6 +1508,19 @@
     "author": "Qwen Team",
     "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-11-05/",
     "added_on": "2026-11-28"
+  },
+  {
+    "article_id": "14abf86e340e824d",
+    "company": "独立作者",
+    "title": "Building Four Zero-Compile Edge Transformer Kernels for Hugging Face Kernels Hub (ARM64 NEON, AVX2 & Apple Metal)",
+    "url": "https://huggingface.co/blog/ridloabelian/nusastack-edge-transformer-kernels-cpu-metal",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "为 ARM64、AVX2 和 Apple Metal 编写四个免编译的端侧 Transformer 算子",
+    "original_language": "en",
+    "description": "结合 Apple M4 Pro 实测，分析 CPU 并行调度、向量化和 Metal 算子融合的得失。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "14b794ddb8327f94",
@@ -2452,6 +2482,24 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "203989b45b2721d0",
+    "company": "OpenAI",
+    "title": "Evaluate one plugin across model harnesses",
+    "url": "https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/readme",
+    "date": "2026-09-23",
+    "topic": "evaluation",
+    "title_zh": "在不同模型运行环境中评测同一个插件",
+    "original_language": "en",
+    "description": "用五个问题比较两条调用路径，判断智能体何时应取数、何时应先澄清用户的问题。",
+    "author": [
+      "Maciej Domagała",
+      "Łukasz Dragan",
+      "Michał Rdzany",
+      "Danny Wigg"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "2076eec2afa21a55",
     "company": "Adaption Labs",
     "title": "Cloudflare and Adaption: Self-Improving Intelligence for Optimized Inference",
@@ -3253,6 +3301,35 @@
     "description": "介绍算力基础设施建设对水、能源和当地社区的承诺。",
     "chinese_url": "https://openai.com/zh-Hans-CN/index/setting-new-standard-responsible-ai-infrastructure/",
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "29a94ad86f3e6924",
+    "company": "AWS",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "WEX 如何让员工和智能体共用一个能识别身份的 MCP 网关",
+    "original_language": "en",
+    "description": "跟着一次工具调用，看 WEX 如何用 Amazon Bedrock AgentCore 识别调用者、控制服务访问权限，并接入新工具。",
+    "author": [
+      "Dan DeLauro",
+      "Ram Konchada",
+      "Sebastian Salomon"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
+    "article_id": "29b9075b81092581",
+    "company": "Qwen",
+    "title": "Release v0.33.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.33.1 新增独立可执行文件构建方式",
+    "original_language": "en",
+    "description": "查看如何将 CLI 编译成无需 Node 或 Bun 的单文件程序，以及模型提供商与路由配置的写入规则。",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "29e932cdb1e364e8",
@@ -5149,6 +5226,19 @@
     "chinese_url": "https://openai.com/zh-Hans-CN/index/scaling-storage-one-billion-users-part-two/"
   },
   {
+    "article_id": "3ee7af849234569c",
+    "company": "vLLM",
+    "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+    "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+    "date": "2026-12-29",
+    "topic": "infrastructure",
+    "title_zh": "vLLM-Omni 首日支持 MAGI-2，如何调度混合专家扩散模型？",
+    "original_language": "en",
+    "description": "从音视频联合去噪入手，比较专家路由、跨卡通信和权重预取对生成延迟的影响。",
+    "author": "Inferact and the vLLM-Omni Team",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "3f112375e9075e0c",
     "company": "Anthropic",
     "title": "Developing nuclear safeguards for AI",
@@ -5767,6 +5857,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "44a586710388a371",
+    "company": "OpenAI",
+    "title": "Migrate a Legacy Codebase with Sandbox Agents",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/sandboxed-code-migration/readme",
+    "date": "2026-04-07",
+    "topic": "engineering",
+    "title_zh": "用沙箱智能体迁移旧代码库",
+    "original_language": "en",
+    "description": "让两个 Python 服务在各自的临时工作区中迁移到 Responses API，再用迁移前的测试核对行为。",
+    "author": "Konstantine Kahadze",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "44ac920a588954c2",
     "company": "Anthropic",
     "title": "Working with the US Department of Energy to unlock the next era of scientific discovery",
@@ -6152,7 +6255,16 @@
     "original_language": "en",
     "description": "从编译速度、编译器反馈和开发体验出发，思考面向智能体的编程语言会怎样改变程序员的工作。",
     "author": "Armin Ronacher",
-    "added_on": "2026-12-28"
+    "added_on": "2026-12-28",
+    "translation_path": "content/Armin Ronacher/2026-12-13_一门没人用的编程语言.中文.md",
+    "edition": "translation",
+    "rights": {
+      "basis": "license",
+      "reference": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "confirmed_on": "2026-12-29"
+    },
+    "qa": "passed",
+    "translation_model": "kimi-code/k3-256k"
   },
   {
     "article_id": "4a5576f4779c996e",
@@ -6593,6 +6705,35 @@
     "topic": "research",
     "title_zh": "叠加、记忆与双下降",
     "chinese_archived": true
+  },
+  {
+    "article_id": "505f24568759a318",
+    "company": "独立作者",
+    "title": "Model Inheritance, Part 2 — Bolt E2B Follows Its Teacher on Response Length",
+    "url": "https://huggingface.co/blog/AlElG/model-inheritance-part-2-response-length",
+    "date": "2026-12-28",
+    "topic": "evaluation",
+    "title_zh": "Bolt E2B 的回答长度更接近教师模型还是基座模型？",
+    "original_language": "en",
+    "description": "作者比较 IFEval 和 IFBench 的 818 道题，并用长度差相同、方向相反的样本检查学生模型是否只是偏好短答案。",
+    "author": "Alex G",
+    "added_on": "2026-12-29"
+  },
+  {
+    "article_id": "514283ccd03b5104",
+    "company": "OpenAI",
+    "title": "Controlled Agentic Commerce with AgentCore Payments",
+    "url": "https://developers.openai.com/cookbook/examples/partners/aws/controlled_agentic_commerce_with_agentcore_payments/readme",
+    "date": "2026-08-13",
+    "topic": "engineering",
+    "title_zh": "用 AgentCore Payments 控制智能体的付费请求",
+    "original_language": "en",
+    "description": "以采购智能体请求付费报告为例，说明如何在应用端设置支出上限、审批条件和付款权限。",
+    "author": [
+      "Deepak Jain",
+      "Sid Rampally"
+    ],
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "5181d27e5a049f50",
@@ -8514,7 +8655,16 @@
     "original_language": "en",
     "description": "通过一家小型软件公司的故事，讨论客户自建工具的成本降低后，专业软件赖以生存的优势会如何变化。",
     "author": "Armin Ronacher",
-    "added_on": "2026-12-28"
+    "added_on": "2026-12-28",
+    "translation_path": "content/Armin Ronacher/2026-11-28_鲍勃的公司.中文.md",
+    "edition": "translation",
+    "rights": {
+      "basis": "license",
+      "reference": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "confirmed_on": "2026-12-29"
+    },
+    "qa": "passed",
+    "translation_model": "kimi-code/k3-256k"
   },
   {
     "article_id": "670397a4d6a66138",
@@ -9277,6 +9427,25 @@
     "topic": "research",
     "title_zh": "Project Vend：第二阶段",
     "chinese_archived": true
+  },
+  {
+    "article_id": "6da237cdd6854108",
+    "company": "OpenAI",
+    "title": "Rehearse a database change with the OpenAI Agents SDK",
+    "url": "https://developers.openai.com/cookbook/examples/partners/schemaflow_design_guide/readme",
+    "date": "2026-06-05",
+    "topic": "engineering",
+    "title_zh": "用 OpenAI Agents SDK 预演数据库变更",
+    "original_language": "en",
+    "description": "以客户会员等级迁移为例，在 PostgreSQL 中试跑变更，检查新旧记录并存时迁移结果是否符合业务规则。",
+    "author": [
+      "Shikhar Kwatra",
+      "Atharva Joshi",
+      "Mohan Kocherlakota",
+      "Adam Horvath",
+      "Shashwat Jha"
+    ],
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "6db30f6894814aa0",
@@ -10426,6 +10595,22 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "7b11a04bf5d237c5",
+    "company": "RightNowAI",
+    "title": "How to check that an optimized model gives the same outputs",
+    "url": "https://www.rightnowai.co/blog/check-an-optimized-model-gives-the-same-outputs",
+    "date": "2026-12-28",
+    "topic": "evaluation",
+    "title_zh": "模型优化后，怎样验证输出和原版一致？",
+    "original_language": "en",
+    "description": "用相同输入逐层对照张量、生成的词元和任务得分，判断差异来自浮点舍入还是实现错误。",
+    "author": "Jaber",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/check-an-optimized-model-gives-the-same-outputs"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "7b3cfa50ed6df109",
     "company": "OpenAI",
     "title": "Designing failover across OpenAI model providers",
@@ -10592,7 +10777,16 @@
     "original_language": "en",
     "description": "作者以代码验证速度、Rust 社区和自己的项目为例，讨论编程智能体如何改变开源协作，以及谁可能被落下。",
     "author": "Armin Ronacher",
-    "added_on": "2026-12-28"
+    "added_on": "2026-12-28",
+    "translation_path": "content/Armin Ronacher/2026-12-27_结束与开始.中文.md",
+    "edition": "translation",
+    "rights": {
+      "basis": "license",
+      "reference": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "confirmed_on": "2026-12-29"
+    },
+    "qa": "passed",
+    "translation_model": "kimi-code/k3-256k"
   },
   {
     "article_id": "7c2cc3d7e8ae53dc",
@@ -10671,7 +10865,16 @@
     "original_language": "en",
     "description": "作者记录了如何让智能体诊断配置页面的报错，以及设备断网后怎样保持排查过程可控。",
     "author": "Armin Ronacher",
-    "added_on": "2026-12-28"
+    "added_on": "2026-12-28",
+    "translation_path": "content/Armin Ronacher/2026-12-12_调试路由器.中文.md",
+    "edition": "translation",
+    "rights": {
+      "basis": "license",
+      "reference": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "confirmed_on": "2026-12-29"
+    },
+    "qa": "passed",
+    "translation_model": "kimi-code/k3-256k"
   },
   {
     "article_id": "7d06ef404ce7a899",
@@ -11688,6 +11891,22 @@
     "added_on": "2026-11-26"
   },
   {
+    "article_id": "88ff15493d525ff6",
+    "company": "独立作者",
+    "title": "AHA 2026: 20 new models, and p(doom) turns up",
+    "url": "https://pickabrain.ai/aha/blog/aha-2026-october-update",
+    "date": "2026-10-24",
+    "topic": "evaluation",
+    "title_zh": "AHA 2026 增加 20 个模型后，为什么风险指标反而上升？",
+    "original_language": "en",
+    "description": "回看 10 月的榜单，区分新增模型对趋势的影响与指标本身的含义，了解比较次数和参照答案带来的偏差。",
+    "author": "Emin Temiz",
+    "aliases": [
+      "https://huggingface.co/blog/etemiz/aha-2026-20-new-models-and-pdoom-turns-up"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "8905509e5a3e200b",
     "company": "Anthropic",
     "title": "Anthropic and Teach For All launch global AI training initiative for educators",
@@ -12415,6 +12634,19 @@
       "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
     ],
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "916ed129715eff94",
+    "company": "独立作者",
+    "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+    "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+    "date": "2026-12-28",
+    "topic": "research",
+    "title_zh": "2026 年的开放权重大模型用了哪些注意力机制？",
+    "original_language": "en",
+    "description": "Sebastian Raschka 按参数规模梳理一百多款模型，比较分组查询注意力、多头潜在注意力及混合架构的使用情况。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "917c16d1e3902ffb",
@@ -14150,6 +14382,18 @@
     "added_on": "2026-12-22"
   },
   {
+    "article_id": "a2f867a214a80432",
+    "company": "Qwen",
+    "title": "Qwen Code Desktop v0.33.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+    "date": "2026-12-28",
+    "topic": "products",
+    "title_zh": "Qwen Code Desktop v0.33.1 支持跨工作区迁移会话和引用回复",
+    "original_language": "en",
+    "description": "了解如何把工作树会话移到其他工作区、引用选中的回复片段，以及从引用跳回原文。",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "a2f9643b686c8984",
     "company": "Anthropic",
     "title": "Seven security projects for defenders to start now",
@@ -14925,6 +15169,25 @@
     "chinese_archived": true
   },
   {
+    "article_id": "a9807b0c4763f571",
+    "company": "OpenAI",
+    "title": "Answer questions with a time-aware knowledge graph",
+    "url": "https://developers.openai.com/cookbook/examples/partners/temporal_agents_with_knowledge_graphs/readme",
+    "date": "2025-07-22",
+    "topic": "engineering",
+    "title_zh": "用带时间信息的知识图谱回答历史问题",
+    "original_language": "en",
+    "description": "分别记录事实发生和获知的时间，按不同截止日重放同一问题，检验答案能否反映当时可用的信息。",
+    "author": [
+      "Danny Wigg",
+      "Shikhar Kwatra",
+      "Alex Heald",
+      "Douglas Adams",
+      "Rishabh Sagar"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "a990be618dbd3945",
     "company": "Anthropic",
     "title": "Bringing Salesforce into Claude",
@@ -15463,6 +15726,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "af31cbaee35d46a8",
+    "company": "独立作者",
+    "title": "Sinking the Floats (Mostly)",
+    "url": "https://huggingface.co/blog/muquanta-axel-v17/sinking-the-floats-mostly",
+    "date": "2026-12-28",
+    "topic": "research",
+    "title_zh": "减少浮点运算：从全整数训练到混合精度推理",
+    "original_language": "en",
+    "description": "作者提供小型可逆 Transformer 的整数训练记录和推理实验，标出仍需浮点运算的环节。",
+    "author": "Samuel MOULIN",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "af3a116107ec2c95",
     "company": "vLLM",
     "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
@@ -15549,6 +15825,19 @@
       "Alexander Tselikov"
     ],
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "b02ee1698b20afd8",
+    "company": "OpenAI",
+    "title": "Turn agent feedback into regression tests for Codex",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_prompt_comparison",
+    "date": "2026-12-24",
+    "topic": "evaluation",
+    "title_zh": "把智能体反馈变成 Codex 回归测试",
+    "original_language": "en",
+    "description": "将用户纠正过的事实写成可重复的测试，在相同条件下运行两版提示词，检查旧错误是否重现。",
+    "author": "Justin Beckwith",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "b030d215df11278f",
@@ -16315,6 +16604,19 @@
     "added_on": "2026-12-15"
   },
   {
+    "article_id": "b80bb310db2d055a",
+    "company": "OpenAI",
+    "title": "Catch product and campaign mistakes with the Decisions API",
+    "url": "https://developers.openai.com/cookbook/examples/decisions/product_content_review/readme",
+    "date": "2026-11-18",
+    "topic": "products",
+    "title_zh": "用 Decisions API 检查商品图片和营销素材",
+    "original_language": "en",
+    "description": "把商品是否符合规格与照片能否支持判断分开提问，让审核流程能分别处理商品出错和证据不足的情况。",
+    "author": "Nitin Eusebius",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "b81c7d7e7fb15351",
     "company": "AWS",
     "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
@@ -16452,6 +16754,25 @@
     "added_on": "2026-12-09"
   },
   {
+    "article_id": "b9d3fd04362da4be",
+    "company": "AWS",
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "在 Amazon Bedrock 上为基础模型退役做准备",
+    "original_language": "en",
+    "description": "按区域盘点模型依赖、分离模型配置、持续评测备选模型，给迁移留出验证时间。",
+    "author": [
+      "Vishal Karlupia",
+      "Julio Cesar Chaves Fernandez",
+      "Justin Marks",
+      "Ritika Mittal",
+      "Kris Schultz"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "b9f3460ce7595620",
     "company": "AWS",
     "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
@@ -16524,6 +16845,19 @@
     "topic": "engineering",
     "title_zh": "桌面扩展：为 Claude Desktop 一键安装 MCP 服务器",
     "chinese_archived": true
+  },
+  {
+    "article_id": "bb65ab135a840525",
+    "company": "独立作者",
+    "title": "Open-Source Coding Model That Beat Gemini 1.0 Pro: Muse Code Gem4RM",
+    "url": "https://huggingface.co/blog/CoR3/muse-code-gem4rm",
+    "date": "2026-12-28",
+    "topic": "evaluation",
+    "title_zh": "Muse Code Gem4RM 的本地微调与 HumanEval 测试",
+    "original_language": "en",
+    "description": "作者披露微调、合并与量化过程，并讨论生成长度上限如何影响小模型的代码通过率。",
+    "author": "Zero",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "bb6ac706c8cdd78f",
@@ -17435,6 +17769,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c4a5622fce681274",
+    "company": "vLLM",
+    "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "vLLM Ascend 如何从厂商分支演进为原生插件",
+    "original_language": "en",
+    "description": "沿着平台初始化、算子替换和缓存管理，了解昇腾团队如何在跟进上游更新时保留 NPU 优化。",
+    "author": "The Ascend Team on vLLM",
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "c4be88a329f7690a",
     "company": "独立作者",
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -18041,6 +18388,23 @@
     "original_language": "en",
     "description": "说明如何将图表、文字等内容组织为动态展示。",
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "cacdd4ce616bd8a2",
+    "company": "OpenAI",
+    "title": "Recover from timeouts and empty searches in an Agents SDK tool",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/tool_recovery/readme",
+    "date": "2026-12-27",
+    "topic": "engineering",
+    "title_zh": "Agents SDK 工具调用超时或搜索为空时，如何恢复？",
+    "original_language": "en",
+    "description": "从查询延误订单的案例看，怎样区分用户指定的条件与应用猜测的条件，并据此选择重试或放宽搜索。",
+    "author": [
+      "Saptarshi Banerjee",
+      "Aijing Gao",
+      "Tiger He"
+    ],
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "cad3784cd8a41011",
@@ -18702,6 +19066,19 @@
     "topic": "evaluation",
     "title_zh": "security",
     "chinese_archived": true
+  },
+  {
+    "article_id": "d1466f6ee5ecbfa9",
+    "company": "独立作者",
+    "title": "AI Doesn't Understand Time Yet",
+    "url": "https://huggingface.co/blog/innovation64/ai-doesnt-understand-time-yet",
+    "date": "2026-12-28",
+    "topic": "perspectives",
+    "title_zh": "AI 为什么记得前文，却弄不清哪条决定还有效？",
+    "original_language": "en",
+    "description": "从智能体沿用过期计划的例子出发，讨论长任务如何追踪决策变更、先后顺序和已完成的工作。",
+    "author": "Yang Lee",
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "d19121d78f4ce345",
@@ -20799,6 +21176,22 @@
     "added_on": "2026-12-22"
   },
   {
+    "article_id": "e866f46456a6f44b",
+    "company": "AWS",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "date": "2026-12-28",
+    "topic": "products",
+    "title_zh": "Amazon Bedrock 推出面向 OpenAI 的托管智能体预览版",
+    "original_language": "en",
+    "description": "以核对发票为例，了解托管执行环境如何保留会话状态，让智能体在收到新材料后继续处理同一任务。",
+    "author": [
+      "Fahad Ahmed",
+      "Henry Ipince"
+    ],
+    "added_on": "2026-12-29"
+  },
+  {
     "article_id": "e875e55251a75c1b",
     "company": "Qwen",
     "title": "Release v0.29.10",
@@ -22361,6 +22754,22 @@
     "description": "通过两张 AMD 显卡上的模拟实验了解框架适配、客户端编排和实际运行中遇到的兼容问题。",
     "author": "Massimo Roberto Scamarcia",
     "added_on": "2026-12-28"
+  },
+  {
+    "article_id": "fbb22e8c91f87aff",
+    "company": "OpenAI",
+    "title": "Measure cost and quality on the same support tickets",
+    "url": "https://developers.openai.com/cookbook/examples/agent_optimization/readme",
+    "date": "2026-09-14",
+    "topic": "evaluation",
+    "title_zh": "用同一批客服工单衡量智能体的成本和质量",
+    "original_language": "en",
+    "description": "固定工单和答案，依次调整工具返回的信息量与模型选择，定位节省词元后答错问题的原因。",
+    "author": [
+      "Emre Okcular",
+      "Lara Rachidi"
+    ],
+    "added_on": "2026-12-29"
   },
   {
     "article_id": "fc39a42ca4e101bc",

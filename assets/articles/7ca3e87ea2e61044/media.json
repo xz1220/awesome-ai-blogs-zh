@@ -1,0 +1,15 @@
+{
+  "article_id": "7ca3e87ea2e61044",
+  "article_path": "content/Armin Ronacher/2026-12-12_调试路由器.中文.md",
+  "source_url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+  "verified_on": "2026-12-29",
+  "media": [],
+  "coverage": {
+    "source_url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+    "translation_path": "content/Armin Ronacher/2026-12-12_调试路由器.中文.md",
+    "expected_figure_groups": 0,
+    "complete": true,
+    "source_html_sha256": "c6a82524213922cdf1a9e62c542aa922540760ab411d21898c6808e264ea7d34",
+    "figure_groups": []
+  }
+}

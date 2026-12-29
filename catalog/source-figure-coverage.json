@@ -2333,6 +2333,38 @@
       "complete": true,
       "source_html_sha256": "2db55720f48ae028a1157eb0f405872e97a6fcf85c9dd18ded363d4e61c63c5b",
       "figure_groups": []
+    },
+    "669e1fd1f1e48ab6": {
+      "source_url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "translation_path": "content/Armin Ronacher/2026-11-28_鲍勃的公司.中文.md",
+      "expected_figure_groups": 0,
+      "complete": true,
+      "source_html_sha256": "02c8c1a9644a4eb9c04f3f4daad5d3c8ed208a1d55fa501103e8239c10727f1c",
+      "figure_groups": []
+    },
+    "7ca3e87ea2e61044": {
+      "source_url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "translation_path": "content/Armin Ronacher/2026-12-12_调试路由器.中文.md",
+      "expected_figure_groups": 0,
+      "complete": true,
+      "source_html_sha256": "c6a82524213922cdf1a9e62c542aa922540760ab411d21898c6808e264ea7d34",
+      "figure_groups": []
+    },
+    "4a556f532d07338a": {
+      "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "translation_path": "content/Armin Ronacher/2026-12-13_一门没人用的编程语言.中文.md",
+      "expected_figure_groups": 0,
+      "complete": true,
+      "source_html_sha256": "31c1ea6fa4d4df79ce176a2768c2ec2d8e5dc16333171b38f4320d1211637f7d",
+      "figure_groups": []
+    },
+    "7c2586deef2fbdd1": {
+      "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "translation_path": "content/Armin Ronacher/2026-12-27_结束与开始.中文.md",
+      "expected_figure_groups": 0,
+      "complete": true,
+      "source_html_sha256": "b002704ff61f5037e4ed38602e23c3555a187002bec8a9ce848db56fff70d209",
+      "figure_groups": []
     }
   }
 }

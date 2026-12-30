@@ -241,6 +241,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "0380f832a5c33ca8",
+    "company": "独立作者",
+    "title": "Bid or No-Bid: a tender checker where code, not the model, gives the verdict",
+    "url": "https://huggingface.co/blog/animeshQKD/bid-or-no-bid-a-tender-checker-where-code-not-the",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "做一个投标资格检查器：模型提取条件，代码逐条判定",
+    "original_language": "en",
+    "description": "作者用模型整理条款、用代码核对企业资料，遇到缺少证据的条件就标为待核实，最后用 12 份留出标书测试。",
+    "author": "Dr. Animesh Sinha Roy",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "038b18a192af5679",
     "company": "Anthropic",
     "title": "Seeing like an Agent",
@@ -275,6 +288,19 @@
     "topic": "archive",
     "title_zh": "衡量前沿实验室内部 AI 发展节奏的指标",
     "chinese_archived": true
+  },
+  {
+    "article_id": "047686f2e5a16655",
+    "company": "独立作者",
+    "title": "Why Scaling 3B to 14B Open-Weight LLMs Still Fails Islamic Inheritance and Zakat: Empirical Evidence Across 6 Deterministic Benchmarks",
+    "url": "https://huggingface.co/blog/ridloabelian/open-islamic-ai-scaling-law-benchmarks",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "模型从 3B 增至 14B，专业领域的规则推理能力提升了多少？",
+    "original_language": "en",
+    "description": "作者用六组题目比较五种量化模型，分析模型在继承份额和天课计算等任务中容易出错的步骤。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "04eef9e16814da8a",
@@ -410,6 +436,19 @@
     "original_language": "en",
     "description": "了解自然语言助手如何接入广告平台数据和操作，并把跨来源数据用于分析和工作流。",
     "added_on": "2026-11-23"
+  },
+  {
+    "article_id": "06f0c76680369c0b",
+    "company": "vLLM",
+    "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+    "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "vLLM-Omni 在 Cloud TPU 上支持图像和视频生成",
+    "original_language": "en",
+    "description": "从部署扩散模型到发起生成请求，了解团队怎样在 TPU 上编译和并行执行算子，并测试生成结果。",
+    "author": "Google and Inferact Teams",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "071e2abe4d468a8c",
@@ -1162,6 +1201,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "10159c7bcb43b32d",
+    "company": "OpenAI",
+    "title": "How to make your 3D worlds sound better",
+    "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "用 ChatGPT 和 Codex 为 3D 场景设计空间音效",
+    "original_language": "en",
+    "description": "通过三个 3D 场景的制作过程，了解如何叠加环境声、对白和音效，以及浏览器怎样根据听者的位置渲染双耳音频。",
+    "author": "Axel Delafosse",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "1015c73f20323b80",
     "company": "OpenAI",
     "title": "Unlocking the Codex harness: how we built the App Server",
@@ -1557,14 +1609,17 @@
   {
     "article_id": "14e6ea85d8f81995",
     "company": "OpenAI",
-    "title": "Context Engineering for Personalization — State Management with Long-Term Memory Notes",
-    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization",
+    "title": "Context engineering for personalization with a travel agent",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization/readme",
     "date": "2026-01-05",
     "topic": "engineering",
-    "title_zh": "面向个性化的上下文工程——基于长期记忆笔记的状态管理",
+    "title_zh": "旅行智能体如何记住长期偏好和单次行程的例外",
     "original_language": "en",
-    "description": "Cookbook 教程，介绍长期记忆的合并、冲突处理和遗忘。",
-    "chinese_archived": true
+    "description": "用旅行订座的例子区分长期偏好与本次出行的临时要求，跟踪智能体如何在下一次预订时使用记忆。",
+    "chinese_archived": true,
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization"
+    ]
   },
   {
     "article_id": "14ec7d2aebd2664e",
@@ -2108,7 +2163,7 @@
     "article_id": "1be84af28b7f1236",
     "company": "OpenAI",
     "title": "Codex Prompting Guide",
-    "url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide",
+    "url": "https://developers.openai.com/cookbook/examples/codex/prompting/readme",
     "date": "2026-02-25",
     "topic": "engineering",
     "title_zh": "OpenAI 的 Codex 提示指南",
@@ -2118,7 +2173,10 @@
       "Noah MacCallum",
       "Brian Fioca"
     ],
-    "added_on": "2026-12-26"
+    "added_on": "2026-12-26",
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide"
+    ]
   },
   {
     "article_id": "1c2758682c896683",
@@ -3604,14 +3662,17 @@
   {
     "article_id": "2d1285a60414f246",
     "company": "OpenAI",
-    "title": "Context Engineering — Short-Term Memory Management with Sessions",
-    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/session_memory",
+    "title": "Context Engineering - Short-Term Memory Management with Sessions",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/session_memory/readme",
     "date": "2025-09-09",
     "topic": "engineering",
     "title_zh": "上下文工程——用 Session 管理短期记忆",
     "original_language": "en",
     "description": "Cookbook 教程，演示上下文裁剪、摘要和交互单元保留。",
-    "chinese_archived": true
+    "chinese_archived": true,
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/agents_sdk/session_memory"
+    ]
   },
   {
     "article_id": "2dc4c52f48c69c82",
@@ -3982,6 +4043,19 @@
     "topic": "research",
     "title_zh": "开源回路追踪工具",
     "chinese_archived": true
+  },
+  {
+    "article_id": "30f0b9594d0d1f88",
+    "company": "独立作者",
+    "title": "Can you think? A 397B model was asked to copy the question",
+    "url": "https://huggingface.co/blog/beforeword/can-you-think-copy-the-question",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "让大模型原样复制问题，它为什么反而作答？",
+    "original_language": "en",
+    "description": "作者用同一组量化权重比较 14 种配置，检查指令位置和问号如何影响模型对复制任务的理解。",
+    "author": "Kirill Shebetov",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "3142ec775a271192",
@@ -4569,6 +4643,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "3782e49a94a63e8e",
+    "company": "LangChain",
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "工程负责人衡量编程智能体投入产出时该问的五个问题",
+    "original_language": "en",
+    "description": "按任务类型计算每个已合并 PR 的成本，追踪被退回的代码消耗了多少钱，再检查团队为哪些任务选用了昂贵的模型。",
+    "author": "Alexander Lunev",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "37b6d64e05b9b39c",
     "company": "Qwen",
     "title": "Qwen Code Weekly: @ Claude Code or Codex as Teammates, One Page Connects Several Qwen Code Projects, Name an MCP Server to Drop at Startup",
@@ -4621,6 +4708,19 @@
     "topic": "products",
     "title_zh": "Claude Code 的诞生",
     "chinese_archived": true
+  },
+  {
+    "article_id": "3845ec50a1fc2073",
+    "company": "独立作者",
+    "title": "Locating and transplanting mid-depth LLM layers, inspired by Plato's Key",
+    "url": "https://huggingface.co/blog/SkyPanther/locating-and-transplanting-mid-depth-llm-layers-in",
+    "date": "2026-12-29",
+    "topic": "research",
+    "title_zh": "能把大语言模型的中间层移植给另一个模型吗？",
+    "original_language": "en",
+    "description": "作者尝试在不同模型之间移植中间层，讨论如何用输入输出接口和对照组辨别移植效果与测试集偏差。",
+    "author": "Benjamin Babeshkin",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "386a8c74561f8f53",
@@ -4824,6 +4924,19 @@
     "description": "通过一位设计师的实践了解如何用 Codex 从设计稿实现交互、提交改动并上线。",
     "chinese_url": "https://openai.com/zh-Hans-CN/business/customer-stories/coderabbit-design-production-codex/",
     "added_on": "2026-12-15"
+  },
+  {
+    "article_id": "3a38614c1e110685",
+    "company": "Google",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29",
+    "topic": "products",
+    "title_zh": "Google 2026 年 12 月 AI 更新回顾",
+    "original_language": "en",
+    "description": "汇总 Gemini 系列模型、图像和音乐创作工具的更新，附各产品的发布说明及示例。",
+    "author": "News from Google Team",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "3a8ca996351b1452",
@@ -5662,6 +5775,23 @@
     "original_language": "en",
     "description": "从企业实践理解如何在数千名开发者间统一管理 Agent 权限、发现与运营。",
     "added_on": "2026-11-20"
+  },
+  {
+    "article_id": "42db885fcb72ade2",
+    "company": "AWS",
+    "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "无人值守的编程智能体如何通过 Amazon Bedrock AgentCore 访问模型",
+    "original_language": "en",
+    "description": "以持续集成中的编程智能体为例，说明后台任务怎样以独立身份访问模型，以及团队如何统一调整访问规则。",
+    "author": [
+      "Roger Thant",
+      "David Sauerwein",
+      "Georgios Tsoukas"
+    ],
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "42e3253ec9e531e3",
@@ -8447,6 +8577,19 @@
     "added_on": "2026-12-04"
   },
   {
+    "article_id": "6432631544f09168",
+    "company": "vLLM",
+    "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "vLLM-Router 如何调度多轮智能体任务",
+    "original_language": "en",
+    "description": "结合多轮智能体请求，解释调度器如何检查容量、选择推理副本，以及在工具调用后复用前缀缓存。",
+    "author": "vLLM-Router Team",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "64510e405cf637dd",
     "company": "OpenAI",
     "title": "Shell + Skills + Compaction: Tips for long-running agents that do real work",
@@ -8791,14 +8934,17 @@
     "article_id": "67c4b26a47cd833d",
     "company": "RightNowAI",
     "title": "TEI slow? How to make an embeddings model run faster",
-    "url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster",
-    "date": "2026-12-24",
+    "url": "https://www.rightnowai.co/blog/make-an-embeddings-model-run-faster",
+    "date": "2026-12-23",
     "topic": "infrastructure",
     "title_zh": "排查文本嵌入模型在 TEI 上的性能瓶颈",
     "original_language": "en",
     "description": "分解分词、排队和推理耗时，了解如何用批处理和并发测试找出瓶颈。",
-    "author": "Jaber",
-    "added_on": "2026-12-25"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-25",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster"
+    ]
   },
   {
     "article_id": "67e9b9b3dc7d966c",
@@ -9146,14 +9292,17 @@
     "article_id": "6adca4e7f5518e36",
     "company": "RightNowAI",
     "title": "IBM's embeddings model: at least 2.3 times as fast as TEI",
-    "url": "https://huggingface.co/blog/RightNowAI/ibm-embeddings-model-beside-tei",
-    "date": "2026-12-24",
+    "url": "https://www.rightnowai.co/blog/ibm-embeddings-model-beside-tei",
+    "date": "2026-12-23",
     "topic": "infrastructure",
     "title_zh": "在 H200 上对比 IBM Granite 嵌入模型的推理吞吐",
     "original_language": "en",
     "description": "查看作者对自研服务与 TEI 的对照测试，包括负载、参数配置和向量结果校验。",
-    "author": "Jaber",
-    "added_on": "2026-12-25"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-25",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/ibm-embeddings-model-beside-tei"
+    ]
   },
   {
     "article_id": "6b1a37a3501d8c9a",
@@ -9172,7 +9321,7 @@
     "article_id": "6b4655e51474ad6a",
     "company": "OpenAI",
     "title": "Prompt Personalities",
-    "url": "https://developers.openai.com/cookbook/examples/prompting/prompt_personalities",
+    "url": "https://developers.openai.com/cookbook/examples/prompting/personalities/readme",
     "date": "2026-01-05",
     "topic": "engineering",
     "title_zh": "如何对比同一条提示词的四种回答风格",
@@ -9182,20 +9331,27 @@
       "Mandeep Singh",
       "Kathy Lau"
     ],
-    "added_on": "2026-12-26"
+    "added_on": "2026-12-26",
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/prompting/prompt_personalities"
+    ]
   },
   {
     "article_id": "6b7998cfe8416c37",
     "company": "RightNowAI",
     "title": "How to make a Hugging Face model faster",
-    "url": "https://huggingface.co/blog/RightNowAI/make-a-hugging-face-model-faster",
-    "date": "2026-12-25",
+    "url": "https://www.rightnowai.co/blog/make-a-hugging-face-model-faster",
+    "date": "2026-12-24",
     "topic": "infrastructure",
     "title_zh": "如何定位并改善 Hugging Face 模型的推理性能",
     "original_language": "en",
     "description": "从模型所在设备、精度、批量大小和注意力后端入手，逐项测量推理瓶颈。",
-    "author": "Jaber",
-    "added_on": "2026-12-26"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-26",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/make-a-hugging-face-model-faster"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/make-a-hugging-face-model-faster"
   },
   {
     "article_id": "6bb24256b5371451",
@@ -10342,6 +10498,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "7715e28b33ab03df",
+    "company": "独立作者",
+    "title": "Did the model refuse or miss the point? Introducing IntentBench",
+    "url": "https://huggingface.co/blog/TiGa-RCE/introducing-intentbench",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "IntentBench 如何区分模型拒答和误解用户意图？",
+    "original_language": "en",
+    "description": "分别测试意图识别和回答选择，再轮换选项顺序，检查位置偏好会怎样干扰拒答统计。",
+    "author": "TiGa",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "773602c1808fb833",
     "company": "Kimi",
     "title": "Common Python Reference Cycle Patterns",
@@ -10608,7 +10777,8 @@
     "aliases": [
       "https://huggingface.co/blog/RightNowAI/check-an-optimized-model-gives-the-same-outputs"
     ],
-    "added_on": "2026-12-29"
+    "added_on": "2026-12-29",
+    "chinese_url": "https://www.rightnowai.co/zh/blog/check-an-optimized-model-gives-the-same-outputs"
   },
   {
     "article_id": "7b3cfa50ed6df109",
@@ -11500,6 +11670,23 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "84265b9ce3e27931",
+    "company": "RightNowAI",
+    "title": "How much faster could my model run on my GPUs?",
+    "url": "https://www.rightnowai.co/blog/measure-how-much-faster-your-model-could-run",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "如何估算现有 GPU 上的模型还有多少提速空间？",
+    "original_language": "en",
+    "description": "先分别测量提示词处理和生成速度，再结合显存带宽、算力与 GPU 时间线估算瓶颈和可优化空间。",
+    "author": "Jaber Jaber",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/measure-how-much-faster-your-model-could-run"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/measure-how-much-faster-your-model-could-run",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "845fd769a93fbee8",
     "company": "AWS",
     "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
@@ -11605,14 +11792,18 @@
     "article_id": "859e37e44ab50a4e",
     "company": "RightNowAI",
     "title": "Self-host with vLLM, then tune the kernels for your GPUs",
-    "url": "https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels",
+    "url": "https://www.rightnowai.co/blog/self-host-vllm-then-optimize-kernels",
     "date": "2026-12-18",
     "topic": "infrastructure",
     "title_zh": "RightNowAI 讨论自托管 vLLM 后的 GPU 算子调优",
     "original_language": "en",
     "description": "梳理模型从部署到定位性能瓶颈，再到针对硬件调整算子的工程过程。",
-    "author": "Jaber",
-    "added_on": "2026-12-20"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-20",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/self-host-vllm-then-optimize-kernels"
   },
   {
     "article_id": "85b0ca3c45b5c993",
@@ -12134,13 +12325,16 @@
     "article_id": "8ae8ef4c867cca7d",
     "company": "OpenAI",
     "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
-    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement/guides/agent_improvement_loop/readme",
     "date": "2026-05-12",
     "topic": "engineering",
     "title_zh": "用 Traces、Evals 和 Codex 构建 Agent 改进循环",
     "original_language": "en",
     "description": "Cookbook 教程，演示用执行记录、反馈和评测持续改进 Agent。",
-    "chinese_archived": true
+    "chinese_archived": true,
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop"
+    ]
   },
   {
     "article_id": "8aec6adbc8624624",
@@ -12953,14 +13147,18 @@
     "article_id": "94ad04d1cc99d10f",
     "company": "RightNowAI",
     "title": "Buy GPUs or pay per token: a three-year cost model",
-    "url": "https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token",
-    "date": "2026-12-20",
+    "url": "https://www.rightnowai.co/blog/buy-gpus-or-pay-per-token",
+    "date": "2026-12-18",
     "topic": "infrastructure",
     "title_zh": "自购 GPU 与按 token 付费的三年成本模型",
     "original_language": "en",
     "description": "梳理作者如何将设备、运营费用和实际使用量纳入成本估算。",
-    "author": "Jaber",
-    "added_on": "2026-12-21"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-21",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/buy-gpus-or-pay-per-token"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/buy-gpus-or-pay-per-token"
   },
   {
     "article_id": "94c029683a721aef",
@@ -13414,6 +13612,23 @@
     "added_on": "2026-12-06"
   },
   {
+    "article_id": "9946bd40ebdad60e",
+    "company": "AWS",
+    "title": "Reuse Layer: What compounds when AI engineers leave the room",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "AWS 如何让不同项目的 AI 工程师复用彼此的成果",
+    "original_language": "en",
+    "description": "看 AWS 团队如何汇集项目中的代码、提示词和文档，借助搜索和排序找到下个项目可以直接复用的材料。",
+    "author": [
+      "Sabine Khan",
+      "Harshit Gupta",
+      "Sanchita Basak"
+    ],
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "995fb32450b59999",
     "company": "Hugging Face",
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -13474,14 +13689,18 @@
     "article_id": "9a0b553675595552",
     "company": "RightNowAI",
     "title": "Benchmark an optimized model against stock vLLM fairly",
-    "url": "https://huggingface.co/blog/RightNowAI/benchmark-optimized-model-vs-stock-vllm",
-    "date": "2026-12-25",
+    "url": "https://www.rightnowai.co/blog/benchmark-optimized-model-vs-stock-vllm",
+    "date": "2026-12-20",
     "topic": "evaluation",
     "title_zh": "优化后的模型和原版 vLLM 怎样做公平的性能对比",
     "original_language": "en",
     "description": "了解如何控制 GPU、请求负载与服务配置，并复测基线和输出质量。",
-    "author": "Jaber",
-    "added_on": "2026-12-26"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-26",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/benchmark-optimized-model-vs-stock-vllm"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/benchmark-optimized-model-vs-stock-vllm"
   },
   {
     "article_id": "9a0c83d52a581fd1",
@@ -14582,6 +14801,23 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "a4dec61c59bc4e8b",
+    "company": "RightNowAI",
+    "title": "Speed up the GPUs you own or rent more? What costs less",
+    "url": "https://www.rightnowai.co/blog/speed-up-the-gpus-you-own-or-rent-more",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "优化现有 GPU 还是租用更多 GPU，如何比较成本？",
+    "original_language": "en",
+    "description": "通过一份可替换数字的成本算例，将设备采购价、利用率和实测吞吐量换算成每次请求的费用，再与租用算力比较。",
+    "author": "Jaber Jaber",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/speed-up-the-gpus-you-own-or-rent-more"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/speed-up-the-gpus-you-own-or-rent-more",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "a4e48e790cbbeccd",
     "company": "LeRobot",
     "title": "Unfolding Robotics: The Open-Source Recipe for Teaching a Robot to Fold Your Clothes",
@@ -15330,14 +15566,18 @@
     "article_id": "ab3889aee0548564",
     "company": "RightNowAI",
     "title": "GPU kernel optimization tools for LLM inference, compared",
-    "url": "https://huggingface.co/blog/RightNowAI/gpu-kernel-optimization-tools-compared",
+    "url": "https://www.rightnowai.co/blog/gpu-kernel-optimization-tools-compared",
     "date": "2026-12-18",
     "topic": "infrastructure",
     "title_zh": "RightNowAI 分类比较大模型推理中的 GPU kernel 优化工具",
     "original_language": "en",
     "description": "梳理算子库、编译器、算子开发语言和服务引擎各自在优化中的作用。",
-    "author": "Jaber",
-    "added_on": "2026-12-19"
+    "author": "Jaber Jaber",
+    "added_on": "2026-12-19",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/gpu-kernel-optimization-tools-compared"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/gpu-kernel-optimization-tools-compared"
   },
   {
     "article_id": "ab3a958fbe3fa298",
@@ -15830,14 +16070,17 @@
     "article_id": "b02ee1698b20afd8",
     "company": "OpenAI",
     "title": "Turn agent feedback into regression tests for Codex",
-    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_prompt_comparison",
+    "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement/guides/agent_prompt_comparison/readme",
     "date": "2026-12-24",
     "topic": "evaluation",
     "title_zh": "把智能体反馈变成 Codex 回归测试",
     "original_language": "en",
     "description": "将用户纠正过的事实写成可重复的测试，在相同条件下运行两版提示词，检查旧错误是否重现。",
     "author": "Justin Beckwith",
-    "added_on": "2026-12-29"
+    "added_on": "2026-12-29",
+    "aliases": [
+      "https://developers.openai.com/cookbook/examples/agents_sdk/agent_prompt_comparison"
+    ]
   },
   {
     "article_id": "b030d215df11278f",
@@ -16308,6 +16551,19 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "b40018d3d68954c0",
+    "company": "vLLM",
+    "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+    "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "vLLM-Omni 如何让 MiniCPM-o 5.5 边听边调用工具",
+    "original_language": "en",
+    "description": "沿着一段语音会话，看模型如何分别决定是否说话、是否调用工具，以及客户端怎样把迟到的工具结果交还模型。",
+    "author": "amy-why-3459",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "b40337458a215eb1",
     "company": "OpenAI",
     "title": "Amp puts AI agents to work beyond code with OpenAI models",
@@ -16410,6 +16666,19 @@
     "added_on": "2026-11-19"
   },
   {
+    "article_id": "b4a574e82852cc8f",
+    "company": "独立作者",
+    "title": "Can You Master a Tool You Can’t Understand?",
+    "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "date": "2026-12-29",
+    "topic": "perspectives",
+    "title_zh": "Claude Code 的上下文压缩变差了吗？Drew Breunig 如何验证直觉",
+    "original_language": "en",
+    "description": "作者对照不同版本的压缩提示词、摘要结构和后续文件读取记录，检验自己对压缩质量的判断。",
+    "author": "Drew Breunig",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "b4a8d1fd3ac56367",
     "company": "Qwen",
     "title": "Beyond the Terminal: Qwen Code on Desktop and in the Web Shell",
@@ -16470,6 +16739,19 @@
       "Amit Sabne"
     ],
     "added_on": "2026-12-09"
+  },
+  {
+    "article_id": "b52f3959d2476ee5",
+    "company": "独立作者",
+    "title": "Datasette video advent calendar retrospective",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "Simon Willison 如何用编程智能体剪辑 Datasette 的 25 期视频",
+    "original_language": "en",
+    "description": "作者复盘每天发布短片的工作量，介绍如何用智能体剪辑、制作带注释的文字稿，以及恢复崩溃的剪辑会话。",
+    "author": "Simon Willison",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "b53558d620676ec2",
@@ -17805,6 +18087,22 @@
     "chinese_archived": true
   },
   {
+    "article_id": "c4ff4af1d7e352ed",
+    "company": "独立作者",
+    "title": "Hyper-granular MoE experts enable better pruning",
+    "url": "https://krisbailey.com/articles/moe-expert-pruning/",
+    "date": "2026-12-20",
+    "topic": "research",
+    "title_zh": "把 MoE 专家拆得更细，能让剪枝更有效吗？",
+    "original_language": "en",
+    "description": "作者训练了四种专家宽度的 MoE 模型，比较剪掉 75% 的专家权重后，下一个字节的预测损失如何变化。",
+    "author": "Kris Bailey",
+    "aliases": [
+      "https://huggingface.co/blog/krisbailey/hyper-granular-moe-experts-enable-better-pruning"
+    ],
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "c55ac896ce09b958",
     "company": "Google",
     "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -18975,6 +19273,18 @@
     "added_on": "2026-12-15"
   },
   {
+    "article_id": "d0608265079d9d84",
+    "company": "Qwen",
+    "title": "Release v0.34.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+    "date": "2026-12-29",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.34.0 支持在新的子会话中执行已批准的计划",
+    "original_language": "en",
+    "description": "了解怎样分别设置子会话的推理强度、临时授予工作区访问权，以及用退出码判断单次运行是否成功。",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "d0817155767aa3ab",
     "company": "Anthropic",
     "title": "Designing more efficient quantum circuits with Claude",
@@ -19225,6 +19535,19 @@
     "description": "梳理在 Studio 中试验智能体、部署后台运行和跟踪会话的流程。",
     "author": "Nathan Drezner",
     "added_on": "2026-12-10"
+  },
+  {
+    "article_id": "d3399889981d47a8",
+    "company": "vLLM",
+    "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+    "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+    "date": "2026-12-29",
+    "topic": "infrastructure",
+    "title_zh": "vime v0.4.0 如何加快不同硬件平台上的强化学习训练",
+    "original_language": "en",
+    "description": "从多节点异步采样、在线推测解码到稀疏权重同步，看团队怎样减少训练中的等待时间，并在节点故障后恢复训练。",
+    "author": "vime Contributors and the vLLM Team",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "d33de4a7b3078f28",
@@ -19958,6 +20281,23 @@
     "description": "通过原创游戏案例了解如何处理三维场景的资源体积、移动端内存和多语种内容。",
     "author": "Artel3D",
     "added_on": "2026-12-20"
+  },
+  {
+    "article_id": "da149a354385171f",
+    "company": "RightNowAI",
+    "title": "LLM latency spikes with many users: causes and fixes",
+    "url": "https://www.rightnowai.co/blog/llm-latency-spikes-with-many-users",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "大模型服务并发升高时，怎样定位延迟尖峰？",
+    "original_language": "en",
+    "description": "对照首个词元的生成延迟、排队时间和 KV 缓存占用，判断长提示词和并发请求分别怎样拖慢响应。",
+    "author": "Jaber Jaber",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/llm-latency-spikes-with-many-users"
+    ],
+    "chinese_url": "https://www.rightnowai.co/zh/blog/llm-latency-spikes-with-many-users",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "da2626b07e4771f5",
@@ -20900,6 +21240,19 @@
     "added_on": "2026-12-08"
   },
   {
+    "article_id": "e5d1a6f87764225d",
+    "company": "独立作者",
+    "title": "64 agents, 300 real tool-calling tasks: what survives the hand-offs?",
+    "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "64 个智能体接力后，300 个工具调用任务保留了多少原意？",
+    "original_language": "en",
+    "description": "对比自由文本和结构化交接，追踪智能体从哪一步开始选错工具、漏掉参数或改写用户需求。",
+    "author": "Prabhat",
+    "added_on": "2026-12-30"
+  },
+  {
     "article_id": "e5db023503cea3b3",
     "company": "Microsoft",
     "title": "GitHub Copilot meets Microsoft IQ!",
@@ -21145,6 +21498,19 @@
     "description": "展示如何结合链路带宽与实测耗时判断分析工具对通信瓶颈的归因。",
     "author": "vLLM Team",
     "added_on": "2026-12-16"
+  },
+  {
+    "article_id": "e83b932241cc4c5d",
+    "company": "独立作者",
+    "title": "Same Model, Different Harness, Part 2 — Does Your Starting Harness Matter?",
+    "url": "https://huggingface.co/blog/AlElG/same-model-different-harness-part-2",
+    "date": "2026-12-29",
+    "topic": "evaluation",
+    "title_zh": "同一模型换个运行框架，能救回多少失败的编程任务？",
+    "original_language": "en",
+    "description": "同一模型在 25 种编程框架上留下了十万多次运行记录。作者按起始框架的表现分组，比较失败后重试和更换框架的恢复率。",
+    "author": "Alex G",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "e84f351ba8565a47",
@@ -21720,6 +22086,19 @@
     "topic": "archive",
     "title_zh": "既往目标",
     "chinese_archived": true
+  },
+  {
+    "article_id": "eddb34166863a7ea",
+    "company": "AbstractPowered",
+    "title": "Making Matrix Geometry Fast, Stable, and Practical on GPUs",
+    "url": "https://huggingface.co/blog/AbstractPowered/making-matrix-geometry-fast-stable-and-practical-o",
+    "date": "2026-12-29",
+    "topic": "research",
+    "title_zh": "如何在 GPU 上高效、稳定地计算矩阵几何量",
+    "original_language": "en",
+    "description": "从批量奇异值分解和极分解入手，作者展示定制 GPU 算子的性能、数值验证与训练实验，列出尚未解决的问题。",
+    "author": "AbstractPhila",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "ede6a9e6d61f7fb8",
@@ -23031,6 +23410,19 @@
     "topic": "evaluation",
     "title_zh": "让防御者用上前沿网络安全能力",
     "chinese_archived": true
+  },
+  {
+    "article_id": "fe909bcc60a197dc",
+    "company": "独立作者",
+    "title": "\"Show, don't tell\" may be the wrong instruction for a language model",
+    "url": "https://huggingface.co/blog/leventbulut/show-dont-tell-wrong-advice-for-ai",
+    "date": "2026-12-29",
+    "topic": "perspectives",
+    "title_zh": "为什么只让模型「用场景展示」还不够？",
+    "original_language": "en",
+    "description": "对照同一场告别的不同写法，观察模型如何避开情绪词，却又在结尾替读者解释整段情节。",
+    "author": "Levent Bulut",
+    "added_on": "2026-12-30"
   },
   {
     "article_id": "fe980da61d6c6c06",

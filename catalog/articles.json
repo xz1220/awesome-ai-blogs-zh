@@ -359,6 +359,19 @@
     "added_on": "2026-12-23"
   },
   {
+    "article_id": "05f16bb220d1b8e6",
+    "company": "Qwen",
+    "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "date": "2026-12-30",
+    "topic": "products",
+    "title_zh": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+    "original_language": "zh",
+    "description": "对照棋局和人物换装等多轮编辑案例，观察指定区域以外的细节能否保留，再看多张参考图、透明背景和多语言排版的效果。",
+    "author": "QwenTeam",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "061758f00ce99dca",
     "company": "Microsoft",
     "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
@@ -1322,6 +1335,22 @@
     "added_on": "2026-12-16"
   },
   {
+    "article_id": "113981d56e15c6bb",
+    "company": "Microsoft",
+    "title": "Scaling Async Checkpoint Uploads Without Slowing Training",
+    "url": "https://devblogs.microsoft.com/engineering-at-microsoft/scaling-async-checkpoint-uploads-without-slowing-training/",
+    "date": "2026-12-29",
+    "topic": "infrastructure",
+    "title_zh": "训练还在继续，微软怎样并行上传更多检查点？",
+    "original_language": "en",
+    "description": "把训练快照和后台上传拆开，给训练与 I/O 分配各自的 CPU 资源，再用吞吐量和内存占用寻找合适的并发上限。",
+    "author": [
+      "Sandeep Mattur",
+      "Abhishek Verma"
+    ],
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "1173301e4bceb248",
     "company": "vLLM",
     "title": "vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration",
@@ -1535,6 +1564,19 @@
     "translation_model": "kimi-code/k3-256k"
   },
   {
+    "article_id": "143be228bb8294ef",
+    "company": "Microsoft",
+    "title": "Agentic Profiling: How We Made mssql-python 12x Faster (Phase 1)",
+    "url": "https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-1/",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "微软如何将 mssql-python 提速 12 倍（一）：让智能体看清原生调用的耗时",
+    "original_language": "en",
+    "description": "从一次缓慢的批量插入开始，团队写了能同时记录 Python 和原生调用的性能分析器，让 GitHub Copilot 有数据可查。",
+    "author": "Gaurav Sharma",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "1455ed06d168b2b5",
     "company": "Microsoft",
     "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
@@ -1655,6 +1697,18 @@
     "topic": "archive",
     "title_zh": "Claude 3 模型正式登陆 Vertex AI",
     "chinese_archived": true
+  },
+  {
+    "article_id": "15813140f6b04695",
+    "company": "Kimi",
+    "title": "Kimi Code Desktop 1.9.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0",
+    "date": "2026-12-30",
+    "topic": "products",
+    "title_zh": "Kimi Code Desktop 1.9.0 支持跨文件审阅改动",
+    "original_language": "en",
+    "description": "可按最近一轮对话、暂存区或整个分支切换差异视图，在桌面端查看上下文用量并管理 MCP 扩展。",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "15a40e7db493ff58",
@@ -2192,6 +2246,19 @@
     "added_on": "2026-12-26"
   },
   {
+    "article_id": "1c49c8b3fb0eefbb",
+    "company": "独立作者",
+    "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "date": "2026-12-31",
+    "topic": "research",
+    "title_zh": "Sebastian Raschka 回顾 2026 年大模型进展与 2027 年展望",
+    "original_language": "en",
+    "description": "对照开放权重模型、架构和训练方法的变化，作者回看自己一年前的预测，讨论文本分类器为何又有了用武之地。",
+    "author": "Sebastian Raschka",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "1c4bd0f093577da4",
     "company": "Anthropic",
     "title": "Lyft to bring Claude to more than 40 million riders and over 1 million drivers",
@@ -2381,6 +2448,23 @@
     "original_language": "en",
     "description": "介绍如何在看过的会话之间前进和后退，以及桌面交互的其他变化。",
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "1e4c272a007bc713",
+    "company": "RightNowAI",
+    "title": "How to run AI without sending data outside your company",
+    "url": "https://www.rightnowai.co/blog/run-ai-without-sending-data-outside-your-company",
+    "date": "2026-12-28",
+    "topic": "infrastructure",
+    "title_zh": "怎样检查本地 AI 推理的数据有没有离开公司网络？",
+    "original_language": "en",
+    "description": "沿着模型下载、服务启动、日志记录和请求流向逐项核对，识别本地推理仍在依赖外部服务的环节。",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/run-ai-without-sending-data-outside-your-company"
+    ],
+    "author": "Jaber Jaber",
+    "chinese_url": "https://www.rightnowai.co/zh/blog/run-ai-without-sending-data-outside-your-company",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "1e52c52790b497fe",
@@ -2762,6 +2846,19 @@
     "added_on": "2026-12-15"
   },
   {
+    "article_id": "223b3079dc4a78b9",
+    "company": "独立作者",
+    "title": "The telescope still saw light. Where did 400 megabits go?",
+    "url": "https://huggingface.co/blog/noetherlabs/satellite-link-audit",
+    "date": "2026-12-21",
+    "topic": "evaluation",
+    "title_zh": "望远镜还看得到光，日志里为什么少了 400 兆比特？",
+    "original_language": "en",
+    "description": "作者把接收机日志和望远镜记录对齐，解释怎样给五秒后的光学衰减预测制作训练标签，避免用上事后才记录的信息。",
+    "author": "Salma Shaik",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "225c8eb1fc203338",
     "company": "Anthropic",
     "title": "Claude and Alexa+",
@@ -3017,6 +3114,18 @@
     "description": "介绍订阅用户在哪些受支持的编程入口可以使用 Google 的模型，以及接入方式。",
     "author": "Seth Odoom",
     "added_on": "2026-12-10"
+  },
+  {
+    "article_id": "24c9bbc5155b30e4",
+    "company": "Qwen",
+    "title": "Release v0.35.1",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+    "date": "2026-12-31",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.35.1 支持查看后台任务和预览工作流",
+    "original_language": "en",
+    "description": "在受信任的本地工作区查看后台任务，执行前核对工作流的输入和各个阶段，并跟踪子会话的运行时间。",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "24d6782bb608a7d9",
@@ -3603,6 +3712,19 @@
     "original_language": "en",
     "description": "从小语种模型案例了解数据收集、训练取舍与语言能力评估。",
     "added_on": "2026-11-21"
+  },
+  {
+    "article_id": "2cb7982701c73b11",
+    "company": "独立作者",
+    "title": "Open audio AI 2026 in 42 releases, and what's next",
+    "url": "https://huggingface.co/blog/bezzam/audio-2026",
+    "date": "2026-12-30",
+    "topic": "research",
+    "title_zh": "从 42 次发布回顾 2026 年的开放音频 AI",
+    "original_language": "en",
+    "description": "按听写、流式识别和双向语音对话梳理这一年的技术演进，讨论不同语言、设备与交互场景下该怎样选模型。",
+    "author": "Eric Bezzam",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "2cd666be5f7da912",
@@ -4710,6 +4832,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "380f191239bdca6a",
+    "company": "独立作者",
+    "title": "One 98.6M Drafter for Stock vLLM and SGLang: Zero-Patch Speculative Serving with spancast-serving",
+    "url": "https://huggingface.co/blog/Hoyant-Su/one-986m-drafter-for-stock-vllm-and-sglang-zero-pa",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "如何让 vLLM 和 SGLang 复用同一个轻量草稿模型做推测解码",
+    "original_language": "en",
+    "description": "作者介绍如何通过插件接入共享草稿模型，并比较批量大小、候选长度和验证开销对实际吞吐量的影响。",
+    "author": "Haoyang Su (SII)",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "3845ec50a1fc2073",
     "company": "独立作者",
     "title": "Locating and transplanting mid-depth LLM layers, inspired by Plato's Key",
@@ -5274,6 +5409,18 @@
     "topic": "research",
     "title_zh": "评估并缓解大语言模型发现 0-day 漏洞的日益增长的风险",
     "chinese_archived": true
+  },
+  {
+    "article_id": "3e29520bb56eaf4e",
+    "company": "Qwen",
+    "title": "Qwen Code Desktop v0.35.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+    "date": "2026-12-30",
+    "topic": "products",
+    "title_zh": "Qwen Code Desktop v0.35.0 新增系统托盘任务中心",
+    "original_language": "en",
+    "description": "桌面端把后台任务汇集到系统托盘，在退出、更新前检查仍在运行的任务，还可以在新的子会话中执行已批准的计划。",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "3e464efbb0b4dffd",
@@ -6096,6 +6243,23 @@
     "added_on": "2026-11-21"
   },
   {
+    "article_id": "45e13f442dee9f95",
+    "company": "RightNowAI",
+    "title": "vLLM vs SGLang vs TensorRT-LLM for a model you serve",
+    "url": "https://www.rightnowai.co/blog/vllm-vs-sglang-vs-tensorrt-llm",
+    "date": "2026-12-19",
+    "topic": "infrastructure",
+    "title_zh": "vLLM、SGLang、TensorRT-LLM，如何为自己的模型选择推理引擎？",
+    "original_language": "en",
+    "description": "先确认三种引擎支持的硬件和模型，再用同一批真实请求测量首个词元的延迟、吞吐量与资源占用。",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/vllm-vs-sglang-vs-tensorrt-llm"
+    ],
+    "author": "Jaber Jaber",
+    "chinese_url": "https://www.rightnowai.co/zh/blog/vllm-vs-sglang-vs-tensorrt-llm",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "46dc397f07117c38",
     "company": "Anthropic",
     "title": "Claude Claude Mythos 5",
@@ -6162,6 +6326,18 @@
     "description": "用管理页面超时的案例说明如何分辨网络、访问权限及运行环境的配置问题。",
     "author": "Muzz Imam",
     "added_on": "2026-11-22"
+  },
+  {
+    "article_id": "47280ae439ef77bd",
+    "company": "Kimi",
+    "title": "Kimi Code CLI 2.12.0",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.12.0",
+    "date": "2026-12-30",
+    "topic": "products",
+    "title_zh": "Kimi Code CLI 2.12.0 加入简体中文终端界面和 ACP 撤销命令",
+    "original_language": "en",
+    "description": "查看编辑器会话如何撤回被服务端拒绝的消息，以及终端里切换界面语言和配置输入预测的入口。",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "472a13cd5b8ace52",
@@ -6592,6 +6768,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "4ce2026a6aaba6b7",
+    "company": "Microsoft",
+    "title": "Agentic Profiling: How We Made mssql-python 12x Faster (Phase 2)",
+    "url": "https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-2/",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "微软如何将 mssql-python 提速 12 倍（二）：筛选 Copilot 的优化建议",
+    "original_language": "en",
+    "description": "团队先数清每个操作执行多少次，再决定哪些对象可以复用、何时可以释放全局解释器锁，以及哪些方案收益太小。",
+    "author": "Gaurav Sharma",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "4d01301b1d80e278",
     "company": "Cloudflare",
     "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
@@ -6792,6 +6981,23 @@
     "description": "通过 Varun Mohan 的访谈了解团队怎样拆分规划、实现和测试，以及怎样让代码库便于智能体验证。",
     "author": "Lindsay Schneider",
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "4fefa01fb9167275",
+    "company": "RightNowAI",
+    "title": "Optimize a local LLM for your GPU: settings, then kernels",
+    "url": "https://www.rightnowai.co/blog/optimize-a-local-llm-settings-vs-kernels",
+    "date": "2026-12-22",
+    "topic": "infrastructure",
+    "title_zh": "本地大模型如何提速：先调运行参数，再优化 GPU 算子",
+    "original_language": "en",
+    "description": "对照同一张卡上的不同配置，理解批量大小、算子耗时和端到端速度之间的关系，并检查提速是否改变模型输出。",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/optimize-a-local-llm-settings-vs-kernels"
+    ],
+    "author": "Jaber Jaber",
+    "chinese_url": "https://www.rightnowai.co/zh/blog/optimize-a-local-llm-settings-vs-kernels",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "4ff5ab7d45bc6dc5",
@@ -8199,6 +8405,19 @@
     "added_on": "2026-12-08"
   },
   {
+    "article_id": "5f1a02947521fb72",
+    "company": "Kreflux",
+    "title": "Kreflux-Reward-27B: Scaling Single-Pass Scalar Reward Modeling on Qwen3.5-27B",
+    "url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+    "date": "2026-12-30",
+    "topic": "research",
+    "title_zh": "Kreflux-Reward-27B 如何用一次前向传播给回答打分",
+    "original_language": "en",
+    "description": "团队从多模态基座中移除视觉部分，改用标量打分头，并在固定配置下比较大小模型的偏好评测和计算成本。",
+    "author": "Kreflux AI",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "5f3963726dbe36e6",
     "company": "Hugging Face",
     "title": "Decision Models in Hugging Face",
@@ -8370,6 +8589,23 @@
     "added_on": "2026-12-26"
   },
   {
+    "article_id": "60db21053f391739",
+    "company": "RightNowAI",
+    "title": "Move off a hosted AI API without rewriting your product",
+    "url": "https://www.rightnowai.co/blog/leave-a-hosted-ai-api-without-a-rewrite",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "从托管 API 迁到自建推理服务，要改多少应用代码？",
+    "original_language": "en",
+    "description": "让新旧后端并行处理同一批测试请求，检查工具调用、流式响应和错误处理的差异，再安排切换与回退。",
+    "aliases": [
+      "https://huggingface.co/blog/RightNowAI/leave-a-hosted-ai-api-without-a-rewrite"
+    ],
+    "author": "Jaber Jaber",
+    "chinese_url": "https://www.rightnowai.co/zh/blog/leave-a-hosted-ai-api-without-a-rewrite",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "60e6f0629036df1b",
     "company": "vLLM",
     "title": "Migrating vLLM to the LibTorch Stable ABI",
@@ -8393,6 +8629,23 @@
     "description": "了解作者怎样比较纯语言模型与确定性规则在法规理解、事实和计算任务上的表现。",
     "author": "Ridlo Abelian",
     "added_on": "2026-12-25"
+  },
+  {
+    "article_id": "610b85876180905a",
+    "company": "AWS",
+    "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "在 SageMaker HyperPod 上按实际负载选择生成式 AI 推理配置",
+    "original_language": "en",
+    "description": "阅读基准测试任务的执行流程，了解怎样用真实请求分布和延迟目标比较推理引擎、推测解码与算子设置。",
+    "author": [
+      "Ayush Kumar",
+      "Shashi Kiran",
+      "Ram Vittal"
+    ],
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "6131dada9eeed197",
@@ -9615,6 +9868,36 @@
     "chinese_archived": true
   },
   {
+    "article_id": "6df30da17e043abd",
+    "company": "独立作者",
+    "title": "Agent Sandbox: Kubernetes-Native Runtimes for AI Agents — A Contributor's Tour",
+    "url": "https://huggingface.co/blog/dongjiang1989/agentic-rl",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "从贡献者视角看 Kubernetes 上的 Agent Sandbox",
+    "original_language": "en",
+    "description": "从独立运行环境的创建、预热、暂停和恢复，了解 Sandbox 如何在智能体的多轮工作中保留状态，又如何给新任务分配资源。",
+    "author": "Dong Jiang",
+    "added_on": "2026-12-31"
+  },
+  {
+    "article_id": "6df6252a1e14e6ce",
+    "company": "AWS",
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+    "date": "2026-12-30",
+    "topic": "engineering",
+    "title_zh": "Senpex 如何用 Amazon Bedrock AgentCore 构建物流 MCP 服务器",
+    "original_language": "en",
+    "description": "从调度员查询订单的例子出发，看物流团队如何把自然语言问题转成工具调用，进而核对配送时效和司机表现。",
+    "author": [
+      "Prachi Doshi",
+      "Arturo Ochoa Gonzalez",
+      "Noor Sabahi"
+    ],
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "6df9cdc6cd2ffe8b",
     "company": "Anthropic",
     "title": "Skills from MCP servers are now generally available",
@@ -10027,6 +10310,18 @@
     "author": "苏剑林",
     "description": "介绍 BytePiece 1.0.0 的高阶分词训练目标，并用统计语言模型实验比较分词质量。",
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "7254016557c126e8",
+    "company": "Qwen",
+    "title": "Release v0.35.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "date": "2026-12-30",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.35.0 新增多会话 Swarm 编排和实时面板",
+    "original_language": "en",
+    "description": "了解如何启用实验性的多会话编排，查看各子会话的进度，以及怎样让队列中的消息立即生效。",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "7259f5e9d5bd8cf8",
@@ -14390,6 +14685,23 @@
     "added_on": "2026-12-27"
   },
   {
+    "article_id": "9fa3ae2fe1866550",
+    "company": "AWS",
+    "title": "Dropbox transforms product launch process with AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+    "date": "2026-12-30",
+    "topic": "products",
+    "title_zh": "Dropbox 如何用 AWS Quick 协调产品上线",
+    "original_language": "en",
+    "description": "介绍团队如何从多个系统汇集发布信息，生成供各部门核对的上线材料，并在产品需求变化时保持文档同步。",
+    "author": [
+      "Utsav Shah",
+      "David Girling",
+      "Janardhan Molumuri"
+    ],
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "9fa759b72385cdec",
     "company": "Anthropic",
     "title": "Harness design for long-running application development",
@@ -15602,6 +15914,22 @@
     "added_on": "2026-12-09"
   },
   {
+    "article_id": "abb9c504cca68069",
+    "company": "独立作者",
+    "title": "Paper Reproduction: The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+    "url": "https://toluclassics.github.io/writing/deletion-tuning/",
+    "date": "2026-12-16",
+    "topic": "research",
+    "title_zh": "论文复现：只删掉少量权重能完成大模型后训练吗？",
+    "original_language": "en",
+    "description": "复现实验冻结预训练模型的原始权重，只学习哪些连接需要置零。作者逐步检查掩码初始化、梯度估计和实际删去的权重比例。",
+    "aliases": [
+      "https://huggingface.co/blog/ToluClassics/paper-reproduction-the-surprising-effectiveness-of"
+    ],
+    "author": "Odunayo Ogundepo",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "abf42666bd066bec",
     "company": "Apple",
     "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
@@ -15621,6 +15949,19 @@
       "Jianyu Wang"
     ],
     "added_on": "2026-12-07"
+  },
+  {
+    "article_id": "abf4c0d95c5edb51",
+    "company": "独立作者",
+    "title": "llama-server on two AMD GPUs: an update and two settings double throughput for eight clients",
+    "url": "https://huggingface.co/blog/qmonaventures/llama-server-throughput-two-amd-gpus",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "双卡 AMD 上的 llama-server 如何提高八路并发吞吐量",
+    "original_language": "en",
+    "description": "用同一台双卡服务器比较版本升级与两项参数调整，结合单次请求记录和功耗曲线，查找 GPU 在八路并发时空等的原因。",
+    "author": "Ralf Dumler",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "ac09c0cdcee745b2",
@@ -15728,6 +16069,19 @@
       "Thomas Wolf"
     ],
     "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "acf04feb22f0b19f",
+    "company": "LingYu Robotics",
+    "title": "LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations",
+    "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+    "date": "2026-12-30",
+    "topic": "research",
+    "title_zh": "LingYu 机器人数据集新增长流程演示，覆盖 47 种任务",
+    "original_language": "en",
+    "description": "新版包含约 53 小时第一视角双臂遥操作记录。作者用取放和冲泡等连续动作说明，研究者怎样从整段演示里划分子任务。",
+    "author": "Megan Li",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "ad2c6046e8eb81ef",
@@ -17645,6 +17999,22 @@
     "added_on": "2026-12-23"
   },
   {
+    "article_id": "c0ea5bb2b03bbe3d",
+    "company": "独立作者",
+    "title": "Do AI Judges Prefer Stories That Name the Emotion?",
+    "url": "https://leventbulut.com/do-ai-judges-prefer-stories-that-name-the-emotion/",
+    "date": "2026-12-30",
+    "topic": "evaluation",
+    "title_zh": "AI 评委会偏爱直接写出人物情绪的故事吗？",
+    "original_language": "en",
+    "description": "这项实验仍在设计中。作者把同一幕场景改写两次，邀请读者检查篇幅和叙事细节是否干扰评测。",
+    "aliases": [
+      "https://huggingface.co/blog/leventbulut/do-llm-judges-prefer-stories-that-name-the-emotion"
+    ],
+    "author": "Levent Bulut",
+    "added_on": "2026-12-31"
+  },
+  {
     "article_id": "c1e0d9c67afc6eb7",
     "company": "AWS",
     "title": "Build composable, interoperable multi-agent systems with A2A on AWS",
@@ -18845,6 +19215,19 @@
       "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
     ],
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "cb98c6a243987031",
+    "company": "独立作者",
+    "title": "Porting GTE-Multilingual-Base to Selective-INT8 ONNX and Zero-PyTorch Apple Silicon MLX 4-Bit",
+    "url": "https://huggingface.co/blog/ridloabelian/gte-multilingual-base-onnx-mlx-4bit-edge",
+    "date": "2026-12-30",
+    "topic": "infrastructure",
+    "title_zh": "GTE 多语言嵌入模型在 ONNX 与苹果芯片上的两条量化路径",
+    "original_language": "en",
+    "description": "作者在同一批多语言句子上比较选择性 INT8 量化与 MLX 4 位量化，记录门控层和填充掩码带来的数值偏差。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "cbbaf548e4bd040f",
@@ -22698,6 +23081,19 @@
       "https://deepmind.google/blog/introducing-gemini-4-neon/"
     ],
     "added_on": "2026-11-19"
+  },
+  {
+    "article_id": "f53dcea4f1ae49de",
+    "company": "Microsoft",
+    "title": "Agentic Profiling: How We Made mssql-python 12x Faster (Phase 3)",
+    "url": "https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-3/",
+    "date": "2026-12-28",
+    "topic": "engineering",
+    "title_zh": "微软如何将 mssql-python 提速 12 倍（三）：在 CI 中发现性能回退",
+    "original_language": "en",
+    "description": "先人为引入一次已知的性能退化，再看团队怎样验证检测器、让智能体参与代码审查，并限定需要人工判断的环节。",
+    "author": "Gaurav Sharma",
+    "added_on": "2026-12-31"
   },
   {
     "article_id": "f5b07b38319ac9ea",

@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1798 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1826 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -308,6 +308,10 @@
 
 - [Wren-Translate：在设备端运行的 70 语种翻译模型](<https://huggingface.co/blog/ELEJOAI/wren-translate-70-language-on-device-translation-b>) · 2026-12-16 · 仅原文
 
+**Eric Bezzam**
+
+- [从 42 次发布回顾 2026 年的开放音频 AI](<https://huggingface.co/blog/bezzam/audio-2026>) · 2026-12-30 · 仅原文
+
 **Eve Yu**
 
 - [什么因素让智能体合成数据更有效](<https://huggingface.co/blog/eveyuyi/what-makes-agentic-synthetic-data-effective>) · 2026-12-18 · 仅原文
@@ -422,6 +426,7 @@
 
 **Kreflux**
 
+- [Kreflux-Reward-27B 如何用一次前向传播给回答打分](<https://huggingface.co/blog/Kreflux/kreflux-reward-27b>) · 2026-12-30 · 仅原文
 - [Kreflux-Reward-9B 用单次前向给模型输出打分](<https://huggingface.co/blog/Kreflux/kreflux-reward-9b>) · 2026-12-15 · 仅原文
 
 **Kris Bailey**
@@ -436,6 +441,10 @@
 **LeRobot**
 
 - [使用语言提示驱动 LeRobot 的机器人策略](<https://huggingface.co/blog/lerobot/language-conditioned-policies>) · 2026-12-21 · 仅原文
+
+**LingYu Robotics**
+
+- [LingYu 机器人数据集新增长流程演示，覆盖 47 种任务](<https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks>) · 2026-12-30 · 仅原文
 
 **Mark Humphries**
 
@@ -498,6 +507,10 @@
 - [NVIDIA 发布面向智能体判断的 Nemotron 3.5 Decision](<https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/>) · 2026-12-15 · 仅原文
 - [NVIDIA 公开 Nemotron 模型各训练阶段的数据](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>) · 2026-12-10 · 仅原文
 - [NVIDIA 用 STRATA 加速公里尺度的天气模拟](<https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/>) · 2026-12-08 · 仅原文
+
+**Odunayo Ogundepo**
+
+- [论文复现：只删掉少量权重能完成大模型后训练吗？](<https://toluclassics.github.io/writing/deletion-tuning/>) · 2026-12-16 · 仅原文
 
 **OpenAI**
 
@@ -585,6 +598,7 @@
 
 **Sebastian Raschka**
 
+- [Sebastian Raschka 回顾 2026 年大模型进展与 2027 年展望](<https://magazine.sebastianraschka.com/p/the-state-of-llms-2026>) · 2026-12-31 · 仅原文
 - [2026 年的开放权重大模型用了哪些注意力机制？](<https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html>) · 2026-12-28 · 仅原文
 - [循环 Transformer、DGX Spark 上的 Qwen4 与开放权重模型的差距](<https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4>) · 2026-12-19 · 仅原文
 - [Mistral 5 架构笔记](<https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html>) · 2026-12-18 · 仅原文
@@ -802,6 +816,7 @@
 
 **AWS**
 
+- [Senpex 如何用 Amazon Bedrock AgentCore 构建物流 MCP 服务器](<https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/>) · 2026-12-30 · 仅原文
 - [AWS 如何让不同项目的 AI 工程师复用彼此的成果](<https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/>) · 2026-12-29 · 仅原文
 - [无人值守的编程智能体如何通过 Amazon Bedrock AgentCore 访问模型](<https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/>) · 2026-12-29 · 仅原文
 - [WEX 如何让员工和智能体共用一个能识别身份的 MCP 网关](<https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/>) · 2026-12-28 · 仅原文
@@ -1010,6 +1025,9 @@
 
 **Microsoft**
 
+- [微软如何将 mssql-python 提速 12 倍（三）：在 CI 中发现性能回退](<https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-3/>) · 2026-12-28 · 仅原文
+- [微软如何将 mssql-python 提速 12 倍（二）：筛选 Copilot 的优化建议](<https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-2/>) · 2026-12-28 · 仅原文
+- [微软如何将 mssql-python 提速 12 倍（一）：让智能体看清原生调用的耗时](<https://devblogs.microsoft.com/python/agentic-profiling-mssql-python-phase-1/>) · 2026-12-28 · 仅原文
 - [Azure OpenAI 的 429 错误为何发生，如何排查](<https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/>) · 2026-12-23 · 仅原文
 - [Search API、Grounding API 和 Answer API 有何区别](<https://devblogs.microsoft.com/webiq/search-api-vs-grounding-api-vs-answer-api/>) · 2026-12-22 · 仅原文
 - [Azure Functions Hosted Skills 的用途与实例](<https://developer.microsoft.com/blog/azure-functions-hosted-skills/>) · 2026-12-21 · 仅原文
@@ -1143,6 +1161,8 @@
 
 **Qwen**
 
+- [Qwen Code v0.35.1 支持查看后台任务和预览工作流](<https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1>) · 2026-12-31 · 仅原文
+- [Qwen Code v0.35.0 新增多会话 Swarm 编排和实时面板](<https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0>) · 2026-12-30 · 仅原文
 - [Qwen Code v0.34.0 支持在新的子会话中执行已批准的计划](<https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0>) · 2026-12-29 · 仅原文
 - [Qwen Code v0.33.1 新增独立可执行文件构建方式](<https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1>) · 2026-12-28 · 仅原文
 - [Qwen Code v0.32.0 改从安装目录运行技能](<https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0>) · 2026-12-26 · 仅原文
@@ -1154,6 +1174,10 @@
 - [将印尼语数字安全 4B 模型量化并导出到 LiteRT-LM](<https://huggingface.co/blog/ridloabelian/tamengnusa-qwen3-4b-guard-litert-lm>) · 2026-12-22 · 仅原文
 - [用 MLX 在 Apple Silicon 本地运行七个印尼语领域模型](<https://huggingface.co/blog/ridloabelian/nusastack-qwen3-8b-mlx-4bit>) · 2026-12-20 · 仅原文
 - [用 NusaStack 和 MLX 在 Apple Silicon 本地运行东南亚语言模型](<https://huggingface.co/blog/ridloabelian/running-indonesian-sea-llms-locally-on-apple-silic>) · 2026-12-19 · 仅原文
+
+**RightNowAI**
+
+- [从托管 API 迁到自建推理服务，要改多少应用代码？](<https://www.rightnowai.co/zh/blog/leave-a-hosted-ai-api-without-a-rewrite>) · 2026-12-28 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/leave-a-hosted-ai-api-without-a-rewrite>)
 
 **Robert Wittams**
 
@@ -1242,6 +1266,7 @@
 
 **AWS**
 
+- [在 SageMaker HyperPod 上按实际负载选择生成式 AI 推理配置](<https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/>) · 2026-12-30 · 仅原文
 - [在 Amazon Bedrock 上为基础模型退役做准备](<https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/>) · 2026-12-28 · 仅原文
 - [TrendAI 分享安全领域 LLM 的训练与长上下文推理实践](<https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/>) · 2026-12-21 · 仅原文
 - [AWS 介绍基于 Nitro 的第五代 Elastic Fabric Adapter](<https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/>) · 2026-12-21 · 仅原文
@@ -1299,6 +1324,10 @@
 
 - [Clover 在 SGLang、Basalt 和 Strata 上的部署进展](<https://huggingface.co/blog/Diffuspace/clover-local-deployment-update>) · 2026-12-25 · 仅原文
 
+**Dong Jiang**
+
+- [从贡献者视角看 Kubernetes 上的 Agent Sandbox](<https://huggingface.co/blog/dongjiang1989/agentic-rl>) · 2026-12-30 · 仅原文
+
 **DualState Hub**
 
 - [在 AMD ROCm 上用 NVIDIA FLARE 2.9.2 模拟多 GPU 联邦学习](<https://huggingface.co/blog/mrs83/nvidia-flare-292-on-amd-rocm-multi-gpu-federated>) · 2026-12-27 · 仅原文
@@ -1323,6 +1352,10 @@
 - [用 MaxText 的上下文并行在 TPU 上训练长上下文模型](<https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/>) · 2026-11-09 · 仅原文
 - [Google Pathways 用单一控制器协调大模型训练](<https://developers.googleblog.com/en/what-is-pathways-single-controller-training-for-large-models/>) · 2026-11-09 · 仅原文
 - [Google Play 服务的 LiteRT 支持 GPU 推理](<https://developers.googleblog.com/en/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/>) · 2026-10-28 · 仅原文
+
+**Haoyang Su (SII)**
+
+- [如何让 vLLM 和 SGLang 复用同一个轻量草稿模型做推测解码](<https://huggingface.co/blog/Hoyant-Su/one-986m-drafter-for-stock-vllm-and-sglang-zero-pa>) · 2026-12-30 · 仅原文
 
 **Hugging Face**
 
@@ -1365,6 +1398,7 @@
 
 **Microsoft**
 
+- [训练还在继续，微软怎样并行上传更多检查点？](<https://devblogs.microsoft.com/engineering-at-microsoft/scaling-async-checkpoint-uploads-without-slowing-training/>) · 2026-12-29 · 仅原文
 - [Microsoft 复盘扩展到 36,000 个 rank 的 LLM 检查点协调机制](<https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/>) · 2026-12-17 · 仅原文
 - [Microsoft 更新 Foundry Local 与 ONNX Runtime 仓库组织](<https://devblogs.microsoft.com/foundry/foundry-local-repository-update/>) · 2026-12-15 · 仅原文
 - [Microsoft Foundry 公测在自有 AKS 集群运行托管智能体](<https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/>) · 2026-12-07 · 仅原文
@@ -1417,8 +1451,13 @@
 
 - [让向量检索结果可复现：int16 向量、整数余弦和稳定的 Top-K](<https://huggingface.co/blog/prabhatkr/integer-vector-search>) · 2026-12-17 · 仅原文
 
+**Ralf Dumler**
+
+- [双卡 AMD 上的 llama-server 如何提高八路并发吞吐量](<https://huggingface.co/blog/qmonaventures/llama-server-throughput-two-amd-gpus>) · 2026-12-30 · 仅原文
+
 **Ridlo Abelian**
 
+- [GTE 多语言嵌入模型在 ONNX 与苹果芯片上的两条量化路径](<https://huggingface.co/blog/ridloabelian/gte-multilingual-base-onnx-mlx-4bit-edge>) · 2026-12-30 · 仅原文
 - [为 ARM64、AVX2 和 Apple Metal 编写四个免编译的端侧 Transformer 算子](<https://huggingface.co/blog/ridloabelian/nusastack-edge-transformer-kernels-cpu-metal>) · 2026-12-28 · 仅原文
 - [排查 ModernBERT 在 ONNX 动态 INT8 量化后的表示退化](<https://huggingface.co/blog/ridloabelian/avoiding-modernbert-geglu-collapse-in-dynamic-int8>) · 2026-12-17 · 仅原文
 - [极低比特量化实测：35B MoE 权重卸载与小型端侧模型的取舍](<https://huggingface.co/blog/ridloabelian/extreme-quantization-reality-check-flash-offloaded>) · 2026-12-14 · 仅原文
@@ -1428,9 +1467,12 @@
 - [大模型服务并发升高时，怎样定位延迟尖峰？](<https://www.rightnowai.co/zh/blog/llm-latency-spikes-with-many-users>) · 2026-12-28 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/llm-latency-spikes-with-many-users>)
 - [优化现有 GPU 还是租用更多 GPU，如何比较成本？](<https://www.rightnowai.co/zh/blog/speed-up-the-gpus-you-own-or-rent-more>) · 2026-12-28 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/speed-up-the-gpus-you-own-or-rent-more>)
 - [如何估算现有 GPU 上的模型还有多少提速空间？](<https://www.rightnowai.co/zh/blog/measure-how-much-faster-your-model-could-run>) · 2026-12-28 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/measure-how-much-faster-your-model-could-run>)
+- [怎样检查本地 AI 推理的数据有没有离开公司网络？](<https://www.rightnowai.co/zh/blog/run-ai-without-sending-data-outside-your-company>) · 2026-12-28 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/run-ai-without-sending-data-outside-your-company>)
 - [如何定位并改善 Hugging Face 模型的推理性能](<https://www.rightnowai.co/zh/blog/make-a-hugging-face-model-faster>) · 2026-12-24 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/make-a-hugging-face-model-faster>)
 - [在 H200 上对比 IBM Granite 嵌入模型的推理吞吐](<https://www.rightnowai.co/blog/ibm-embeddings-model-beside-tei>) · 2026-12-23 · 仅原文
 - [排查文本嵌入模型在 TEI 上的性能瓶颈](<https://www.rightnowai.co/blog/make-an-embeddings-model-run-faster>) · 2026-12-23 · 仅原文
+- [本地大模型如何提速：先调运行参数，再优化 GPU 算子](<https://www.rightnowai.co/zh/blog/optimize-a-local-llm-settings-vs-kernels>) · 2026-12-22 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/optimize-a-local-llm-settings-vs-kernels>)
+- [vLLM、SGLang、TensorRT-LLM，如何为自己的模型选择推理引擎？](<https://www.rightnowai.co/zh/blog/vllm-vs-sglang-vs-tensorrt-llm>) · 2026-12-19 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/vllm-vs-sglang-vs-tensorrt-llm>)
 - [RightNowAI 分类比较大模型推理中的 GPU kernel 优化工具](<https://www.rightnowai.co/zh/blog/gpu-kernel-optimization-tools-compared>) · 2026-12-18 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/gpu-kernel-optimization-tools-compared>)
 - [自购 GPU 与按 token 付费的三年成本模型](<https://www.rightnowai.co/zh/blog/buy-gpus-or-pay-per-token>) · 2026-12-18 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/buy-gpus-or-pay-per-token>)
 - [RightNowAI 讨论自托管 vLLM 后的 GPU 算子调优](<https://www.rightnowai.co/zh/blog/self-host-vllm-then-optimize-kernels>) · 2026-12-18 · 官方中文版 · [原文](<https://www.rightnowai.co/blog/self-host-vllm-then-optimize-kernels>)
@@ -1757,6 +1799,7 @@
 
 **Levent Bulut**
 
+- [AI 评委会偏爱直接写出人物情绪的故事吗？](<https://leventbulut.com/do-ai-judges-prefer-stories-that-name-the-emotion/>) · 2026-12-30 · 仅原文
 - [Objective Projection 数据集导读：如何评估叙事中的情绪表达](<https://huggingface.co/blog/leventbulut/where-to-start-objective-projection-dataset>) · 2026-12-26 · 仅原文
 
 **Love Data**
@@ -1878,6 +1921,10 @@
 **Rockerleo、Ananya Bhattacharya**
 
 - [Partial Credit 评测引文是否只支持主张的一部分](<https://huggingface.co/blog/Rockerleo/partial-credit>) · 2026-12-13 · 仅原文
+
+**Salma Shaik**
+
+- [望远镜还看得到光，日志里为什么少了 400 兆比特？](<https://huggingface.co/blog/noetherlabs/satellite-link-audit>) · 2026-12-21 · 仅原文
 
 **Sebastian Raschka**
 
@@ -2048,6 +2095,7 @@
 
 **AWS**
 
+- [Dropbox 如何用 AWS Quick 协调产品上线](<https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/>) · 2026-12-30 · 仅原文
 - [Amazon Bedrock 推出面向 OpenAI 的托管智能体预览版](<https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/>) · 2026-12-28 · 仅原文
 - [HPE 使用 AWS Quick 构建多云财务管理系统](<https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/>) · 2026-12-23 · 仅原文
 - [Nice One 使用 Bedrock 实现阿拉伯语商品语义搜索](<https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/>) · 2026-12-22 · 仅原文
@@ -2119,6 +2167,8 @@
 
 **Kimi**
 
+- [Kimi Code CLI 2.12.0 加入简体中文终端界面和 ACP 撤销命令](<https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.12.0>) · 2026-12-30 · 仅原文
+- [Kimi Code Desktop 1.9.0 支持跨文件审阅改动](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0>) · 2026-12-30 · 仅原文
 - [Kimi Code Desktop 1.8.0 增强插件安装与模型配置](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0>) · 2026-12-23 · 仅原文
 - [Kimi Code Desktop 1.7.2 修复工具调用与长会话显示](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.2>) · 2026-12-21 · 仅原文
 - [Kimi Code Desktop 1.7.1 改进浏览器批注](<https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1>) · 2026-12-15 · 仅原文
@@ -2217,6 +2267,8 @@
 
 **Qwen**
 
+- [Qwen Code Desktop v0.35.0 新增系统托盘任务中心](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0>) · 2026-12-30 · 仅原文
+- [Qwen-Image-3.5 正式发布：生编一体，百轮如初](<https://qwen.ai/blog?id=qwen-image-3.5>) · 2026-12-30 · 中文原文
 - [Qwen Code Desktop v0.33.1 支持跨工作区迁移会话和引用回复](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1>) · 2026-12-28 · 仅原文
 - [Qwen Code Desktop v0.32.0 支持在会话中生成图表和查看源数据](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0>) · 2026-12-26 · 仅原文
 - [Qwen Code 周报：网页预览点选改页面，PR 讨论边聊边看，内置视频生成](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-25/>) · 2026-12-25 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-25/>)
